@@ -1,6 +1,6 @@
 # The Jacobian Energy Deficit in Generative Modeling
 
-[Project page](https://jedeficit.konpat.me) · [Paper (PDF)](paper.pdf?raw=1) · [JE estimator](lipdiff/je.py) · [Checkpoints](https://huggingface.co/konpat/je-deficit)
+[Project page](https://jedeficit.konpat.me) · [Paper (PDF)](paper.pdf?raw=1) · [JE estimator](lipdiff/je.py) · [Weights](https://huggingface.co/konpat/je-deficit) · [Sample a model](CHECKPOINTS.md)
 
 Jacobian energy (JE) measures how much a generator stretches small changes in its input. We call the gap between the JE the task demands and the JE the network supplies the **JE deficit**.
 

@@ -1,4 +1,6 @@
-# Figure 7 checkpoints
+# Model checkpoints
+
+## Figure 7 training snapshots
 
 [Download the weights](https://huggingface.co/konpat/je-deficit) or run a command below to fetch one EMA checkpoint and its decoder. To redraw Figure 7 from saved data, run `python make_figures.py size-guidance` on CPU.
 
@@ -8,7 +10,7 @@
 | GAT-B/2 | 10000, 20000, 30000, 40000, 50000 | [GAT-B](https://huggingface.co/konpat/je-deficit/tree/main/gat-b) |
 | iMF-B/2 | 100000, 200160, 300240, 400320 | [iMF-B](https://huggingface.co/konpat/je-deficit/tree/main/imf-b) |
 
-## Generate an image
+### Generate an image
 
 Use Python 3.11 with PyTorch 2.7.1 and torchvision 0.22.1. From the repository root, install the additional dependencies.
 
@@ -36,3 +38,14 @@ python sample_checkpoint.py imf-b 100000 --label 207
 Each command saves a 256 × 256 PNG in `out/`. Change the step to compare training stages at the same seed. Use `--seed` for a new noise or `--label` for an ImageNet class from 0 to 999. To use a downloaded file, add `--weights path/to/ema.safetensors`.
 
 The [manifest](https://huggingface.co/konpat/je-deficit/blob/d462aca926d7723a5627f09fcc8a74341f486e59/release_manifest.json) records the source and export hashes. The study uses EMA throughout. Raw generator weights are available for all four iMF checkpoints and for both GAT sizes at 20000, 40000 and 50000 steps.
+
+## Two-dimensional flows in Figures 6a and 28–31
+
+Install PyTorch, NumPy, safetensors and huggingface_hub. Each command downloads one set of EMA weights and saves 1,024 points in a CSV under `out/`.
+
+~~~sh
+python sample_toy.py tree --seed 0
+python sample_toy.py spiral --arch w64x3 --representation radial-twist --seed 23
+~~~
+
+For the tree, choose a training seed from 0 to 4. For the other 18 targets, choose `w32x2` or `w64x3`, a training seed of 11, 23 or 37, and one of seven representations. The [manifest](https://huggingface.co/konpat/je-deficit/blob/afa1d2552aa0cf86b21a35894ef4e3323473a14f/toy/manifest.json) lists every target, representation and solver schedule. The samples use fresh Gaussian noise. To redraw the measured figures, use `python make_figures.py noise-toy` or `python make_figures.py toy-stretch-summary`.

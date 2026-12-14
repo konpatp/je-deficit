@@ -102,7 +102,8 @@ def main():
     seed = args.seed if args.seed is not None else (0 if tree else 11)
     key = "tree" if tree else f"{args.target}/{args.arch}"
     def fetch(name):
-        return hf_hub_download("konpat/je-deficit", "toy/" + name)
+        return hf_hub_download("konpat/je-deficit", "toy/" + name,
+                               revision="afa1d2552aa0cf86b21a35894ef4e3323473a14f")
 
     index = json.loads(Path(fetch("manifest.json")).read_text())
     if key not in index:
