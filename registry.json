@@ -1,0 +1,135 @@
+{
+ "schema": "jepaper-registry@1",
+ "note": "One entry per printed result. 'expected' holds the values as printed in the paper, at printed precision; 'decimals' is that precision. level: redraw = recomputed from saved measurements here; spot-check = a measurement slice rerun on GPU.",
+ "results": [
+  {
+   "id": "d1-heldout-table",
+   "paper": "Table (App. D.1, Held-out LOO comparison) and Sec. 5.1 text",
+   "level": "redraw",
+   "compute": "path_stretch_leaderboard",
+   "decimals": 3,
+   "expected": {
+    "n": 20,
+    "b_iFID_loo_spearman": 0.747,
+    "b_S_loo_spearman": 0.812,
+    "b_iFID_loo_log_rmse": 0.388,
+    "b_S_loo_log_rmse": 0.323,
+    "xl_iFID_loo_spearman": 0.761,
+    "xl_S_loo_spearman": 0.792,
+    "xl_iFID_loo_log_rmse": 0.439,
+    "xl_S_loo_log_rmse": 0.36
+   }
+  },
+  {
+   "id": "fig10-direct-spearman",
+   "paper": "Fig. 10 annotation (in-sample Spearman)",
+   "level": "redraw",
+   "compute": "path_stretch_leaderboard",
+   "decimals": 3,
+   "expected": {
+    "xl_S_direct_spearman": 0.842
+   }
+  },
+  {
+   "id": "fig12-wordnet-spearman",
+   "paper": "Sec. 5.2 text: WordNet JE and FID rank the six models alike (Fig. 12)",
+   "level": "redraw",
+   "compute": "conditioning_endpoint",
+   "decimals": 2,
+   "expected": {
+    "wordnet_je_fid_spearman": 1.0
+   }
+  },
+  {
+   "id": "d3-wordnet-path-stretch",
+   "paper": "App. D.3 text and Fig. 40",
+   "level": "redraw",
+   "compute": "wordnet_path_stretch",
+   "decimals": 1,
+   "expected": {
+    "wordnet_S_root": 67.2,
+    "wordnet_S_depth16": 51.1,
+    "wordnet_FID50K_root": 96.3,
+    "wordnet_FID50K_depth16": 66.3,
+    "permuted_S_min": 67.0,
+    "permuted_S_max": 67.7
+   }
+  },
+  {
+   "id": "d3-wordnet-je",
+   "paper": "App. D.3 text",
+   "level": "redraw",
+   "compute": "wordnet_path_stretch",
+   "decimals": 3,
+   "expected": {
+    "wordnet_JE_root": 1.083,
+    "wordnet_JE_depth16": 1.029
+   }
+  },
+  {
+   "id": "sec4-size-vs-training",
+   "paper": "Sec. 4 text: SiT-B/2 at 500K updates has higher median JE than SiT-S/2 at 2M, FID-10k 35.2 vs 44.7 (Fig. 7)",
+   "level": "redraw",
+   "compute": "model_size_vs_training",
+   "decimals": 1,
+   "expected": {
+    "b500k_higher_je": 1.0,
+    "b500k_fid10k": 35.2,
+    "s2m_fid10k": 44.7
+   }
+  },
+  {
+   "id": "d4-path-stretch-table",
+   "paper": "App. D.4 Table (tab:app-conditioning-path-stretch-learned), path stretch columns",
+   "level": "redraw",
+   "compute": "learned_path_stretch",
+   "decimals": 1,
+   "expected": {
+    "wordnet_S_25": 64.2,
+    "wordnet_S_115": 61.4,
+    "wordnet_S_252": 57.9,
+    "wordnet_S_589": 54.7,
+    "wordnet_S_1000": 51.1,
+    "permuted_S_25": 67.7,
+    "permuted_S_115": 67.6,
+    "permuted_S_252": 67.0,
+    "permuted_S_589": 67.0,
+    "permuted_S_1000": 67.2,
+    "mae_S_25": 61.6,
+    "mae_S_115": 58.5,
+    "mae_S_252": 56.0,
+    "mae_S_589": 52.6,
+    "mae_S_1000": 51.3,
+    "ibot_S_25": 61.1,
+    "ibot_S_115": 58.2,
+    "ibot_S_252": 56.5,
+    "ibot_S_589": 54.0,
+    "ibot_S_1000": 53.0,
+    "dinov2_S_25": 62.5,
+    "dinov2_S_115": 59.6,
+    "dinov2_S_252": 57.2,
+    "dinov2_S_589": 53.6,
+    "dinov2_S_1000": 52.0
+   }
+  },
+  {
+   "id": "d4-path-stretch-spearman",
+   "paper": "App. D.4 Table (tab:app-conditioning-path-stretch-learned), Spearman columns",
+   "level": "redraw",
+   "compute": "learned_path_stretch",
+   "decimals": 2,
+   "expected": {
+    "wordnet_S_JE_spearman": 1.0,
+    "wordnet_S_FID_spearman": 1.0,
+    "permuted_S_JE_spearman": -0.5,
+    "permuted_S_FID_spearman": 0.3,
+    "mae_S_JE_spearman": 1.0,
+    "mae_S_FID_spearman": 1.0,
+    "ibot_S_JE_spearman": 0.9,
+    "ibot_S_FID_spearman": 1.0,
+    "dinov2_S_JE_spearman": 1.0,
+    "dinov2_S_FID_spearman": 1.0
+   }
+  }
+ ]
+}

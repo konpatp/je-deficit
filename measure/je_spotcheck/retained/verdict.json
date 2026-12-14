@@ -1,0 +1,28 @@
+{
+ "1.0": {
+  "noises": 100,
+  "median_rel_diff_per_probe": 1.130572294900024e-05,
+  "max_rel_diff_per_probe": 0.006867178237764491,
+  "median_log_ratio": -6.009345936698816e-07,
+  "ci95": [
+   -1.8454337502099924e-06,
+   1.5699565640279978e-06
+  ],
+  "spearman": 0.9999999999999999,
+  "passed": true,
+  "match": "same probes"
+ },
+ "4.0": {
+  "noises": 100,
+  "median_rel_diff_per_probe": 5.6152800860795344e-05,
+  "max_rel_diff_per_probe": 0.05655873350851837,
+  "median_log_ratio": -2.281468593751712e-06,
+  "ci95": [
+   -6.851514633325101e-06,
+   6.766778490510421e-06
+  ],
+  "spearman": 0.9999999999999999,
+  "passed": true,
+  "match": "same probes"
+ }
+}

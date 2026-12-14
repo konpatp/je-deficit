@@ -1,0 +1,109 @@
+{
+  "protocol": "fff7cba0cb0e073b9af6f01c34898df97ac675974562e2a6440bd1459c97d4c9",
+  "probes": 8,
+  "distribution": "rademacher",
+  "discrete_nodes": 9,
+  "paths_per_encoder": 4999,
+  "rows": [
+    {
+      "tag": "dcae",
+      "name": "DC-AE",
+      "within_spearman": 0.6045521219300068
+    },
+    {
+      "tag": "detok",
+      "name": "DeTok",
+      "within_spearman": 0.5038725486039162
+    },
+    {
+      "tag": "dmvae",
+      "name": "DM-VAE",
+      "within_spearman": 0.8113123279501876
+    },
+    {
+      "tag": "eqvae",
+      "name": "EQ-VAE",
+      "within_spearman": 0.6170670374472496
+    },
+    {
+      "tag": "flux-shift",
+      "name": "FLUX",
+      "within_spearman": 0.8520450645000766
+    },
+    {
+      "tag": "flux2vae",
+      "name": "FLUX.2-VAE",
+      "within_spearman": 0.5559584887286162
+    },
+    {
+      "tag": "invae",
+      "name": "IN-VAE",
+      "within_spearman": 0.6640927413161349
+    },
+    {
+      "tag": "maetok",
+      "name": "MAETok",
+      "within_spearman": 0.8275915961335558
+    },
+    {
+      "tag": "pae-dinov2",
+      "name": "PAE DINOv2",
+      "within_spearman": 0.7802472778957573
+    },
+    {
+      "tag": "qw-shift",
+      "name": "Qwen-Image",
+      "within_spearman": 0.5758676917930311
+    },
+    {
+      "tag": "repae",
+      "name": "REPA-E",
+      "within_spearman": 0.6377447662687094
+    },
+    {
+      "tag": "sdvae",
+      "name": "SD-VAE",
+      "within_spearman": 0.6949364103333228
+    },
+    {
+      "tag": "sd3",
+      "name": "SD3-VAE",
+      "within_spearman": 0.792594802154243
+    },
+    {
+      "tag": "softvq",
+      "name": "SoftVQ",
+      "within_spearman": 0.82620647572667
+    },
+    {
+      "tag": "svg",
+      "name": "SVG",
+      "within_spearman": 0.8484944261871629
+    },
+    {
+      "tag": "svgt2iP",
+      "name": "SVG-T2I",
+      "within_spearman": 0.7755850793871973
+    },
+    {
+      "tag": "vavae",
+      "name": "VA-VAE",
+      "within_spearman": 0.7160690935069913
+    },
+    {
+      "tag": "vavae64",
+      "name": "VA-VAE-64",
+      "within_spearman": 0.7565079010987013
+    },
+    {
+      "tag": "vtpl",
+      "name": "VTP-L",
+      "within_spearman": 0.7312008399702717
+    },
+    {
+      "tag": "vtps",
+      "name": "VTP-S",
+      "within_spearman": 0.8235477600598053
+    }
+  ]
+}

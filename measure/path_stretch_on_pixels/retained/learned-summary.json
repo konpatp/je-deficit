@@ -1,0 +1,407 @@
+[
+  {
+    "method": "mae",
+    "cut": 25,
+    "replicates": [
+      {
+        "method": "mae",
+        "cut": 25,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 61.51556363571953,
+        "stretch_full_bank": 61.51556363571953
+      },
+      {
+        "method": "mae",
+        "cut": 25,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 61.73163537392746,
+        "stretch_full_bank": 61.73163537392746
+      }
+    ],
+    "stretch": 61.6235048028094
+  },
+  {
+    "method": "mae",
+    "cut": 115,
+    "replicates": [
+      {
+        "method": "mae",
+        "cut": 115,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 58.638359312594034,
+        "stretch_full_bank": 58.638359312594034
+      },
+      {
+        "method": "mae",
+        "cut": 115,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 58.42928125332108,
+        "stretch_full_bank": 58.42928125332108
+      }
+    ],
+    "stretch": 58.53372693164904
+  },
+  {
+    "method": "mae",
+    "cut": 252,
+    "replicates": [
+      {
+        "method": "mae",
+        "cut": 252,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 55.774829711375624,
+        "stretch_full_bank": 55.774829711375624
+      },
+      {
+        "method": "mae",
+        "cut": 252,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 56.15988685185199,
+        "stretch_full_bank": 56.15988685185199
+      }
+    ],
+    "stretch": 55.96702713001794
+  },
+  {
+    "method": "mae",
+    "cut": 589,
+    "replicates": [
+      {
+        "method": "mae",
+        "cut": 589,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 52.57815176970004,
+        "stretch_full_bank": 52.57815176970004
+      },
+      {
+        "method": "mae",
+        "cut": 589,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 52.642182306698054,
+        "stretch_full_bank": 52.642182306698054
+      }
+    ],
+    "stretch": 52.6101572969497
+  },
+  {
+    "method": "mae",
+    "cut": 1000,
+    "replicates": [
+      {
+        "method": "mae",
+        "cut": 1000,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 4852,
+        "stretch": 51.317317263823554,
+        "stretch_full_bank": 51.468338240978525
+      },
+      {
+        "method": "mae",
+        "cut": 1000,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 4852,
+        "stretch": 51.232703262991286,
+        "stretch_full_bank": 51.32207336978209
+      }
+    ],
+    "stretch": 51.27499280965579
+  },
+  {
+    "method": "ibot",
+    "cut": 25,
+    "replicates": [
+      {
+        "method": "ibot",
+        "cut": 25,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 61.32535159540931,
+        "stretch_full_bank": 61.32535159540931
+      },
+      {
+        "method": "ibot",
+        "cut": 25,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 60.9211215917949,
+        "stretch_full_bank": 60.9211215917949
+      }
+    ],
+    "stretch": 61.122902427842085
+  },
+  {
+    "method": "ibot",
+    "cut": 115,
+    "replicates": [
+      {
+        "method": "ibot",
+        "cut": 115,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 57.963293043685724,
+        "stretch_full_bank": 57.963293043685724
+      },
+      {
+        "method": "ibot",
+        "cut": 115,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 58.45912315721007,
+        "stretch_full_bank": 58.45912315721007
+      }
+    ],
+    "stretch": 58.21068017673633
+  },
+  {
+    "method": "ibot",
+    "cut": 252,
+    "replicates": [
+      {
+        "method": "ibot",
+        "cut": 252,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 56.694894154030685,
+        "stretch_full_bank": 56.694894154030685
+      },
+      {
+        "method": "ibot",
+        "cut": 252,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 56.226780461140336,
+        "stretch_full_bank": 56.226780461140336
+      }
+    ],
+    "stretch": 56.46035216739506
+  },
+  {
+    "method": "ibot",
+    "cut": 589,
+    "replicates": [
+      {
+        "method": "ibot",
+        "cut": 589,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 4988,
+        "stretch": 54.12711563679803,
+        "stretch_full_bank": 54.093803876250455
+      },
+      {
+        "method": "ibot",
+        "cut": 589,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 4988,
+        "stretch": 53.89984683897698,
+        "stretch_full_bank": 53.8863634345573
+      }
+    ],
+    "stretch": 54.01336170485049
+  },
+  {
+    "method": "ibot",
+    "cut": 1000,
+    "replicates": [
+      {
+        "method": "ibot",
+        "cut": 1000,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 4887,
+        "stretch": 53.18663072551623,
+        "stretch_full_bank": 53.17897343132875
+      },
+      {
+        "method": "ibot",
+        "cut": 1000,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 4887,
+        "stretch": 52.88353609596458,
+        "stretch_full_bank": 52.868572706446116
+      }
+    ],
+    "stretch": 53.03486688769545
+  },
+  {
+    "method": "dinov2",
+    "cut": 25,
+    "replicates": [
+      {
+        "method": "dinov2",
+        "cut": 25,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 62.43239767952056,
+        "stretch_full_bank": 62.43239767952056
+      },
+      {
+        "method": "dinov2",
+        "cut": 25,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 62.57147096954162,
+        "stretch_full_bank": 62.57147096954162
+      }
+    ],
+    "stretch": 62.50189564295629
+  },
+  {
+    "method": "dinov2",
+    "cut": 115,
+    "replicates": [
+      {
+        "method": "dinov2",
+        "cut": 115,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 59.52761545030725,
+        "stretch_full_bank": 59.52761545030725
+      },
+      {
+        "method": "dinov2",
+        "cut": 115,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 59.76448421650036,
+        "stretch_full_bank": 59.76448421650036
+      }
+    ],
+    "stretch": 59.64593225045432
+  },
+  {
+    "method": "dinov2",
+    "cut": 252,
+    "replicates": [
+      {
+        "method": "dinov2",
+        "cut": 252,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 57.13523042075375,
+        "stretch_full_bank": 57.13523042075375
+      },
+      {
+        "method": "dinov2",
+        "cut": 252,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 57.317099750384685,
+        "stretch_full_bank": 57.317099750384685
+      }
+    ],
+    "stretch": 57.226092836114184
+  },
+  {
+    "method": "dinov2",
+    "cut": 589,
+    "replicates": [
+      {
+        "method": "dinov2",
+        "cut": 589,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 53.279349074909945,
+        "stretch_full_bank": 53.279349074909945
+      },
+      {
+        "method": "dinov2",
+        "cut": 589,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 5000,
+        "stretch": 53.890987411231585,
+        "stretch_full_bank": 53.890987411231585
+      }
+    ],
+    "stretch": 53.58429555639025
+  },
+  {
+    "method": "dinov2",
+    "cut": 1000,
+    "replicates": [
+      {
+        "method": "dinov2",
+        "cut": 1000,
+        "replicate": 0,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 4879,
+        "stretch": 51.88965449233421,
+        "stretch_full_bank": 51.82937814171927
+      },
+      {
+        "method": "dinov2",
+        "cut": 1000,
+        "replicate": 1,
+        "queries_requested": 5000,
+        "queries_scored": 5000,
+        "full_reference_queries": 4879,
+        "stretch": 52.029285163688705,
+        "stretch_full_bank": 51.97480152564692
+      }
+    ],
+    "stretch": 51.95942292430639
+  }
+]

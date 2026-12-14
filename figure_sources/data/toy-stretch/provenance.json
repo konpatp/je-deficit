@@ -1,0 +1,128 @@
+{
+  "frozen_input_manifest": {
+    "config": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/config.json",
+      "sha256": "2a8573f09c43e7405846533ffa71491ac9f24ef2a30729ede9b480fb25c6f35b"
+    },
+    "paths": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/report/all_path_scores.csv",
+      "sha256": "20991cd81fd1d031c38544deed96536e5f69fe1e1218b2f28a4e9ea3eb0012db"
+    },
+    "quality": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/report/all_quality.csv",
+      "sha256": "dfefcbe316a1688c89208c9051b7f6dd60b9fdf51d1f0d7b17a809149aab8f67"
+    },
+    "contexts": {
+      "path": "runs/path_stretch_generalization/wide-error-amplification-20261120-v1/all_contexts.csv",
+      "sha256": "72a1d832da76814ab7c4883c554e341dbe27ac9485a34aa33cb24154b5bdfeef"
+    },
+    "individual_errors": {
+      "path": "runs/path_stretch_generalization/wide-error-amplification-20261120-v1/individual_models.csv",
+      "sha256": "0db9adb057097b3d8c148df83c76be22307ed9c21da241a0b6d551093f81f5de"
+    },
+    "correlations": {
+      "path": "runs/path_stretch_generalization/wide-error-amplification-20261120-v1/within_target.csv",
+      "sha256": "4aec114cdde059f3fcb55bd421b715eb20c694774bd0e5c68aeba1423585cf46"
+    },
+    "amplification_protocol": {
+      "path": "runs/path_stretch_generalization/wide-error-amplification-20261120-v1/protocol.json",
+      "sha256": "d3e83768e44cc288c7df403c8385276ff9da7ce4f1fe5d9a4f13b5681ecc46eb"
+    },
+    "amplification_status": {
+      "path": "runs/path_stretch_generalization/wide-error-amplification-20261120-v1/status.json",
+      "sha256": "f6e9b2f3d4d3344e67879fae32f895a002d0e3ee00e26ddb7ebd51f0a42da1b1"
+    },
+    "registered_candidate_summary": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/report/candidate_summary.csv",
+      "sha256": "15935231f5b0c2752dbd15c0c41f475d741475edd9bf9b88518d9f0c4799bc0c"
+    },
+    "samples_gaussian": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/gaussian/data.pt",
+      "sha256": "74c4b14262859c5ff1ea33f9051217748aa4510c7e02ebe8f3f10ef811412e53"
+    },
+    "samples_two": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/two/data.pt",
+      "sha256": "77240a1f1f284fb4e1d2f7bbdecaec8f1fe101e483b1bc5fdfca87da4b43845a"
+    },
+    "samples_eight": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/eight/data.pt",
+      "sha256": "54d4d8f102380262be31db1a18ff4c5662f438fd4360ae45a2615c7493e9069d"
+    },
+    "samples_grid16": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/grid16/data.pt",
+      "sha256": "e07d2cb9fcfb47ee40c15f548e999e73e27bb86f0611f2864102d72ead2dcc04"
+    },
+    "samples_grid64": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/grid64/data.pt",
+      "sha256": "80cff3cd6f1c8cf95c08c9775173192afdb7a61a3f674c8adfd835cbcc048725"
+    },
+    "samples_ring": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/ring/data.pt",
+      "sha256": "76c98086238406f17edd2ef0ed326d196f004a886cc841808106a3502b409fb1"
+    },
+    "samples_arcs": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/arcs/data.pt",
+      "sha256": "f8cee210f45aff326cfbf3239774a240c783fc45d8b6c9a88248f5c62aae6d8b"
+    },
+    "samples_moons": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/moons/data.pt",
+      "sha256": "cf64203be98f60730f6093e1883aed34e4718bcce9d93fff892792d535985c87"
+    },
+    "samples_spiral": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/spiral/data.pt",
+      "sha256": "e323e630f7cd9ad9c57d6381ba954cfe22e7e57406f0408c126348d4ee6dffb8"
+    },
+    "samples_square": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/square/data.pt",
+      "sha256": "175c1925c5eb025966002fa0dabe1a56b454f6a70704f378a87270db11b6ee1d"
+    },
+    "samples_checker": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/checker/data.pt",
+      "sha256": "d2669cbac16951d448e30b5a74c9ce691c6cfbe8f0f9d39c2b872b4a99b67522"
+    },
+    "samples_nested": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/nested/data.pt",
+      "sha256": "4c73128698e9d6611fe6abc04f548626b152efa46a42494d4c83607072077620"
+    },
+    "samples_cross": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/cross/data.pt",
+      "sha256": "b2c712c113290c61df0c6fc7a8090e55a16d76dc6a802da5f7eef0137e8de054"
+    },
+    "samples_pinwheel": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/pinwheel/data.pt",
+      "sha256": "4792c8a4858ba9a18c50f8dee8839e62fa3e6da50a7e8eef3027378961301fd6"
+    },
+    "samples_flower": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/flower/data.pt",
+      "sha256": "b7fc293991748b1bb826f2c8dc7da4a6992d5cf91581b86251c30635a2dcb331"
+    },
+    "samples_ellipses": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/ellipses/data.pt",
+      "sha256": "8b0c390ea78aaad24248a2855ceb382970eef26cab142b3a3cc00c163cc301ac"
+    },
+    "samples_triangle": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/triangle/data.pt",
+      "sha256": "3e76d2c51f1bf79239f6d051ee237ad90efa544d3349bc85f752401787dcf9ef"
+    },
+    "samples_two-rings": {
+      "path": "runs/path_stretch_generalization/wide-representations-20261119-v1/targets/two-rings/data.pt",
+      "sha256": "3a94057cc81798eece088e805e912235584ebb99402d9845c659f9337ea11d19"
+    }
+  },
+  "display_samples": "Saved paired training points, 2048 per representation and target; first 1024 displayed.",
+  "measurement_policy": {
+    "choice": "decoder/random/rms, one unchanged choice for every target and both architectures",
+    "choice_status": "Existing pre-specified baseline, chosen for this exploratory presentation; not a new independently validated winning rule.",
+    "amplification": "K=2*A/L, where A and L are time-averaged decoded and latent MSE of trained denoising estimates relative to reference conditional latent means. Average three model seeds before dividing. This is an existing posttraining diagnostic, not a fresh injected-noise experiment.",
+    "quality": "Original common-coordinate squared sliced Wasserstein, 32768-point QMC final evaluation; average three model seeds before ranking.",
+    "training": "Seven non-control representations, 18 targets, 2 architectures, 3 seeds: 756 ranked models. Match data/optimizer/batch/update budgets within each architecture. 10000 updates and 65536 training samples.",
+    "score": "Original nine-node random true-pair paths; RMS normalized length through each exact decoder; arithmetic mean over three stored path banks.",
+    "comparisons": "Correlations within each fixed target and each architecture; descriptive means across targets, with no pooled across-target scatter or fitted predictor.",
+    "ranges": "Whiskers span three model seeds, not confidence intervals. Amplification points are ratios of three-seed mean errors.",
+    "numerical_flags": "All original flags retained. Square/radial-twist has two recorded latent-error numerical refinement flags, one per architecture. Recorded K sensitivity ranges are retained in CSV and marked by stars.",
+    "scope": "Original analytic-representation suite only. Separate joint-validation and tree-conditioning studies contribute no points.",
+    "new_training": false,
+    "new_amplification_measurements": false,
+    "paper_modified": false
+  }
+}

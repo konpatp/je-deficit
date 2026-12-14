@@ -1,0 +1,93 @@
+{
+  "N": 10000,
+  "classes": 1000,
+  "per_class": 10,
+  "scales": [
+    2,
+    4
+  ],
+  "coordinate_dimension": 4096,
+  "model": "FID Lottery SiT-B/2 EMA2M seed3279",
+  "sampler": "Euler20",
+  "endpoint_JE": "Eight original output Rademacher VJPs;decoder excluded",
+  "x": "Percentile rank of model endpoint JE at w1",
+  "y": "||Gw(z,c)-G1(z,c)||^2 /4096 in the same release-normalized VAE latent",
+  "bins": 20,
+  "points_per_bin": 500,
+  "median_mean_IQR": "Computed on original values,not logarithms;IQR is not CI",
+  "source_minimal_sha256": "4e61a15499ca6198af8504efc89b9aeab6963ababcca6ab3df8ec0f4e141e829",
+  "original_provenance": {
+    "utc": "2026-11-16T07:55:56.724776+00:00",
+    "independent_noises": 10000,
+    "classes": 1000,
+    "noises_per_class": 10,
+    "endpoint_JE_scales": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "source_fields": "<cluster path>",
+    "source_fields_sha256": "2841f3862b4c4af2bce1887e0b9bfd91ec409be55135a39b143e49079efa1fb7",
+    "raw_field_manifest": "<cluster path>",
+    "raw_field_manifest_sha256": "ca0f8c8282d67f0a3ed6e77d081e7a6ab5f9a5d3bf7dce0fb0af15ec05ace54f",
+    "source_sha256": "62126d3d8633a7fac93dda244ed2c499504dc7557da8e5403706c8f1d273ae11",
+    "input_identity": "Original durable IDs,labels and saved seeds matched exactly;no filtering/no interpolation",
+    "integral": "Left Euler sum of dt*||cond-uncond||^2 /4096;actual FP32 node differences accumulated in FP64",
+    "relative_norm": "sqrt(sum dt*||cond-uncond||^2 / sum dt*||cond||^2);instant ratios separately available",
+    "field_states": "Each w uses its own saved trajectory;both branches evaluated at identical x_w(t) within that w",
+    "predictions": "Release network velocities eps-data,all four channels;not clean-denoiser predictions",
+    "axes": "Fits use displayed coordinates;Spearman uses original values,raw Pearson also retained;all points retained",
+    "class_stats": "Ten independent draws/class;per-class estimates are exploratory;mean class rho weights all classes equally",
+    "ratio_coupling": "JE(w)/JE(1) shares JE(1) with the baseline;association does not establish causal effect",
+    "requested_times": [
+      0,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "actual_times": [
+      9.999999717180685e-10,
+      0.050000011920928955,
+      0.10000002384185791,
+      0.19999998807907104,
+      0.3999999761581421,
+      0.6000000238418579,
+      0.800000011920929
+    ],
+    "w8": {
+      "utc": "2026-11-16T07:55:55.482412+00:00",
+      "completed_noises": 10000,
+      "target": 10000,
+      "complete": true,
+      "report_complete": true,
+      "active_GPUs": 0,
+      "eta_minutes": 0,
+      "noises_per_second_per_GPU": 0.8016235240997891,
+      "estimator": "Eight original output Rademacher probes;full Euler20 VJP;strict FP32"
+    },
+    "endpoint_effect": {
+      "status": "complete",
+      "utc": "2026-11-16T07:52:52.565475+00:00",
+      "N": 10000,
+      "scales": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "baseline": "G1:class-conditional sampling without extra guidance;not unconditional w0",
+      "definition": "||G_w(z,c)-G_1(z,c)||^2 /4096",
+      "coordinates": "Native4096D release-normalized VAE latent;decoder excluded",
+      "precision": "Saved endpoints FP32;subtraction and squared-norm reductions FP64;no model evaluation",
+      "pairing": "Same durable noise ID,class,and original starting noise at every scale",
+      "raw_manifest_sha256": "ca0f8c8282d67f0a3ed6e77d081e7a6ab5f9a5d3bf7dce0fb0af15ec05ace54f",
+      "cache_sha256": "71131e6daeb76aa2b626b1d445356db8e9473ca70627f2154bdc5e8fa1a6b1bd",
+      "source_sha256": "f4e64349f0eb2126aeeea205268ad767e65c1ace69dd4ecfeb13fe69e90cc2d8",
+      "source": "All316 saved endpoint shards;each w follows its own complete Euler20 trajectory"
+    }
+  }
+}

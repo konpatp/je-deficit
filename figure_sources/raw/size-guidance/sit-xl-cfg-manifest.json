@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "figure_label": "fig:size-guidance",
+  "experiment": "released SiT-XL/2 CFG1,1.5,2,3,4 at20 Euler intervals",
+  "observations": 50000,
+  "observations_per_scale": 10000,
+  "individual_probe_energies": 400000,
+  "latent_dimensions": 4096,
+  "arrays": {
+    "cfg": "float64[50000]",
+    "ids": "int64[50000]",
+    "labels": "int64[50000]",
+    "JE_per_dim": "float64[50000]",
+    "probe_energy": "float64[50000,8], already divided by4096",
+    "DreamSim_NN": "float32[50000]",
+    "nearest_reference_id": "int64[50000]"
+  },
+  "x": "median over10000 inputs of the mean of8 output Rademacher ||J^T r||^2/4096",
+  "y": "mean exact nearest ImageNet training image DreamSim distance",
+  "parameters": 675129632,
+  "checkpoint_sha256": "e645b5cd82d1d645cfd9b7c96041b56b2a0aa61faed90c0869e79be02ab55aca",
+  "producer_commit": "2cf95a2fd0d9426db808cc6bdf08baa7d1f71bb9",
+  "pairing": "Same10K noises/probes within the five released XL scales;different cohort and checkpoint from other SiT trails",
+  "files": {
+    "sit-xl-cfg-10k-raw.npz": {
+      "sha256": "e12c28c9cc71272d3b510f1fc7e9eb80eef87fce554fd19debd7d65367b58c01",
+      "bytes": 3866205
+    },
+    "sit-xl-cfg-10k-raw.csv.gz": {
+      "sha256": "4b9ad0122a5df108457cab023baa6e473773f79504bf41e08c8a884ff04e85f8",
+      "bytes": 4923690
+    },
+    "sit-xl-cfg-summary.json": {
+      "sha256": "77ef1d10b0800cbe967ae4e0046e9881be056308c998ab305c152de1d38551f6",
+      "bytes": 2719
+    },
+    "sit-xl-cfg-protocol.json": {
+      "sha256": "9d214f7b05dfeacabbfce92c292f2d752a95ad282abe120b4dc2a87e0155091a",
+      "bytes": 6230
+    },
+    "sit-xl-cfg-recovery-validation.json": {
+      "sha256": "643411c834f84e253f909001378da981c8be4666a48d646cf45ea45e805e93e1",
+      "bytes": 1116
+    }
+  }
+}

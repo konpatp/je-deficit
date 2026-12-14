@@ -1,0 +1,54 @@
+{
+  "schema": "conditioning-pixel-path-stretch/2",
+  "source_sha256": "0d5b38e00fe2c601ec4b54de7e62012401ea795cf55ebed4d7337df3a92e2d0c",
+  "helper_sha256": "6efddeedcf180575cb6b431e808efd5b21465b64f8f68dbce2e3017675754062",
+  "inception_source_sha256": "d8cfab721085dfeed730e38d7ee084f378248cae257182a85a56e210be3529f8",
+  "cohort_sha256": "35f9b0cae7d96d8a3930e6a41f6775f1653f1f61b250f3d0a013c422f3d5e7b5",
+  "target_sha256": "ec40d0175eeab5038625ea8c2b321954c2b25092e2e89400b465b7ff5a65b6e1",
+  "calibration_sha256": "ff25ebc354f9c9171dd008def197135c7c7806654fcbad00e4a7e80d34accb63",
+  "image_manifest_sha256": "f346b43385fa657316d204add37a7d7d3d3a320cf78adacd72fb043c3e785939",
+  "image_index_sha256": "8b723208ecaf8605862df976b2029e09c6e38afc9f0af00ee442d708f6315701",
+  "archive": {
+    "path": "<cluster path>",
+    "bytes": 147897477120,
+    "recorded_sha256": "b08200a27a8e34218a0e58fde36b0fe8f73bc377f4acea2d91602057c3ca45bb",
+    "rehashed": false
+  },
+  "needed_ids_sha256": "5f33a3845b4d3c73a79f335979cab292e97b151309124efd35e7d4c1edeea722",
+  "queries": 5000,
+  "references": 512,
+  "replicates": 2,
+  "depths": [
+    0,
+    4,
+    6,
+    7,
+    9,
+    16
+  ],
+  "assignments": [
+    "wordnet",
+    "permuted"
+  ],
+  "path_nodes": 9,
+  "workers": 4,
+  "inception_batch": 64,
+  "path_chunk": 250,
+  "preprocessing": "Original indexed JPEG -> RGB -> ADM antialiased center crop 256 -> saved fixed horizontal flip.",
+  "input": "Original image pixels, not VAE reconstructions; uint8 RGB coordinates 0..255.",
+  "pairing": "Euclidean nearest among the same 512 query-excluded references per condition and replicate.",
+  "path": "Straight pixel interpolation at t=0,1/8,...,1; floor to uint8 for the existing FID Inception.",
+  "primary": "S = global pixel radial RMS * Inception path length / Euclidean pixel endpoint distance; geometric mean of replicate medians.",
+  "normalization": "Population sum of coordinate variances on the same fixed 16384 calibration images; no condition-specific rescaling.",
+  "numerics": "FP64 exact integer-valued dot products for pixel neighbours and distances; FP32 Inception with TF32; FP64 feature norms.",
+  "exclusion": "Distances <= 1e-6 times the case median excluded as numerical duplicates.",
+  "targets": "Existing latent-generator median JE/d and FID5K; no new generators or FID evaluations.",
+  "evaluation": "Pearson, log-log Pearson and Spearman across six depths, also excluding shared depth zero; no outcome-based selection.",
+  "cache": {
+    "images": 1216996,
+    "raw_bytes": 239271149568,
+    "block_size": 2048
+  },
+  "memory": "One shared RAM array, filled by sequential cache reads on four workers; no random scratch mmap reads during measurement.",
+  "cache_source": "<cluster path>"
+}

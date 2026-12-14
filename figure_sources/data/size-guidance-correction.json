@@ -1,0 +1,416 @@
+{
+ "baseline": {
+  "points": {
+   "iMF-B/2": [
+    4.470253944396973,
+    0.382787
+   ],
+   "iMF-B/2, ω 8": [
+    12.172369003295898,
+    0.3176932
+   ],
+   "iMF-XL/2": [
+    10.569046020507812,
+    0.35859169999999996
+   ],
+   "iMF-XL/2, ω 8": [
+    37.56645584106445,
+    0.312954
+   ],
+   "BigGAN-deep (pixel JE)": [
+    32.57672119140625,
+    0.3278359
+   ],
+   "BigGAN-deep, ψ 0.4": [
+    54.05443572998047,
+    0.2521517
+   ],
+   "GAT-XL/2": [
+    58.04532791374017,
+    0.3031433
+   ],
+   "GAT-XL/2, ψ 0.3": [
+    73.76234959912892,
+    0.2652338
+   ],
+   "GAT-S/2 (ours, 20 ep)": [
+    21.228104119569494,
+    0.36105200000000004
+   ],
+   "Drifting-B": [
+    145.38705444335938,
+    0.32232340000000004
+   ],
+   "Drifting-L": [
+    160.96612548828125,
+    0.31479880000000005
+   ],
+   "GAT-B/2": [
+    24.36069867505245,
+    0.344516357421875
+   ]
+  },
+  "params_M": {
+   "iMF-B/2": 88.9,
+   "iMF-XL/2": 610.4,
+   "GAT-S/2 (ours, 20 ep)": 29.4,
+   "GAT-XL/2": 602.0,
+   "BigGAN-deep (pixel JE)": 55.9,
+   "Drifting-B": 132.7,
+   "Drifting-L": 462.9,
+   "GAT-B/2": 116.8
+  },
+  "labels": {
+   "iMF-B/2": "iMF-B/2",
+   "iMF-XL/2": "iMF-XL/2",
+   "GAT-S/2 (ours, 20 ep)": "GAT-S/2",
+   "GAT-XL/2": "GAT-XL/2",
+   "Drifting-B": "Drifting-B",
+   "Drifting-L": "Drifting-L",
+   "GAT-B/2": "GAT-B/2"
+  },
+  "label_offsets": {
+   "iMF-B/2": [
+    9,
+    2,
+    "left"
+   ],
+   "iMF-XL/2": [
+    10,
+    6,
+    "left"
+   ],
+   "GAT-XL/2": [
+    10,
+    3,
+    "left"
+   ],
+   "Drifting-L": [
+    0,
+    -17,
+    "center"
+   ],
+   "GAT-S/2 (ours, 20 ep)": [
+    9,
+    7,
+    "left"
+   ],
+   "Drifting-B": [
+    -9,
+    6,
+    "right"
+   ],
+   "GAT-B/2": [
+    10,
+    9,
+    "left"
+   ]
+  },
+  "arrows": [
+   [
+    "iMF-B/2",
+    "iMF-B/2, ω 8",
+    "ω 8"
+   ],
+   [
+    "iMF-XL/2",
+    "iMF-XL/2, ω 8",
+    "ω 8"
+   ],
+   [
+    "GAT-XL/2",
+    "GAT-XL/2, ψ 0.3",
+    "ψ 0.3"
+   ],
+   [
+    "BigGAN-deep (pixel JE)",
+    "BigGAN-deep, ψ 0.4",
+    "BigGAN-deep, ψ 0.4 (pixel JE)"
+   ]
+  ],
+  "train": [
+   {
+    "family": "iMF",
+    "model": "iMF-B/2",
+    "points": [
+     [
+      3.729129305772125,
+      0.40697607421875,
+      40
+     ],
+     [
+      4.1091011627604015,
+      0.393435791015625,
+      80
+     ],
+     [
+      4.26776630919581,
+      0.389927490234375,
+      120
+     ],
+     [
+      4.228312086088933,
+      0.38639599609375,
+      160
+     ]
+    ],
+    "label": "our run, ω 1\nepoch 40 → 160"
+   },
+   {
+    "family": "iMF",
+    "model": "iMF-B/2",
+    "points": [
+     [
+      6.152769910836641,
+      0.36087353515625,
+      40
+     ],
+     [
+      7.827879047194248,
+      0.3412021484375,
+      80
+     ],
+     [
+      9.018599331327362,
+      0.334278076171875,
+      120
+     ],
+     [
+      9.752766041054114,
+      0.329177001953125,
+      160
+     ]
+    ],
+    "label": "our run, ω 8\nepoch 40 → 160"
+   },
+   {
+    "family": "GAT",
+    "model": "GAT-S/2 (ours, 20 ep)",
+    "points": [
+     [
+      10.51817025501737,
+      0.393271240234375,
+      3.996
+     ],
+     [
+      14.263218278936215,
+      0.375359375,
+      7.993
+     ],
+     [
+      18.26254979196944,
+      0.367421875,
+      11.989
+     ],
+     [
+      19.75488815576813,
+      0.363515869140625,
+      15.985
+     ],
+     [
+      21.228104119569494,
+      0.36105200000000004,
+      20.0
+     ]
+    ],
+    "label": "epoch 4 → 20",
+    "points_all": [
+     [
+      10.51817025501737,
+      0.393271240234375,
+      3.996
+     ],
+     [
+      14.263218278936215,
+      0.375359375,
+      7.993
+     ],
+     [
+      18.26254979196944,
+      0.367421875,
+      11.989
+     ],
+     [
+      19.75488815576813,
+      0.363515869140625,
+      15.985
+     ],
+     [
+      21.132645962878257,
+      0.3578759765625,
+      19.982
+     ],
+     [
+      21.301648973974093,
+      0.358677734375,
+      23.978
+     ],
+     [
+      23.043766000873717,
+      0.35603857421875,
+      27.974
+     ],
+     [
+      23.583509100069655,
+      0.353703369140625,
+      31.971
+     ]
+    ],
+    "note": "trail shown up to 20 epochs (the paper's standard); points_all keeps 24-32. The 20-epoch end is the 100k-noise measurement (the labelled GAT-S/2 point), not the trail's own 1k-noise 20-epoch value."
+   }
+  ],
+  "train_label_offsets": {
+   "our run, ω 8\nepoch 40 → 160": [
+    -8,
+    0,
+    "right"
+   ]
+  },
+  "provisional": {
+   "model": null,
+   "note": "GAT-B/2 stopped and reported at 20 epochs (step 50k), as in the paper; was provisional at epoch 12. Source: lipschitz-diffusion out/paper-plan/tl-gat/summary.csv, GAT-B/2 step 50000, je_w_median and dreamsim_nn_mean (FID-50k 10.81)."
+  },
+  "notes": "x = median JE over 100,000 noises (latent; GAT = style-code JE_w; Drifting = joint noise + code; BigGAN-deep = pixels, hollow). y = mean DreamSim distance to the nearest ImageNet training image. Training trails: our runs, same noises per checkpoint (1,000-10,000)."
+ },
+ "correction": {
+  "status": "complete",
+  "samples": 10000,
+  "total_nfe": 100,
+  "definition": {
+   "family": "sit",
+   "K": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "samples_per_K": 10000,
+   "solver": "deterministic Euler ODE",
+   "generation_NFE": 100,
+   "cfg": 1.0,
+   "estimator": "8 output Rademacher VJPs through all steps/corrections; FP32; TF32 off",
+   "coordinates": "native scaled VAE latent; squared Frobenius /4096",
+   "checkpoint_sha256": "8a290d50201ee44472a82da2ea5fc6ea553b268b1979d94b59377acf3f1bcd36",
+   "original_protocol_sha256": "9d6cf0716935068cf91283a1386cab6e09891d7b82f9b6261d1315255970f022",
+   "cohort_sha256": "a6207c0af35827ae01de982b72e58637abe63ff9f192a1c0591fdb7abe483f3c",
+   "collector_source_sha256": "c8e113a0cbac82a2a7d2fb2c805d1f06fbc802a017245aee38a7ed2d83ab34c3"
+  },
+  "scientific_sha256": "2e29fffb3efc3053ad7111315e4ff04816a9e101926fdab8418c602fffbd921f",
+  "reference_sha256": "8beec0da7944199edc49288340940ef9a8750a552fdfa2a2fb15eae7f213e940",
+  "K": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "points": [
+   {
+    "family": "sit",
+    "K": 0,
+    "samples": 10000,
+    "total_nfe": 100,
+    "JE_median": 3.7235822746004374,
+    "JE_mean": 135.31520467425386,
+    "JE_ci95": [
+     3.64330491951781,
+     3.8086679079980095
+    ],
+    "JE_p95": 55.32996768672175,
+    "JE_p99": 475.91296556546024,
+    "JE_max": 753752.6441517704,
+    "active_parameters": 675111184,
+    "DreamSim_NN_mean": 0.3319755723118782,
+    "DreamSim_NN_ci95": [
+     0.33064449270859364,
+     0.3332762175668776
+    ]
+   },
+   {
+    "family": "sit",
+    "K": 1,
+    "samples": 10000,
+    "total_nfe": 100,
+    "JE_median": 4.564531076547661,
+    "JE_mean": 138.64940561960944,
+    "JE_ci95": [
+     4.443955997284817,
+     4.690256088257999
+    ],
+    "JE_p95": 96.67543671699795,
+    "JE_p99": 924.5184854575696,
+    "JE_max": 489108.33319773205,
+    "active_parameters": 1350222369,
+    "DreamSim_NN_mean": 0.30977073348760603,
+    "DreamSim_NN_ci95": [
+     0.30845787749394776,
+     0.31112007639959455
+    ]
+   },
+   {
+    "family": "sit",
+    "K": 2,
+    "samples": 10000,
+    "total_nfe": 100,
+    "JE_median": 6.547505446559232,
+    "JE_mean": 176.29204104807252,
+    "JE_ci95": [
+     6.345313949602977,
+     6.774092783549073
+    ],
+    "JE_p95": 203.02315704760576,
+    "JE_p99": 1615.592003692495,
+    "JE_max": 323584.38114459644,
+    "active_parameters": 1350222369,
+    "DreamSim_NN_mean": 0.2916214753985405,
+    "DreamSim_NN_ci95": [
+     0.29034007145300506,
+     0.2929668858717382
+    ]
+   },
+   {
+    "family": "sit",
+    "K": 3,
+    "samples": 10000,
+    "total_nfe": 100,
+    "JE_median": 10.236458892072406,
+    "JE_mean": 2639.763159167803,
+    "JE_ci95": [
+     9.858164567906263,
+     10.617690133628582
+    ],
+    "JE_p95": 487.1327823604653,
+    "JE_p99": 5627.5850891118425,
+    "JE_max": 20936287.85511513,
+    "active_parameters": 1350222369,
+    "DreamSim_NN_mean": 0.27851053429841993,
+    "DreamSim_NN_ci95": [
+     0.27722953055202965,
+     0.27977772626131775
+    ]
+   },
+   {
+    "family": "sit",
+    "K": 4,
+    "samples": 10000,
+    "total_nfe": 100,
+    "JE_median": 16.519367473267206,
+    "JE_mean": 13126.133652312717,
+    "JE_ci95": [
+     15.710602115671056,
+     17.25614310137048
+    ],
+    "JE_p95": 1285.896982886495,
+    "JE_p99": 21263.893573898324,
+    "JE_max": 66706443.32319482,
+    "active_parameters": 1350222369,
+    "DreamSim_NN_mean": 0.2682544856727123,
+    "DreamSim_NN_ci95": [
+     0.26701610595822334,
+     0.2694827200338244
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "standard": "10,000 noises per dot: sample < 10 per class (noise_id = 100*class + sample); JE median and DreamSim-NN mean over the same noises",
+ "points": {
+  "iMF-B/2": [
+   4.5077178,
+   0.3837738989
+  ],
+  "iMF-B/2, \u03c9 8": [
+   12.261502499999999,
+   0.31858359410000003
+  ],
+  "iMF-XL/2": [
+   10.428468,
+   0.35914164860000003
+  ],
+  "iMF-XL/2, \u03c9 8": [
+   38.247868999999994,
+   0.31296858110000003
+  ],
+  "GAT-XL/2": [
+   57.050027622493374,
+   0.30266389157900003
+  ],
+  "GAT-XL/2, \u03c8 0.3": [
+   73.6110561592605,
+   0.26480678710519995
+  ],
+  "Drifting-B": [
+   145.46855774521828,
+   0.3223323730627
+  ],
+  "Drifting-L": [
+   161.572856888175,
+   0.31471662602180006
+  ],
+  "GAT-S/2 epoch 20": [
+   21.45805950848001,
+   0.36057768552319996
+  ],
+  "GAT-B/2 epoch 20": [
+   24.134095403735,
+   0.3450386475446
+  ]
+ },
+ "trails": {
+  "iMF-B/2 ours \u03c9 1": [
+   [
+    3.7291293000000003,
+    0.40756925260000004,
+    40
+   ],
+   [
+    4.109101150000001,
+    0.3946547298,
+    80
+   ],
+   [
+    4.2677663,
+    0.3906631095,
+    120
+   ],
+   [
+    4.2283121,
+    0.3865053201,
+    160
+   ]
+  ],
+  "GAT-S/2": [
+   [
+    10.387104,
+    0.3957321517,
+    3.996
+   ],
+   [
+    14.9246375,
+    0.3775783208,
+    7.993
+   ],
+   [
+    18.301223999999998,
+    0.3691648429,
+    11.989
+   ],
+   [
+    19.5870495,
+    0.3636108673,
+    15.985
+   ],
+   [
+    21.45805950848001,
+    0.36057768552319996,
+    19.982
+   ]
+  ],
+  "GAT-B/2": [
+   [
+    16.198337000000002,
+    0.3905432805,
+    3.996
+   ],
+   [
+    19.8832165,
+    0.36120310200000005,
+    7.993
+   ],
+   [
+    22.76204,
+    0.34820170559999997,
+    11.989
+   ],
+   [
+    25.158133,
+    0.3429279568,
+    15.985
+   ],
+   [
+    24.134095403735,
+    0.3450386475446,
+    19.982
+   ]
+  ]
+ },
+ "provenance": {
+  "iMF-B/2": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "rank-corr/ns-b1.csv",
+   "je": "je",
+   "note": "iMF-B/2 omega 1 (ns-b1), E41-bank JE 8 probes"
+  },
+  "iMF-B/2, \u03c9 8": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "rank-corr/ns-b8.csv",
+   "je": "je",
+   "note": "iMF-B/2 omega 8 (ns-b8)"
+  },
+  "iMF-XL/2": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "fig7-10k/imf-xl2-w1-100k.csv",
+   "je": "je",
+   "note": "iMF-XL/2 omega 1 (ns-xl1; DreamSim from its stored embeddings, fig7-10k)"
+  },
+  "iMF-XL/2, \u03c9 8": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "rank-corr/ns-xl8.csv",
+   "je": "je",
+   "note": "iMF-XL/2 omega 8 (ns-xl8)"
+  },
+  "GAT-XL/2": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "cfg-gat/p0-s1/per-image.csv",
+   "je": "je_w",
+   "note": "released GAT-XL/2 psi 0, JE_w"
+  },
+  "GAT-XL/2, \u03c8 0.3": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "cfg-gat/p0.3-s1/per-image.csv",
+   "je": "je_w",
+   "note": "released GAT-XL/2 psi 0.3, JE_w"
+  },
+  "Drifting-B": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "ns-drift/ns-drift-b/per-image.csv",
+   "je": "je_joint",
+   "note": "Drifting-B, joint noise + code JE"
+  },
+  "Drifting-L": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "ns-drift/ns-drift-l/per-image.csv",
+   "je": "je_joint",
+   "note": "Drifting-L, joint noise + code JE"
+  },
+  "GAT-S/2 epoch 20": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "ns-gat-sb/s2/per-image.csv",
+   "je": "je_w",
+   "note": "E47 GAT-S/2 EMA step 50,000, JE_w"
+  },
+  "GAT-B/2 epoch 20": {
+   "n_je": 10000,
+   "n_ds": 10000,
+   "file": "ns-gat-sb/b2/per-image.csv",
+   "je": "je_w",
+   "note": "E47 GAT-B/2 EMA step 50,000, JE_w"
+  }
+ },
+ "trail_notes": "iMF-B/2 ours: exp51 imfB-rcm-muon EMA, one step, omega 1, new decodes for all 10 samples per class; JE from model_je_per_image.npz joined by noise_id (fig7-10k/README.md). GAT trails: E47 EMA checkpoints, JE_w with each checkpoint's own code covariance, 8 probes, FP32; DreamSim lab standard (E12 ensemble over 1.28M ImageNet-train)."
+}

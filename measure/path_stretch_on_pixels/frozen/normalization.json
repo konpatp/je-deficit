@@ -1,0 +1,7 @@
+{
+  "dimension": 196608,
+  "global_variance": 4969.854633058429,
+  "global_radial_rms": 31258.809633387376,
+  "calibration_images": 16384,
+  "units": "RGB pixel coordinates 0..255; uniform scale and offset cancel in normalized stretch."
+}

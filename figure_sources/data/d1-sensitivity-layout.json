@@ -1,0 +1,29 @@
+{
+  "image": "d1-sensitivity-illustration.png",
+  "header_inches": 0.21,
+  "title_baseline_inches": 0.1,
+  "panels": [
+    {
+      "title": "(a) High stretch",
+      "center_fraction": 0.2613756613756614
+    },
+    {
+      "title": "(b) Low stretch",
+      "center_fraction": 0.7398941798941799
+    }
+  ],
+  "source_image_sha256": "bf533959fe5b66b99c93f325df558fd3488151562d46a2d23fdf9122b2a60191",
+  "source_image_pixels": [
+    3840,
+    2160
+  ],
+  "source": "Author-supplied image-4.png",
+  "meaning": {
+    "top": "Latent distributions and interpolation points",
+    "middle": "Illustrative decoded images",
+    "bottom": "Inception feature space"
+  },
+  "illustration": "Schematic distributions and correspondences; not measured interpolations.",
+  "printed_width": "columnwidth",
+  "title_pt": 10
+}

@@ -1,0 +1,162 @@
+{
+ "schema": "conditioning-path-stretch-on-pixels/1",
+ "definition": "Path stretch on pixels (App. eq:app-path-stretch-discrete) per conditioning hierarchy and cut: 5,000 queries paired with their nearest same-condition reference in pixel space (two banks of 512 references per condition, query excluded), original RGB interpolated at nine points and quantized to 8 bits, arc length in Inception features, one global pixel radius, geometric mean of the two banks' median stretches. Cut 1 is the shared unconditional root.",
+ "provenance": {
+  "commit": "f8c279c269c30f197746a2656a9df62bd970f4ae",
+  "script": "scripts/conditioning-frozen-stretch/score_frozen.py",
+  "export": "conditioning-stretch-comparison.json (learned values checked against learned-summary.json at full precision and D.4 at printed precision)",
+  "export_sha256": "06f049b83c900dfbf719aa397dcf37e7b68b617945df0b83308b3a8daab0d370"
+ },
+ "rows": [
+  {
+   "method": "wordnet",
+   "cut": 1,
+   "stretch": 67.2030869213053
+  },
+  {
+   "method": "wordnet",
+   "cut": 25,
+   "stretch": 64.23246318779246
+  },
+  {
+   "method": "wordnet",
+   "cut": 115,
+   "stretch": 61.37734091544785
+  },
+  {
+   "method": "wordnet",
+   "cut": 252,
+   "stretch": 57.932930066848094
+  },
+  {
+   "method": "wordnet",
+   "cut": 589,
+   "stretch": 54.71876247880321
+  },
+  {
+   "method": "wordnet",
+   "cut": 1000,
+   "stretch": 51.14148539245882
+  },
+  {
+   "method": "permuted",
+   "cut": 1,
+   "stretch": 67.2030869213053
+  },
+  {
+   "method": "permuted",
+   "cut": 25,
+   "stretch": 67.6867049484294
+  },
+  {
+   "method": "permuted",
+   "cut": 115,
+   "stretch": 67.56038556720472
+  },
+  {
+   "method": "permuted",
+   "cut": 252,
+   "stretch": 66.99626716890658
+  },
+  {
+   "method": "permuted",
+   "cut": 589,
+   "stretch": 66.9746195845306
+  },
+  {
+   "method": "permuted",
+   "cut": 1000,
+   "stretch": 67.21209895032378
+  },
+  {
+   "method": "mae",
+   "cut": 1,
+   "stretch": 67.2030869213053
+  },
+  {
+   "method": "mae",
+   "cut": 25,
+   "stretch": 61.6235048028094
+  },
+  {
+   "method": "mae",
+   "cut": 115,
+   "stretch": 58.53372693164904
+  },
+  {
+   "method": "mae",
+   "cut": 252,
+   "stretch": 55.96702713001794
+  },
+  {
+   "method": "mae",
+   "cut": 589,
+   "stretch": 52.6101572969497
+  },
+  {
+   "method": "mae",
+   "cut": 1000,
+   "stretch": 51.27499280965579
+  },
+  {
+   "method": "ibot",
+   "cut": 1,
+   "stretch": 67.2030869213053
+  },
+  {
+   "method": "ibot",
+   "cut": 25,
+   "stretch": 61.122902427842085
+  },
+  {
+   "method": "ibot",
+   "cut": 115,
+   "stretch": 58.21068017673633
+  },
+  {
+   "method": "ibot",
+   "cut": 252,
+   "stretch": 56.46035216739506
+  },
+  {
+   "method": "ibot",
+   "cut": 589,
+   "stretch": 54.01336170485049
+  },
+  {
+   "method": "ibot",
+   "cut": 1000,
+   "stretch": 53.03486688769545
+  },
+  {
+   "method": "dinov2",
+   "cut": 1,
+   "stretch": 67.2030869213053
+  },
+  {
+   "method": "dinov2",
+   "cut": 25,
+   "stretch": 62.50189564295629
+  },
+  {
+   "method": "dinov2",
+   "cut": 115,
+   "stretch": 59.64593225045432
+  },
+  {
+   "method": "dinov2",
+   "cut": 252,
+   "stretch": 57.226092836114184
+  },
+  {
+   "method": "dinov2",
+   "cut": 589,
+   "stretch": 53.58429555639025
+  },
+  {
+   "method": "dinov2",
+   "cut": 1000,
+   "stretch": 51.95942292430639
+  }
+ ]
+}

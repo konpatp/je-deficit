@@ -1,0 +1,738 @@
+{
+ "schema": "jepaper-figures@1",
+ "note": "One entry per paper figure; paper_sha256 is the asset the paper includes, kept in reference/paper/.",
+ "figures": {
+  "conditioning-endpoint": {
+   "label": "fig:conditioning-endpoint-je",
+   "source": "figure_sources/conditioning_representations_100k.py",
+   "input": "data/conditioning-representations-100k.json",
+   "input_option": "--data",
+   "arguments": [
+    "--families",
+    "wordnet,permuted,ibot"
+   ],
+   "generated_stem": "conditioning-representations-100k",
+   "paper_asset": "figures/conditioning_endpoint_je_ibot_median.pdf",
+   "paper_sha256": "882b778cd0070525653dedca427a0944870319974417ed345dc8b25df4eb2a74",
+   "files": [
+    "data/conditioning-representations-100k.json",
+    "figure_sources/conditioning_representations_100k.py",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "tools/paper_fonts.py"
+   ]
+  },
+  "conditioning-representations-100k": {
+   "label": "fig:app-conditioning-representations",
+   "source": "figure_sources/conditioning_representations_100k.py",
+   "input": "data/conditioning-representations-100k.json",
+   "input_option": "--data",
+   "generated_stem": "conditioning-representations-100k",
+   "paper_asset": "figures/conditioning_representations_100k.pdf",
+   "paper_sha256": "96ac7f053505645974c34120e80e8b3b5e4a92a42a8f8988001fd2889911b270",
+   "files": [
+    "data/conditioning-representations-100k.json",
+    "figure_sources/conditioning_representations_100k.py",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "tools/paper_fonts.py"
+   ]
+  },
+  "wordnet-path-stretch": {
+   "label": "fig:app-wordnet-path-stretch",
+   "source": "figure_sources/conditioning_wordnet_path_stretch.py",
+   "input": "data/conditioning-path-stretch-on-pixels.json",
+   "input_option": "--stretch",
+   "arguments": [
+    "--je",
+    "data/conditioning-representations-100k.json"
+   ],
+   "generated_stem": "conditioning_endpoint_je_median_d3",
+   "paper_asset": "figures/conditioning_endpoint_je_median_d3.pdf",
+   "paper_sha256": "1524fef6b1db0f079c0e28bc84185f7de1da64bd8853d642140ec9ec9b449658",
+   "files": [
+    "data/conditioning-path-stretch-on-pixels.json",
+    "data/conditioning-representations-100k.json",
+    "figure_sources/conditioning_wordnet_path_stretch.py",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "tools/paper_fonts.py"
+   ]
+  },
+  "wordnet": {
+   "label": "fig:wordnet-hierarchy",
+   "source": "figure_sources/wordnet_training.py",
+   "input": "figure_sources/data/wordnet-hierarchy.json",
+   "input_option": "--hierarchy",
+   "generated_stem": "wordnet-training-single-column",
+   "files": [
+    "figure_sources/data/wordnet-hierarchy.json",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figure_sources/wordnet_training.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/wordnet_training_hierarchy.pdf",
+   "paper_sha256": "920dae389933bfb2950b36767b011c00ef7665c775e9557643278155588b60cf"
+  },
+  "wordnet-depths": {
+   "label": "fig:wordnet-depth-proportions",
+   "source": "figure_sources/wordnet_proportions.py",
+   "input": "figure_sources/data/wordnet-depth-proportions.json",
+   "input_option": "--data",
+   "generated_stem": "wordnet-depth-proportions",
+   "files": [
+    "figure_sources/data/wordnet-depth-proportions.json",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figure_sources/wordnet_proportions.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/wordnet_depth_proportions.pdf",
+   "paper_sha256": "a77f744ef0c4ad41b5097e526b2ac67d7b383737acb459f23d67305dc9b812e9"
+  },
+  "size-guidance": {
+   "label": "fig:size-guidance",
+   "source": "figure_sources/size_guidance_split.py",
+   "input": "figure_sources/data/size-guidance-correction.json",
+   "input_option": "--data",
+   "arguments": [
+    "--only",
+    "size_guidance_by_intervention_stacked"
+   ],
+   "generated_stem": "size_guidance_by_intervention_stacked",
+   "files": [
+    "figure_sources/README-size-guidance-xl-cfg.md",
+    "figure_sources/README-size-guidance.md",
+    "figure_sources/data/k10-measurements.json",
+    "figure_sources/data/sit-jorge.json",
+    "figure_sources/data/sit-training.json",
+    "figure_sources/data/sit-xl-cfg.json",
+    "figure_sources/data/size-guidance-correction.json",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figure_sources/raw/size-guidance/baseline-retained-points.json",
+    "figure_sources/raw/size-guidance/manifest.json",
+    "figure_sources/raw/size-guidance/sit-k0-4-10k-raw.csv.gz",
+    "figure_sources/raw/size-guidance/sit-k0-4-10k-raw.npz",
+    "figure_sources/raw/size-guidance/sit-summary.json",
+    "figure_sources/raw/size-guidance/sit-training-je.npz",
+    "figure_sources/raw/size-guidance/sit-xl-cfg-10k-raw.csv.gz",
+    "figure_sources/raw/size-guidance/sit-xl-cfg-10k-raw.npz",
+    "figure_sources/raw/size-guidance/sit-xl-cfg-manifest.json",
+    "figure_sources/raw/size-guidance/sit-xl-cfg-protocol.json",
+    "figure_sources/raw/size-guidance/sit-xl-cfg-recovery-validation.json",
+    "figure_sources/raw/size-guidance/sit-xl-cfg-summary.json",
+    "figure_sources/size_guidance_compact.py",
+    "figure_sources/size_guidance_correction.py",
+    "figure_sources/size_guidance_data.py",
+    "figure_sources/size_guidance_split.py",
+    "figure_sources/size_guidance_split_labels.py",
+    "figure_sources/size_guidance_xl_cfg_data.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/size_guidance_by_intervention_stacked.pdf",
+   "paper_sha256": "bc9e55adf2241173ac005925bae7f930769c0ff3db66e67e557918871954f863"
+  },
+  "cfg-lowje-interpolation": {
+   "label": "fig:noise-interpolation-cfg",
+   "source": "figure_sources/cfg_lowje_interpolation.py",
+   "input": "figure_sources/data/cfg-lowje-interpolation.json",
+   "input_option": "--data",
+   "generated_stem": "cfg-lowje-interpolation",
+   "files": [
+    "figure_sources/README-cfg.md",
+    "figure_sources/cfg_figure_style.py",
+    "figure_sources/cfg_lowje_interpolation.py",
+    "figure_sources/data/cfg-leopard/w1-a00.png",
+    "figure_sources/data/cfg-leopard/w1-a01.png",
+    "figure_sources/data/cfg-leopard/w1-a02.png",
+    "figure_sources/data/cfg-leopard/w1-a03.png",
+    "figure_sources/data/cfg-leopard/w1-a04.png",
+    "figure_sources/data/cfg-leopard/w1-a05.png",
+    "figure_sources/data/cfg-leopard/w1-a06.png",
+    "figure_sources/data/cfg-leopard/w1-a07.png",
+    "figure_sources/data/cfg-leopard/w1-a08.png",
+    "figure_sources/data/cfg-leopard/w1-a09.png",
+    "figure_sources/data/cfg-leopard/w1-a10.png",
+    "figure_sources/data/cfg-leopard/w1-a11.png",
+    "figure_sources/data/cfg-leopard/w1-a12.png",
+    "figure_sources/data/cfg-leopard/w1-a13.png",
+    "figure_sources/data/cfg-leopard/w1-a14.png",
+    "figure_sources/data/cfg-leopard/w1-a15.png",
+    "figure_sources/data/cfg-leopard/w1-a16.png",
+    "figure_sources/data/cfg-leopard/w8-a00.png",
+    "figure_sources/data/cfg-leopard/w8-a01.png",
+    "figure_sources/data/cfg-leopard/w8-a02.png",
+    "figure_sources/data/cfg-leopard/w8-a03.png",
+    "figure_sources/data/cfg-leopard/w8-a04.png",
+    "figure_sources/data/cfg-leopard/w8-a05.png",
+    "figure_sources/data/cfg-leopard/w8-a06.png",
+    "figure_sources/data/cfg-leopard/w8-a07.png",
+    "figure_sources/data/cfg-leopard/w8-a08.png",
+    "figure_sources/data/cfg-leopard/w8-a09.png",
+    "figure_sources/data/cfg-leopard/w8-a10.png",
+    "figure_sources/data/cfg-leopard/w8-a11.png",
+    "figure_sources/data/cfg-leopard/w8-a12.png",
+    "figure_sources/data/cfg-leopard/w8-a13.png",
+    "figure_sources/data/cfg-leopard/w8-a14.png",
+    "figure_sources/data/cfg-leopard/w8-a15.png",
+    "figure_sources/data/cfg-leopard/w8-a16.png",
+    "figure_sources/data/cfg-lowje-interpolation.json",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/cfg-lowje-interpolation.pdf",
+   "paper_sha256": "b3036c2e07536b994f9c769a1265ce971604887b436fd09052571b2e9edc9b0b"
+  },
+  "cfg-final-intervention": {
+   "label": "fig:je-after-cfg-correlation",
+   "source": "figure_sources/cfg_final_intervention.py",
+   "input": "figure_sources/data/cfg-final-intervention.npz",
+   "input_option": "--data",
+   "arguments": [
+    "--y",
+    "rms",
+    "--stem",
+    "cfg-final-intervention-rms"
+   ],
+   "generated_stem": "cfg-final-intervention-rms",
+   "files": [
+    "figure_sources/README-cfg.md",
+    "figure_sources/cfg_figure_style.py",
+    "figure_sources/cfg_final_intervention.py",
+    "figure_sources/data/cfg-final-intervention.json",
+    "figure_sources/data/cfg-final-intervention.npz",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/cfg-final-intervention-rms.pdf",
+   "paper_sha256": "5a601a69f6edb4902208a7973031755e66d33cfd9eeae622d9a8bf37d3c3ff98"
+  },
+  "path-stretch-geometry": {
+   "label": "fig:app-path-stretch-geometry",
+   "source": "figure_sources/d1_sensitivity_illustration.py",
+   "input": "figure_sources/data/d1-sensitivity-layout.json",
+   "input_option": "--data",
+   "generated_stem": "d1_sensitivity",
+   "files": [
+    "figure_sources/README-d1-sensitivity.txt",
+    "figure_sources/d1_sensitivity_illustration.py",
+    "figure_sources/data/d1-sensitivity-illustration.png",
+    "figure_sources/data/d1-sensitivity-layout.json",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d1_sensitivity.pdf",
+   "paper_sha256": "7b49952aaef2466060c6a3265fdfb2807b7a308b98744dc01139ac0cbcc27db4"
+  },
+  "toy-stretch-grid-1": {
+   "label": "fig:app-toy-stretch-grid-1",
+   "source": "figure_sources/toy_stretch.py",
+   "input": "figure_sources/data/toy-stretch/measurements.json",
+   "input_option": "--data",
+   "arguments": [
+    "--only",
+    "grid-1"
+   ],
+   "generated_stem": "toy_stretch_grid_1",
+   "extensions": [
+    "pdf",
+    "png"
+   ],
+   "files": [
+    "figure_sources/README-toy-stretch.txt",
+    "figure_sources/data/toy-stretch/measurements.json",
+    "figure_sources/data/toy-stretch/provenance.json",
+    "figure_sources/data/toy-stretch/samples.npz",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figure_sources/toy_stretch.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/toy_stretch_grid_1.pdf",
+   "paper_sha256": "2df1f00f198c7193ba8ffd012560fbac88690699c3d0ed19ea5f7b1e503e0944"
+  },
+  "toy-stretch-grid-2": {
+   "label": "fig:app-toy-stretch-grid-2",
+   "source": "figure_sources/toy_stretch.py",
+   "input": "figure_sources/data/toy-stretch/measurements.json",
+   "input_option": "--data",
+   "arguments": [
+    "--only",
+    "grid-2"
+   ],
+   "generated_stem": "toy_stretch_grid_2",
+   "extensions": [
+    "pdf",
+    "png"
+   ],
+   "files": [
+    "figure_sources/README-toy-stretch.txt",
+    "figure_sources/data/toy-stretch/measurements.json",
+    "figure_sources/data/toy-stretch/provenance.json",
+    "figure_sources/data/toy-stretch/samples.npz",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figure_sources/toy_stretch.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/toy_stretch_grid_2.pdf",
+   "paper_sha256": "66dc823cb4f0dd4d40b8b4f60909c63080b94e8a545b1f26963eb9eb4d279d6b"
+  },
+  "toy-stretch-grid-3": {
+   "label": "fig:app-toy-stretch-grid-3",
+   "source": "figure_sources/toy_stretch.py",
+   "input": "figure_sources/data/toy-stretch/measurements.json",
+   "input_option": "--data",
+   "arguments": [
+    "--only",
+    "grid-3"
+   ],
+   "generated_stem": "toy_stretch_grid_3",
+   "extensions": [
+    "pdf",
+    "png"
+   ],
+   "files": [
+    "figure_sources/README-toy-stretch.txt",
+    "figure_sources/data/toy-stretch/measurements.json",
+    "figure_sources/data/toy-stretch/provenance.json",
+    "figure_sources/data/toy-stretch/samples.npz",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figure_sources/toy_stretch.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/toy_stretch_grid_3.pdf",
+   "paper_sha256": "8046cdbfd6b4c9e1927d02bd39157e79003dc4e93462bd9051e836ffcb9a3328"
+  },
+  "toy-stretch-summary": {
+   "label": "fig:app-toy-stretch-summary",
+   "source": "figure_sources/toy_stretch.py",
+   "input": "figure_sources/data/toy-stretch/measurements.json",
+   "input_option": "--data",
+   "arguments": [
+    "--only",
+    "summary"
+   ],
+   "generated_stem": "toy_stretch_summary",
+   "extensions": [
+    "pdf",
+    "png"
+   ],
+   "files": [
+    "figure_sources/README-toy-stretch.txt",
+    "figure_sources/data/toy-stretch/measurements.json",
+    "figure_sources/data/toy-stretch/provenance.json",
+    "figure_sources/data/toy-stretch/samples.npz",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figure_sources/toy_stretch.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/toy_stretch_summary.pdf",
+   "paper_sha256": "36858482845995a68e7b0972afaf4453d7f9f713d5c3d561c7a34a43177ba8b4"
+  },
+  "decoder-generator-geometry": {
+   "label": "fig:app-decoder-generator-geometry",
+   "source": "figure_sources/d2_geometry.py",
+   "generated_stem": "d2_geometry",
+   "files": [
+    "figure_sources/README-d2.txt",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/d2_geometry.py",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf"
+   ],
+   "paper_asset": "figures/d2_geometry.pdf",
+   "paper_sha256": "0f0c01693f89e7cbebf271c99ef3f5b9d93856a9fc6e48ba07f05894d598404a"
+  },
+  "path-stretch-fid": {
+   "source": "figure_sources/path_stretch_single.py",
+   "label": "fig:path-stretch-fid",
+   "input": "data/d1-imagenet.json",
+   "input_option": "--data",
+   "generated_stem": "path_stretch_single_leaderboard20",
+   "extensions": [
+    "pdf"
+   ],
+   "files": [
+    "data/d1-imagenet.json",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/path_stretch_single.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/path_stretch_single_leaderboard20.pdf",
+   "paper_sha256": "6013edf8c16972fa481d8ff807f68bc0fe4d10424c9d09c06d74310bacde3ef7"
+  },
+  "path-stretch-ifid-holdouts": {
+   "source": "figure_sources/d1_imagenet_figures.py",
+   "label": "fig:app-path-stretch-ifid",
+   "input": "data/d1-imagenet.json",
+   "input_option": "--data",
+   "generated_stem": "d1_heldout",
+   "extensions": [
+    "pdf"
+   ],
+   "files": [
+    "data/d1-imagenet.json",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d1_heldout_leaderboard20.pdf",
+   "paper_sha256": "697982e636f516e5e9bbf31c25aa16c485c1355dba8c0f8123bd651ef083c1c7"
+  },
+  "path-stretch-je": {
+   "source": "figure_sources/d1_path_je_all25.py",
+   "label": "fig:app-path-stretch-je",
+   "input": "data/d1-path-je-all25/measurements.json",
+   "input_option": "--data",
+   "generated_stem": "d1_path_je",
+   "extensions": [
+    "pdf"
+   ],
+   "files": [
+    "data/d1-imagenet.json",
+    "data/d1-path-je-all25/measurements.json",
+    "data/d1-path-je-all25/paths.npz",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/d1_path_je_all25.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d1_path_je_leaderboard20.pdf",
+   "paper_sha256": "7dd911357a0b0d36abefaca81b2ce49fd1fb7cfbb864fd3baf2535be3f760e55"
+  },
+  "decoder-generator-on-policy-je": {
+   "source": "figure_sources/d2_figures.py",
+   "label": "fig:repa-je-comparison",
+   "input": "data/d2-measurements.json",
+   "input_option": "--data",
+   "generated_stem": "d2_on_policy_je",
+   "extensions": [
+    "pdf"
+   ],
+   "arguments": [
+    "--comparison",
+    "on-policy-je"
+   ],
+   "files": [
+    "data/d1-imagenet.json",
+    "data/d2-measurements.json",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/d2_figures.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d2_on_policy_je_leaderboard20.pdf",
+   "paper_sha256": "52d9697ac6114d41da5c24613e95095e96669e01055eceb471d25e3a2ed4dd08"
+  },
+  "decoder-generator-on-policy-stretch": {
+   "source": "figure_sources/d2_figures.py",
+   "label": "fig:app-decoder-generator-stretch",
+   "input": "data/d2-measurements.json",
+   "input_option": "--data",
+   "generated_stem": "d2_on_policy_stretch",
+   "extensions": [
+    "pdf"
+   ],
+   "arguments": [
+    "--comparison",
+    "on-policy-stretch"
+   ],
+   "files": [
+    "data/d1-imagenet.json",
+    "data/d2-measurements.json",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/d2_figures.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d2_on_policy_stretch_leaderboard20.pdf",
+   "paper_sha256": "fa652221a145cd246e93bfc416d9e65e5bcc85b9eada7d4fc186d54a6dd98c4b"
+  },
+  "decoder-generator-inception-je": {
+   "source": "figure_sources/d2_figures.py",
+   "label": "fig:app-decoder-generator-inception-je",
+   "input": "data/d2-measurements.json",
+   "input_option": "--data",
+   "generated_stem": "d2_inception_je",
+   "extensions": [
+    "pdf"
+   ],
+   "arguments": [
+    "--comparison",
+    "inception-je"
+   ],
+   "files": [
+    "data/d1-imagenet.json",
+    "data/d2-measurements.json",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/d2_figures.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d2_inception_je_leaderboard20.pdf",
+   "paper_sha256": "1893213363a6c97b30fa8ff623699925aaef94fd7478ac3ee083e139d41a0a91"
+  },
+  "decoder-generator-pixel-je": {
+   "source": "figure_sources/d2_figures.py",
+   "label": "fig:app-decoder-generator-pixel-je",
+   "input": "data/d2-measurements.json",
+   "input_option": "--data",
+   "generated_stem": "d2_pixel_je",
+   "extensions": [
+    "pdf"
+   ],
+   "arguments": [
+    "--comparison",
+    "pixel-je"
+   ],
+   "files": [
+    "data/d1-imagenet.json",
+    "data/d2-measurements.json",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/d2_figures.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d2_pixel_je_leaderboard20.pdf",
+   "paper_sha256": "accf845dc6521bfda1bd7e8c44df81d5f6ea55614f7e7d6503b1f26f15b26e5a"
+  },
+  "d1-feature-geometries": {
+   "source": "figure_sources/d1_feature_geometries.py",
+   "label": "fig:app-path-stretch-features",
+   "input": "data/d1-feature-geometries.csv",
+   "input_option": "--data",
+   "generated_stem": "d1_feature_geometries",
+   "extensions": [
+    "pdf"
+   ],
+   "files": [
+    "data/d1-feature-geometries.csv",
+    "data/d1-imagenet.json",
+    "figure_sources/d1_feature_geometries.py",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d1_feature_geometries_leaderboard20.pdf",
+   "paper_sha256": "be6f8c88c414ecb6debf6dae27bb33ebfb0923c392ddad0ba233487828e13a2f"
+  },
+  "path-stretch-fid-replication": {
+   "source": "figure_sources/d1_imagenet_figures.py",
+   "label": "fig:app-path-stretch-fid-replication",
+   "input": "data/d1-imagenet.json",
+   "input_option": "--data",
+   "generated_stem": "d1_fid_replication",
+   "extensions": [
+    "pdf"
+   ],
+   "files": [
+    "data/d1-imagenet.json",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d1_fid_replication_leaderboard20.pdf",
+   "paper_sha256": "2e69e7d839d113ba045718b324b7c9f4d10eb03d9017079cd0ec3e22dafbca7a"
+  },
+  "path-stretch-ifid-direct": {
+   "source": "figure_sources/d1_imagenet_figures.py",
+   "label": "fig:app-path-stretch-ifid-direct",
+   "input": "data/d1-imagenet.json",
+   "input_option": "--data",
+   "generated_stem": "d1_ifid_comparison",
+   "extensions": [
+    "pdf"
+   ],
+   "files": [
+    "data/d1-imagenet.json",
+    "figure_sources/d1_imagenet_figures.py",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/leaderboard_type.py",
+    "figure_sources/representation_stretch_compact.py",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/d1_ifid_comparison_leaderboard20.pdf",
+   "paper_sha256": "702b5303d823237479e182c82abaaba4fa9c0abc425cbf835551d6d3be8ff153"
+  },
+  "noise-selection-families": {
+   "source": "figures/noise-selection/build_noise_selection.py",
+   "label": "fig:noise-selection-families",
+   "generated_stem": "noise_selection_arxiv",
+   "input": "data/noise-selection/deciles.csv",
+   "input_option": "--data",
+   "files": [
+    "figures/noise-selection/build_noise_selection.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "data/noise-selection/deciles.csv",
+    "data/noise-selection/je_per_image.npz",
+    "data/noise-selection/sit_dreamsim_mean_deciles.csv",
+    "data/noise-selection/sit_jorge.csv",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/noise_selection_arxiv.pdf",
+   "paper_sha256": "b1b9520692eca081e7a75a58aaf1129423e076ff66ab05dc9efee77656449eed"
+  },
+  "noise-heuristics-guided-100k": {
+   "source": "figures/noise-heuristics/build_noise_heuristics_options.py",
+   "label": "fig:noise-heuristics-comparison",
+   "generated_stem": "cfg2_range_100k",
+   "arguments": [
+    "C",
+    "--data",
+    "data/guided100k/options_k5.json",
+    "--name",
+    "cfg2_range_100k"
+   ],
+   "files": [
+    "figures/noise-heuristics/build_noise_heuristics_options.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "data/guided100k/options_k5.json",
+    "data/guided100k/scores.npz",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/leaderboard_type.py"
+   ],
+   "paper_asset": "figures/cfg2_range_100k.pdf",
+   "paper_sha256": "1efb2fa68761fff0fa6c32884c6c56bcb72b930a20c8af3b6cf1998ec11cd3ca"
+  },
+  "noise-heuristics-buckets-guided-100k": {
+   "source": "figures/noise-heuristics/build_noise_heuristics_options.py",
+   "label": "working paper: guided 100k buckets and histograms (option D)",
+   "generated_stem": "noise_heuristics_buckets_guided100k",
+   "arguments": [
+    "D",
+    "--data",
+    "data/guided100k/options_k5.json",
+    "--name",
+    "noise_heuristics_buckets_guided100k"
+   ],
+   "files": [
+    "figures/noise-heuristics/build_noise_heuristics_options.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "data/guided100k/options_k5.json",
+    "data/guided100k/scores.npz",
+    "figure_sources/d1_paper_fonts.py",
+    "figure_sources/leaderboard_type.py"
+   ],
+   "paper_asset": "figures/noise_heuristics_buckets_guided100k.pdf",
+   "paper_sha256": "b01736256e1a767f22c4184ef57a595be539c8f685eb6ea703e1a8d44e6425d0"
+  }
+ }
+}

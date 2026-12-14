@@ -1,0 +1,75 @@
+{
+  "status": "complete",
+  "protocol_sha256": "1a522a0ff2a167ea24371c7768436d6981327cd37c9bb77782f8cb3d4c60dfa4",
+  "checkpoint": {
+    "file": "<cluster path>",
+    "sha256": "e645b5cd82d1d645cfd9b7c96041b56b2a0aa61faed90c0869e79be02ab55aca",
+    "bytes": 2700608707,
+    "url": "https://www.dl.dropboxusercontent.com/scl/fi/as9oeomcbub47de5g4be0/SiT-XL-2-256.pt?rlkey=uxzxmpicu46coq3msb17b9ofa&dl=0"
+  },
+  "rows": [
+    {
+      "model": "SiT-XL/2 (official release)",
+      "cfg": 1.0,
+      "steps": 20,
+      "samples": 10000,
+      "JE_median": 2.284708532481356,
+      "JE_mean": 17.82086753101773,
+      "JE_q10": 0.9614251611834943,
+      "JE_q90": 10.762083733636626,
+      "DreamSim_NN_mean": 0.3433256067156792,
+      "DreamSim_NN_median": 0.34997305274009705
+    },
+    {
+      "model": "SiT-XL/2 (official release)",
+      "cfg": 1.5,
+      "steps": 20,
+      "samples": 10000,
+      "JE_median": 3.500593900448723,
+      "JE_mean": 38.78316072275421,
+      "JE_q10": 1.1374174145005775,
+      "JE_q90": 25.38088515091778,
+      "DreamSim_NN_mean": 0.29321567738652227,
+      "DreamSim_NN_median": 0.2907281219959259
+    },
+    {
+      "model": "SiT-XL/2 (official release)",
+      "cfg": 2.0,
+      "steps": 20,
+      "samples": 10000,
+      "JE_median": 4.889263413240018,
+      "JE_mean": 584.240986035088,
+      "JE_q10": 1.3135654468371318,
+      "JE_q90": 45.426090587269044,
+      "DreamSim_NN_mean": 0.26222064559459685,
+      "DreamSim_NN_median": 0.2544250190258026
+    },
+    {
+      "model": "SiT-XL/2 (official release)",
+      "cfg": 3.0,
+      "steps": 20,
+      "samples": 10000,
+      "JE_median": 9.050081712540539,
+      "JE_mean": 908.208861113669,
+      "JE_q10": 1.745628593883581,
+      "JE_q90": 124.29890967301422,
+      "DreamSim_NN_mean": 0.23203806009292602,
+      "DreamSim_NN_median": 0.2218773066997528
+    },
+    {
+      "model": "SiT-XL/2 (official release)",
+      "cfg": 4.0,
+      "steps": 20,
+      "samples": 10000,
+      "JE_median": 13.842990922639926,
+      "JE_mean": 1034.009849332399,
+      "JE_q10": 2.354740790807842,
+      "JE_q90": 234.4030001934009,
+      "DreamSim_NN_mean": 0.22178288787007333,
+      "DreamSim_NN_median": 0.21010872721672058
+    }
+  ],
+  "comparisons": "Same nominal Euler20/10K/VJP8/FP32 metrics as B; original B implementation/grid/guidance precision not recovered. Different checkpoint training history. Do not describe as a controlled model-size-only comparison.",
+  "scores_sha256": "e12c28c9cc71272d3b510f1fc7e9eb80eef87fce554fd19debd7d65367b58c01",
+  "raw_manifest_sha256": "d2d2187a9b0f14549973423c6e2db54ebf0347ac840b78d60d525ecd7bb809b8"
+}

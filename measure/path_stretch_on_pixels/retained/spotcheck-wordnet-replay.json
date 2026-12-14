@@ -1,0 +1,15 @@
+{
+  "commit": "ef44aed7c52b976c565635de7b4f460043aa853c (lipschitz-diffusion; scripts identical to measure/path_stretch_on_pixels)",
+  "command": "replay_wordnet.py --run <retained WordNet run> --out <new dir>",
+  "result": {
+    "conditions": 25,
+    "original": 64.23246318779246,
+    "replayed": 64.23246318779246,
+    "replicate_medians": [
+      64.68874531552656,
+      63.779399446488206
+    ]
+  },
+  "verdict": "exact match (criterion: within 0.1%)",
+  "date": "2026-12-12"
+}

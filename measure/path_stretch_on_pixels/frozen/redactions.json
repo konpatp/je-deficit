@@ -1,0 +1,21 @@
+{
+  "note": "Local path defaults and environment setup are placeholders (<cluster path>); comments name no user or partition. The measurement calculations are unchanged from the run.",
+  "files": {
+    "conditioning_path_stretch.py": {
+      "run_sha256": "6efddeedcf180575cb6b431e808efd5b21465b64f8f68dbce2e3017675754062",
+      "public_sha256": "1e6fb2ee6044e5cc55395da6d1d3b7baab7ed27e7f43d6262fd6ebaf69e09967"
+    },
+    "CONDITIONING-PIXEL-PATH-STRETCH.md": {
+      "run_sha256": "cc7933f858b6720db97c1d0410d4c8d35f5299d67249dcccfd45d5589247d6a0",
+      "public_sha256": "05a4865930ff99d7d5b1c207dcdc701413aba6ee359efa0ab7f86ae8c505dd9f"
+    },
+    "conditioning_pixel_path_stretch_job.sh": {
+      "run_sha256": "951fe2ac12ccb228b3820e3e0f61bf852c19c88aa456a9734dce60a2c5ae2720",
+      "public_sha256": "07681a7d53686814e8482f29f6212d8f0576f03516a1fd84952ef4f1c28c2289"
+    },
+    "conditioning_pixel_path_stretch.py": {
+      "run_sha256": "0d5b38e00fe2c601ec4b54de7e62012401ea795cf55ebed4d7337df3a92e2d0c",
+      "public_sha256": "4c62535a0a1c694593c2eabfc89942091750a9ac198568364754856f025e823b"
+    }
+  }
+}

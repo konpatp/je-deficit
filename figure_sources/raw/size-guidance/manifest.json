@@ -1,0 +1,120 @@
+{
+  "schema": "figure6-raw-measurements/1",
+  "scope": "New SiT correction trail:50000 sample-condition rows,400000 output-probe energies. Existing baseline supplied as its retained plot data.",
+  "K": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "samples_per_K": 10000,
+  "output_dimension": 4096,
+  "probes": 8,
+  "definition": {
+    "family": "sit",
+    "K": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "samples_per_K": 10000,
+    "solver": "deterministic Euler ODE",
+    "generation_NFE": 100,
+    "cfg": 1.0,
+    "estimator": "8 output Rademacher VJPs through all steps/corrections; FP32; TF32 off",
+    "coordinates": "native scaled VAE latent; squared Frobenius /4096",
+    "checkpoint_sha256": "8a290d50201ee44472a82da2ea5fc6ea553b268b1979d94b59377acf3f1bcd36",
+    "original_protocol_sha256": "9d6cf0716935068cf91283a1386cab6e09891d7b82f9b6261d1315255970f022",
+    "cohort_sha256": "a6207c0af35827ae01de982b72e58637abe63ff9f192a1c0591fdb7abe483f3c",
+    "collector_source_sha256": "c8e113a0cbac82a2a7d2fb2c805d1f06fbc802a017245aee38a7ed2d83ab34c3"
+  },
+  "reference_sha256": "8beec0da7944199edc49288340940ef9a8750a552fdfa2a2fb15eae7f213e940",
+  "scientific_sha256": "2e29fffb3efc3053ad7111315e4ff04816a9e101926fdab8418c602fffbd921f",
+  "original_analysis_paired_sha256": "bac88c77d4bac6bb510c62d0fff0bcfc3df8ca9da0daf6df271e2554aa0180c5",
+  "baseline_paper_commit": "b491378fc598eb747180af23403c40b23ed62e36",
+  "arrays": {
+    "K": {
+      "shape": [
+        5
+      ],
+      "dtype": "int64"
+    },
+    "ids": {
+      "shape": [
+        10000
+      ],
+      "dtype": "int64"
+    },
+    "labels": {
+      "shape": [
+        10000
+      ],
+      "dtype": "int64"
+    },
+    "probe_energy_fp64": {
+      "shape": [
+        5,
+        10000,
+        8
+      ],
+      "dtype": "float64"
+    },
+    "JE_per_dim": {
+      "shape": [
+        5,
+        10000
+      ],
+      "dtype": "float64"
+    },
+    "DreamSim_NN": {
+      "shape": [
+        5,
+        10000
+      ],
+      "dtype": "float64"
+    },
+    "nearest_reference_id": {
+      "shape": [
+        5,
+        10000
+      ],
+      "dtype": "int64"
+    },
+    "NN_gain_vs_K0": {
+      "shape": [
+        5,
+        10000
+      ],
+      "dtype": "float64"
+    }
+  },
+  "quantities": {
+    "probe_energy_fp64": "Unnormalized squared norms of eight FP32 output VJPs, accumulated in FP64; shape[K,input,probe].",
+    "JE_per_dim": "Mean of8 raw probe energies divided by4096; shape[K,input].",
+    "DreamSim_NN": "Exact nearest-neighbor distance to the full1281167-image ImageNet train set, same frozen DreamSim ensemble and preprocessing.",
+    "nearest_reference_id": "Index into the frozen full-training reference order.",
+    "NN_gain_vs_K0": "DreamSim_NN[K0]-DreamSim_NN[K]; paired per input."
+  },
+  "full_evaluation_preservation": "Actual initial noises, output probe signs, lossless images, endpoint latents and VJP vectors are retained in the private research experiment. The portable figure package contains all per-input/per-probe scalar measurements needed for its statistics and rendering.",
+  "files": {
+    "baseline-retained-points.json": {
+      "sha256": "f99a6f67533a7d92baaa402a0875c226cae5bf19e37c465a00614f331d8cebab",
+      "bytes": 3813
+    },
+    "sit-summary.json": {
+      "sha256": "b6274c5b22a169765a58cb1a335d47bd89380b9b59db3377575b9fce6c993a33",
+      "bytes": 10276
+    },
+    "sit-k0-4-10k-raw.npz": {
+      "sha256": "8734e1c8fad9f1b700de6116d600dd6ae3175406a757853bbd4f91d70815ba97",
+      "bytes": 3990707
+    },
+    "sit-k0-4-10k-raw.csv.gz": {
+      "sha256": "c5b3c2e9a438a2f041d95d3599005c48b9a9120710b164ec42dd02be9131845a",
+      "bytes": 5404625
+    }
+  }
+}

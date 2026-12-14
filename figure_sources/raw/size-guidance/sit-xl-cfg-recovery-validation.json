@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "protocol_sha256": "1a522a0ff2a167ea24371c7768436d6981327cd37c9bb77782f8cb3d4c60dfa4",
+  "all_frozen_numerical_sources_unchanged": true,
+  "adapter_sha256": "7c4f69361372506e35004132de1e5b3cb41e56be7f73c93ac2c6758dec870c01",
+  "paired_existing_arrays": [
+    {
+      "file": "<cluster path>",
+      "previous_arrays_bitwise_equal": true
+    },
+    {
+      "file": "<cluster path>",
+      "previous_arrays_bitwise_equal": true
+    },
+    {
+      "file": "<cluster path>",
+      "previous_arrays_bitwise_equal": true
+    },
+    {
+      "file": "<cluster path>",
+      "previous_arrays_bitwise_equal": true
+    },
+    {
+      "file": "<cluster path>",
+      "previous_arrays_bitwise_equal": true
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "schema": "d1-imagenet-comparisons/1",
+  "rows": [
+    {
+      "tag": "sdvae",
+      "name": "SD-VAE",
+      "latent_dimension": 4096,
+      "stretch": 68.99247016615182,
+      "ifid": 65.41,
+      "reproduced_b": 50.607848404177446,
+      "reproduced_xl": 28.586007191084946,
+      "published_b": 46.74,
+      "published_xl": 25.91
+    },
+    {
+      "tag": "repae",
+      "name": "REPA-E",
+      "latent_dimension": 4096,
+      "stretch": 63.7767506582608,
+      "ifid": 43.59,
+      "reproduced_b": 29.885739978911943,
+      "reproduced_xl": 15.44125884661844,
+      "published_b": 26.06,
+      "published_xl": 12.95
+    },
+    {
+      "tag": "invae",
+      "name": "IN-VAE",
+      "latent_dimension": 8192,
+      "stretch": 59.1217387410364,
+      "ifid": 45.54,
+      "reproduced_b": 53.10567745355661,
+      "reproduced_xl": 27.61041210760584,
+      "published_b": 49.17,
+      "published_xl": 25.65
+    },
+    {
+      "tag": "vavae",
+      "name": "VA-VAE",
+      "latent_dimension": 8192,
+      "stretch": 58.3349236459692,
+      "ifid": 24.66,
+      "reproduced_b": 22.937047652405568,
+      "reproduced_xl": 12.121573782141413,
+      "published_b": 17.63,
+      "published_xl": 8.57
+    },
+    {
+      "tag": "dmvae",
+      "name": "DM-VAE",
+      "latent_dimension": 8192,
+      "stretch": 48.49865343580228,
+      "ifid": 11.81,
+      "reproduced_b": 12.598448957112794,
+      "reproduced_xl": 7.187392374651154,
+      "published_b": 8.69,
+      "published_xl": 4.65
+    },
+    {
+      "tag": "flux-shift",
+      "name": "FLUX",
+      "latent_dimension": 16384,
+      "stretch": 80.81792416706362,
+      "ifid": 72.76,
+      "reproduced_b": 67.11827180631678,
+      "reproduced_xl": 35.92753606040725,
+      "published_b": 63.32,
+      "published_xl": 34.06
+    },
+    {
+      "tag": "eqvae",
+      "name": "EQ-VAE",
+      "latent_dimension": 4096,
+      "stretch": 78.58311916128217,
+      "ifid": 53.14,
+      "reproduced_b": 40.0715510216537,
+      "reproduced_xl": 23.70477434414181,
+      "published_b": 37.81,
+      "published_xl": 20.81
+    },
+    {
+      "tag": "vavae64",
+      "name": "VA-VAE-64",
+      "latent_dimension": 16384,
+      "stretch": 57.57853101157092,
+      "ifid": 25.01,
+      "reproduced_b": 39.0054057237233,
+      "reproduced_xl": 18.876536564724688,
+      "published_b": 32.51,
+      "published_xl": 15.09
+    },
+    {
+      "tag": "maetok",
+      "name": "MAETok",
+      "latent_dimension": 4096,
+      "stretch": 50.897243803312286,
+      "ifid": 18.61,
+      "reproduced_b": 21.76928659022377,
+      "reproduced_xl": 9.185488445239002,
+      "published_b": 13.73,
+      "published_xl": 6.27
+    },
+    {
+      "tag": "detok",
+      "name": "DeTok",
+      "latent_dimension": 4096,
+      "stretch": 49.129967379392006,
+      "ifid": 22.54,
+      "reproduced_b": 23.34490812238971,
+      "reproduced_xl": 14.445929136306631,
+      "published_b": 20.27,
+      "published_xl": 11.97
+    },
+    {
+      "tag": "softvq",
+      "name": "SoftVQ",
+      "latent_dimension": 2048,
+      "stretch": 54.11793080214226,
+      "ifid": 32.92,
+      "reproduced_b": 34.91747287526522,
+      "reproduced_xl": 19.33960210362028,
+      "published_b": 29.11,
+      "published_xl": 15.88
+    },
+    {
+      "tag": "vtps",
+      "name": "VTP-S",
+      "latent_dimension": 16384,
+      "stretch": 44.82823073278837,
+      "ifid": 27.33,
+      "reproduced_b": 20.85756990553574,
+      "reproduced_xl": 12.374529257538825,
+      "published_b": 16.72,
+      "published_xl": 9.55
+    },
+    {
+      "tag": "vtpb",
+      "name": "VTP-B",
+      "latent_dimension": 16384,
+      "stretch": 47.670302627062924,
+      "ifid": 31.32,
+      "reproduced_b": 21.01241774689953,
+      "reproduced_xl": 10.088183457191803,
+      "published_b": 16.24,
+      "published_xl": null
+    },
+    {
+      "tag": "vtpl",
+      "name": "VTP-L",
+      "latent_dimension": 16384,
+      "stretch": 50.06129692661308,
+      "ifid": 31.03,
+      "reproduced_b": 21.6790083390606,
+      "reproduced_xl": 8.16979741731609,
+      "published_b": 15.69,
+      "published_xl": 5.4
+    },
+    {
+      "tag": "dcae",
+      "name": "DC-AE",
+      "latent_dimension": 2048,
+      "stretch": 67.37755159446955,
+      "ifid": 47.4,
+      "reproduced_b": 46.734437251634176,
+      "reproduced_xl": 29.712119610380626,
+      "published_b": 42.01,
+      "published_xl": 26.68
+    },
+    {
+      "tag": "qw-shift",
+      "name": "Qwen-Image",
+      "latent_dimension": 16384,
+      "stretch": 69.99085744414735,
+      "ifid": 33.64,
+      "reproduced_b": 52.31931853523213,
+      "reproduced_xl": 25.548389803937653,
+      "published_b": 48.34,
+      "published_xl": 23.62
+    },
+    {
+      "tag": "sd3",
+      "name": "SD3-VAE",
+      "latent_dimension": 16384,
+      "stretch": 68.28555018598463,
+      "ifid": 41.3,
+      "reproduced_b": 56.94254248438102,
+      "reproduced_xl": 29.02107485757267,
+      "published_b": 51.39,
+      "published_xl": 26.38
+    },
+    {
+      "tag": "rae-shift",
+      "name": "RAE",
+      "latent_dimension": 196608,
+      "stretch": 37.99468271652575,
+      "ifid": 6.41,
+      "reproduced_b": 32.098428514251395,
+      "reproduced_xl": 6.677427742956752,
+      "published_b": null,
+      "published_xl": 4.25
+    },
+    {
+      "tag": "raet2i_siglip2",
+      "name": "RAE-T2I SigLIP2",
+      "latent_dimension": 294912,
+      "stretch": 34.607779639463935,
+      "ifid": 9.01,
+      "reproduced_b": 239.23556673629687,
+      "reproduced_xl": 83.89256286126817,
+      "published_b": null,
+      "published_xl": null
+    },
+    {
+      "tag": "raet2i_webssl",
+      "name": "RAE-T2I WebSSL",
+      "latent_dimension": 262144,
+      "stretch": 39.228814858451386,
+      "ifid": 14.17,
+      "reproduced_b": 277.9109245875643,
+      "reproduced_xl": 38.09419588447776,
+      "published_b": null,
+      "published_xl": null
+    },
+    {
+      "tag": "flux2vae",
+      "name": "FLUX.2-VAE",
+      "latent_dimension": 32768,
+      "stretch": 52.41499424103128,
+      "ifid": 19.19,
+      "reproduced_b": 26.765320424357757,
+      "reproduced_xl": 12.529608525386436,
+      "published_b": 22.75,
+      "published_xl": 10.18
+    },
+    {
+      "tag": "pae-dinov2",
+      "name": "PAE DINOv2",
+      "latent_dimension": 8192,
+      "stretch": 44.36359179340874,
+      "ifid": 23.51,
+      "reproduced_b": 17.91423806851668,
+      "reproduced_xl": 7.93994763788703,
+      "published_b": 14.15,
+      "published_xl": 5.65
+    },
+    {
+      "tag": "svg",
+      "name": "SVG",
+      "latent_dimension": 100352,
+      "stretch": 45.33765120029293,
+      "ifid": 7.51,
+      "reproduced_b": 25.994647689284648,
+      "reproduced_xl": 10.107219061012188,
+      "published_b": 18.63,
+      "published_xl": 7.65
+    },
+    {
+      "tag": "svgt2iP",
+      "name": "SVG-T2I",
+      "latent_dimension": 98304,
+      "stretch": 44.04425156468333,
+      "ifid": 5.44,
+      "reproduced_b": 15.042880605287737,
+      "reproduced_xl": 8.217916112359774,
+      "published_b": 10.69,
+      "published_xl": 5.63
+    },
+    {
+      "tag": "uae",
+      "name": "UAE",
+      "latent_dimension": 196608,
+      "stretch": 35.9472008802068,
+      "ifid": 7.55,
+      "reproduced_b": 123.4413080115106,
+      "reproduced_xl": 19.42053303316021,
+      "published_b": null,
+      "published_xl": 16.7
+    }
+  ],
+  "selection": "All cutoffs use reproduced SiT-B FID; reuse encoder identities for both architectures and both FID sources.",
+  "published_source": "https://tongdaxu.github.io/pages/ifid.html",
+  "published_snapshot_date": "2026-11-15",
+  "protocol": {
+    "reproduced_b": "10,000 samples, unguided, Heun ODE 48 steps",
+    "reproduced_xl": "10,000 samples, unguided, SDE 250 steps",
+    "published": "Unguided FID-50k from the iFID leaderboard; missing values retained as null.",
+    "ifid": "Published iFID snapshot, not recomputed on the stretch bank.",
+    "calibration": "log FID = a + b standardized(log score), b >= 0; ridge alpha [0.01,0.1,1,10,100], training-only normalization and inner leave-one-out tuning.",
+    "fold_seed": "1927 + number of folds",
+    "threefold_repeats": 100
+  },
+  "sources": [
+    {
+      "path": "paper/figure_sources/data/d1/measurements.json",
+      "sha256": "c3c04c3020df794912c4f5dade0668d9715000be56b3b13d6180b3dfaa2ff388"
+    },
+    {
+      "path": "paper/figure_sources/data/d1-feature-geometries.csv",
+      "sha256": "2d5c99569c88f7d0cc5237eb1d387c91a102565fb8bd6f677150ac94921abb13"
+    },
+    {
+      "path": "experiments/representation/analyze_autoencoder_je_published.py",
+      "sha256": "d0af2ff84e2dad5749e5c5333f8dc22b3efbcbef9228efed8df2162e70face97"
+    },
+    {
+      "path": "experiments/representation/principled_je_fid.py",
+      "sha256": "eebfd862d50aaefaf18b68a885dbc266af3720e3ebd12449535b2fc88cb34d51"
+    },
+    {
+      "path": "runs/representation/ideal/figures/pretraining-expanded-search/generator-proxy/positive-je/results-60.json",
+      "sha256": "351e78dbcf0531fa7148125b23a3e13ed22714506748de3c88cc3564e9f425cd"
+    }
+  ]
+}

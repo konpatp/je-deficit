@@ -1,0 +1,202 @@
+{
+ "source": "Jorge Diaz Chao, SiT S/B/XL at 2M steps (seed 3279), Euler ODE, 10k class-balanced samples, JE = 8 Rademacher VJPs / 4096 latent dims, DreamSim ensemble 0.2.1 1-cos k=1 over ImageNet-train (sent 2026-11-13). je_median computed by us from shards/class_*.npz je_latent_per_dim.",
+ "params_M": {
+  "SiT-S/2": 33,
+  "SiT-B/2": 130,
+  "SiT-XL/2": 675
+ },
+ "rows": [
+  {
+   "model": "SiT-S/2",
+   "steps": 5,
+   "cfg": 1.0,
+   "run": "lottery-sit-s2-2m-vjp8-10k-5step",
+   "samples": 10000,
+   "je_median": 0.16891860648060542,
+   "je_mean": 0.18588400135688504,
+   "dreamsim_nn_mean": 0.4514086669921875,
+   "dreamsim_nn_median": 0.46044921875,
+   "fid_10k": 97.48510245285934
+  },
+  {
+   "model": "SiT-S/2",
+   "steps": 10,
+   "cfg": 1.0,
+   "run": "lottery-sit-s2-2m-vjp8-10k-10step",
+   "samples": 10000,
+   "je_median": 0.33443139140126743,
+   "je_mean": 0.4415585467364825,
+   "dreamsim_nn_mean": 0.4183952880859375,
+   "dreamsim_nn_median": 0.42919921875,
+   "fid_10k": 58.27525276995516
+  },
+  {
+   "model": "SiT-S/2",
+   "steps": 20,
+   "cfg": 1.0,
+   "run": "lottery-sit-s2-2m-vjp8-10k-20step",
+   "samples": 10000,
+   "je_median": 0.4811855813989987,
+   "je_mean": 0.7952451072028339,
+   "dreamsim_nn_mean": 0.403044677734375,
+   "dreamsim_nn_median": 0.4130859375,
+   "fid_10k": 48.25990406711071
+  },
+  {
+   "model": "SiT-S/2",
+   "steps": 25,
+   "cfg": 1.0,
+   "run": "lottery-sit-s2-2m-vjp8-10k-25step",
+   "samples": 10000,
+   "je_median": 0.5175056550868236,
+   "je_mean": 0.8991121649766468,
+   "dreamsim_nn_mean": 0.4005424560546875,
+   "dreamsim_nn_median": 0.41064453125,
+   "fid_10k": 46.82961661576297
+  },
+  {
+   "model": "SiT-S/2",
+   "steps": 50,
+   "cfg": 1.0,
+   "run": "lottery-sit-s2-2m-vjp8-10k",
+   "samples": 10000,
+   "je_median": 0.6042535648279505,
+   "je_mean": 1.4577644232863076,
+   "dreamsim_nn_mean": 0.3963913818359375,
+   "dreamsim_nn_median": 0.40576171875,
+   "fid_10k": 44.723931933767176
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 5,
+   "cfg": 1.0,
+   "run": "lottery-sit-b2-2m-vjp8-10k-5step",
+   "samples": 10000,
+   "je_median": 0.18489882594741253,
+   "je_mean": 0.21570406639216516,
+   "dreamsim_nn_mean": 0.4399388671875,
+   "dreamsim_nn_median": 0.4501953125,
+   "fid_10k": 79.28116993183863
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 10,
+   "cfg": 1.0,
+   "run": "lottery-sit-b2-2m-vjp8-10k-10step",
+   "samples": 10000,
+   "je_median": 0.3971377311632893,
+   "je_mean": 0.60914080028448,
+   "dreamsim_nn_mean": 0.3961796875,
+   "dreamsim_nn_median": 0.40771484375,
+   "fid_10k": 38.908051320290326
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 20,
+   "cfg": 1.0,
+   "run": "lottery-sit-b2-2m-vjp8-10k-20step",
+   "samples": 10000,
+   "je_median": 0.5986992090565854,
+   "je_mean": 1.733488075186759,
+   "dreamsim_nn_mean": 0.3781660400390625,
+   "dreamsim_nn_median": 0.3876953125,
+   "fid_10k": 29.52834412432287
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 25,
+   "cfg": 1.0,
+   "run": "lottery-sit-b2-2m-vjp8-100k-25step",
+   "samples": 10000,
+   "je_median": 0.6486210221564404,
+   "je_mean": 2.6429661854119213,
+   "dreamsim_nn_mean": 0.375366455078125,
+   "dreamsim_nn_median": 0.384765625,
+   "fid_10k": 28.206347393319334
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 50,
+   "cfg": 1.0,
+   "run": "lottery-sit-b2-2m-vjp8-100k",
+   "samples": 10000,
+   "je_median": 0.7623161105446108,
+   "je_mean": 3.5539721668482693,
+   "dreamsim_nn_mean": 0.37079765625,
+   "dreamsim_nn_median": 0.37939453125,
+   "fid_10k": 26.294008905104988
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 20,
+   "cfg": 1.5,
+   "run": "lottery-sit-b2-2m-vjp8-10k-20step-cfg1p5",
+   "samples": 10000,
+   "je_median": 0.7798502418479053,
+   "je_mean": 6.865740092009226,
+   "dreamsim_nn_mean": 0.3164070068359375,
+   "dreamsim_nn_median": 0.3154296875,
+   "fid_10k": 9.880641449213442
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 20,
+   "cfg": 2.0,
+   "run": "lottery-sit-b2-2m-vjp8-10k-20step-cfg2",
+   "samples": 10000,
+   "je_median": 1.0059817314055275,
+   "je_mean": 6.53128519676127,
+   "dreamsim_nn_mean": 0.2764501708984375,
+   "dreamsim_nn_median": 0.2685546875,
+   "fid_10k": 9.05302764275308
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 50,
+   "cfg": 2.0,
+   "run": "lottery-sit-b2-2m-vjp8-100k-cfg2",
+   "samples": 10000,
+   "je_median": 1.2176823298920285,
+   "je_mean": 32.16075886982834,
+   "dreamsim_nn_mean": 0.2704002197265625,
+   "dreamsim_nn_median": 0.2626953125,
+   "fid_10k": 8.689066411336853
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 20,
+   "cfg": 3.0,
+   "run": "lottery-sit-b2-2m-vjp8-10k-20step-cfg3",
+   "samples": 10000,
+   "je_median": 1.4896235119408745,
+   "je_mean": 55.71635290749124,
+   "dreamsim_nn_mean": 0.237538330078125,
+   "dreamsim_nn_median": 0.22607421875,
+   "fid_10k": 15.042133581431756
+  },
+  {
+   "model": "SiT-B/2",
+   "steps": 20,
+   "cfg": 4.0,
+   "run": "lottery-sit-b2-2m-vjp8-10k-20step-cfg4",
+   "samples": 10000,
+   "je_median": 2.070783842611819,
+   "je_mean": 106.66494747947685,
+   "dreamsim_nn_mean": 0.22325029296875,
+   "dreamsim_nn_median": 0.21044921875,
+   "fid_10k": 19.370643971989182
+  },
+  {
+   "model": "SiT-XL/2",
+   "steps": 50,
+   "cfg": 1.0,
+   "run": "lottery-sit-xl2-2m-vjp8-10k",
+   "samples": 10000,
+   "je_median": 1.0415532330571229,
+   "je_mean": 144.10964074615666,
+   "dreamsim_nn_mean": 0.350336474609375,
+   "dreamsim_nn_median": 0.3564453125,
+   "fid_10k": 17.72249745688174
+  }
+ ]
+}

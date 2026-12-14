@@ -1,0 +1,80 @@
+{
+  "source": "Completed checkpoint quality CSVs; median JE from all 1000 class shards, 10 noises per class, 8 Rademacher probes / 4096 latent dimensions. Euler 50 steps, unguided. 2M endpoints retained in sit-jorge.json.",
+  "rows": [
+    {
+      "model": "SiT-B/2",
+      "checkpoint_step": 1000000,
+      "steps": 50,
+      "cfg": 1.0,
+      "samples": 10000,
+      "je_median": 0.7428696823938858,
+      "je_mean": 2.480852335678161,
+      "dreamsim_nn_mean": 0.378759619140625,
+      "fid_10k": 29.688758562649355,
+      "run": "lottery-sit-b2-1m-vjp8-10k-50step",
+      "measurement_csv": "sit_b2_1m_50step_metrics.csv",
+      "measurement_csv_sha256": "d6d46e27a4eafcfac7628fe9fb5bba695b642b2e40f87c56d97dc86076d5abf4",
+      "raw_key": "b2_1000000"
+    },
+    {
+      "model": "SiT-B/2",
+      "checkpoint_step": 1500000,
+      "steps": 50,
+      "cfg": 1.0,
+      "samples": 10000,
+      "je_median": 0.7531644119119266,
+      "je_mean": 2.75545079031166,
+      "dreamsim_nn_mean": 0.3736884765625,
+      "fid_10k": 27.55001932713077,
+      "run": "lottery-sit-b2-1p5m-vjp8-10k-50step",
+      "measurement_csv": "sit_b2_1p5m_50step_metrics.csv",
+      "measurement_csv_sha256": "1de0acebca7301263d238842ebde222fc25bd484ac559155f5e50ec9abbdae86",
+      "raw_key": "b2_1500000"
+    },
+    {
+      "model": "SiT-B/2",
+      "checkpoint_step": 500000,
+      "steps": 50,
+      "cfg": 1.0,
+      "samples": 10000,
+      "je_median": 0.6940184372483384,
+      "je_mean": 1.7030633110490911,
+      "dreamsim_nn_mean": 0.387578515625,
+      "fid_10k": 35.226207180256836,
+      "run": "lottery-sit-b2-500k-vjp8-10k-50step",
+      "measurement_csv": "sit_b2_500k_50step_metrics.csv",
+      "measurement_csv_sha256": "4103daeb04ee743f2360f160c4fc46d883d79371544ffa69a450b0dee2f98cb1",
+      "raw_key": "b2_500000"
+    },
+    {
+      "model": "SiT-S/2",
+      "checkpoint_step": 1500000,
+      "steps": 50,
+      "cfg": 1.0,
+      "samples": 10000,
+      "je_median": 0.5944005607509378,
+      "je_mean": 1.7290760697533645,
+      "dreamsim_nn_mean": 0.3984548095703125,
+      "fid_10k": 46.408822961202645,
+      "run": "lottery-sit-s2-1p5m-vjp8-10k-50step",
+      "measurement_csv": "sit_s2_1p5m_50step_metrics.csv",
+      "measurement_csv_sha256": "4eb467f3b34e5bb642be32200f020f5b49ab4504f18905bcbfcf128576da5046",
+      "raw_key": "s2_1500000"
+    },
+    {
+      "model": "SiT-S/2",
+      "checkpoint_step": 500000,
+      "steps": 50,
+      "cfg": 1.0,
+      "samples": 10000,
+      "je_median": 0.5473638088086006,
+      "je_mean": 0.9767783945267653,
+      "dreamsim_nn_mean": 0.4096414794921875,
+      "fid_10k": 58.040130600309965,
+      "run": "lottery-sit-s2-500k-vjp8-10k-50step",
+      "measurement_csv": "sit_s2_500k_50step_metrics.csv",
+      "measurement_csv_sha256": "b460291704f6f700622df893bc8b5d948c7e12ea17c791680c6ea1032c111e67",
+      "raw_key": "s2_500000"
+    }
+  ]
+}

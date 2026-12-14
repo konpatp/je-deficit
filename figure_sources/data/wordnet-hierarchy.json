@@ -1,0 +1,208 @@
+{
+  "nodes": {
+    "n00001740": {
+      "id": "n00001740",
+      "name": "entity",
+      "parents": []
+    },
+    "n00001930": {
+      "id": "n00001930",
+      "name": "physical entity",
+      "parents": [
+        "n00001740"
+      ]
+    },
+    "n00002684": {
+      "id": "n00002684",
+      "name": "object",
+      "parents": [
+        "n00001930"
+      ]
+    },
+    "n00003553": {
+      "id": "n00003553",
+      "name": "whole",
+      "parents": [
+        "n00002684"
+      ]
+    },
+    "n00004258": {
+      "id": "n00004258",
+      "name": "living thing",
+      "parents": [
+        "n00003553"
+      ]
+    },
+    "n00004475": {
+      "id": "n00004475",
+      "name": "organism",
+      "parents": [
+        "n00004258"
+      ]
+    },
+    "n00015388": {
+      "id": "n00015388",
+      "name": "animal",
+      "parents": [
+        "n00004475"
+      ]
+    },
+    "n00021939": {
+      "id": "n00021939",
+      "name": "artifact",
+      "parents": [
+        "n00003553"
+      ]
+    },
+    "n01317541": {
+      "id": "n01317541",
+      "name": "domestic animal",
+      "parents": [
+        "n00015388"
+      ]
+    },
+    "n01466257": {
+      "id": "n01466257",
+      "name": "chordate",
+      "parents": [
+        "n00015388"
+      ]
+    },
+    "n01471682": {
+      "id": "n01471682",
+      "name": "vertebrate",
+      "parents": [
+        "n01466257"
+      ]
+    },
+    "n01861778": {
+      "id": "n01861778",
+      "name": "mammal",
+      "parents": [
+        "n01471682"
+      ]
+    },
+    "n01886756": {
+      "id": "n01886756",
+      "name": "placental",
+      "parents": [
+        "n01861778"
+      ]
+    },
+    "n02075296": {
+      "id": "n02075296",
+      "name": "carnivore",
+      "parents": [
+        "n01886756"
+      ]
+    },
+    "n02083346": {
+      "id": "n02083346",
+      "name": "canine",
+      "parents": [
+        "n02075296"
+      ]
+    },
+    "n02084071": {
+      "id": "n02084071",
+      "name": "dog",
+      "parents": [
+        "n01317541",
+        "n02083346"
+      ]
+    },
+    "n02087122": {
+      "id": "n02087122",
+      "name": "hunting dog",
+      "parents": [
+        "n02084071"
+      ]
+    },
+    "n02098550": {
+      "id": "n02098550",
+      "name": "sporting dog",
+      "parents": [
+        "n02087122"
+      ]
+    },
+    "n02099029": {
+      "id": "n02099029",
+      "name": "retriever",
+      "parents": [
+        "n02098550"
+      ]
+    },
+    "n02099601": {
+      "id": "n02099601",
+      "name": "golden retriever",
+      "parents": [
+        "n02099029"
+      ]
+    },
+    "n02099712": {
+      "id": "n02099712",
+      "name": "Labrador retriever",
+      "parents": [
+        "n02099029"
+      ]
+    },
+    "n02101108": {
+      "id": "n02101108",
+      "name": "spaniel",
+      "parents": [
+        "n02098550"
+      ]
+    },
+    "n02102318": {
+      "id": "n02102318",
+      "name": "cocker spaniel",
+      "parents": [
+        "n02101108"
+      ]
+    },
+    "n02676566": {
+      "id": "n02676566",
+      "name": "acoustic guitar",
+      "parents": [
+        "n03467517"
+      ]
+    },
+    "n03183080": {
+      "id": "n03183080",
+      "name": "device",
+      "parents": [
+        "n03575240"
+      ]
+    },
+    "n03467517": {
+      "id": "n03467517",
+      "name": "guitar",
+      "parents": [
+        "n04338517"
+      ]
+    },
+    "n03575240": {
+      "id": "n03575240",
+      "name": "instrumentality",
+      "parents": [
+        "n00021939"
+      ]
+    },
+    "n03800933": {
+      "id": "n03800933",
+      "name": "musical instrument",
+      "parents": [
+        "n03183080"
+      ]
+    },
+    "n04338517": {
+      "id": "n04338517",
+      "name": "stringed instrument",
+      "parents": [
+        "n03800933"
+      ]
+    }
+  },
+  "origin_sha256": "b14ebf1469a03d2cee2d25600241b9743b84ea6f9bed3671fa0ace2be44a55e2",
+  "meaning": "Only the displayed synsets and their complete ancestor closure; rendering uses the same validated WordNet relationships."
+}
