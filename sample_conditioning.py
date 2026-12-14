@@ -49,7 +49,8 @@ def main():
     from safetensors.torch import load_file
 
     name = checkpoint(args.family, args.count)
-    file = args.weights or hf_hub_download("konpat/je-deficit", f"conditioning/{name}/ema.safetensors")
+    file = args.weights or hf_hub_download("konpat/je-deficit", f"conditioning/{name}/ema.safetensors",
+                                           revision="ab3327c85e0614bd61b40e724611a9d5d72cd2c3")
     model = SiT_models["SiT-S/2"](input_size=32, num_classes=1000, class_dropout_prob=0.1, learn_sigma=True)
     model.load_state_dict(load_file(str(file)), strict=True)
     device = "cuda" if torch.cuda.is_available() else "cpu"

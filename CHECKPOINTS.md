@@ -49,3 +49,26 @@ python sample_toy.py spiral --arch w64x3 --representation radial-twist --seed 23
 ~~~
 
 For the tree, choose a training seed from 0 to 4. For the other 18 targets, choose `w32x2` or `w64x3`, a training seed of 11, 23 or 37, and one of seven representations. The [manifest](https://huggingface.co/konpat/je-deficit/blob/afa1d2552aa0cf86b21a35894ef4e3323473a14f/toy/manifest.json) lists every target, representation and solver schedule. The samples use fresh Gaussian noise. To redraw the measured figures, use `python make_figures.py noise-toy` or `python make_figures.py toy-stretch-summary`.
+
+## Conditioning in Figures 12, 39 and 40
+
+The 26 SiT-S/2 checkpoints share one unconditional model. For each of five label families, you can choose 25, 115, 252, 589 or 1,000 groups. Use the same seed to see how the images change. Group IDs are specific to each family and group count.
+
+After the [dependency setup](#generate-an-image), run
+
+~~~sh
+git clone https://github.com/willisma/SiT.git
+git -C SiT checkout cbde832a40b153ccc79603412409da9c9b0c568c
+python sample_conditioning.py wordnet 1
+python sample_conditioning.py wordnet 25 --condition 3
+python sample_conditioning.py ibot 25 --condition 3
+~~~
+
+Choose `wordnet`, `random`, `ibot`, `dinov2` or `mae`. Count 1 selects the unconditional model. The script runs the paper’s 20 Euler steps and saves a PNG in `out/`. The [label maps](https://huggingface.co/konpat/je-deficit/tree/main/conditioning/labels) give the assignments used for training. To plot the measured results, run `python make_figures.py conditioning-endpoint --labels wordnet`.
+
+## Other weights
+
+- The Figure 3 search downloads [iMF-XL/2](https://huggingface.co/Lyy0725/iMF) automatically.
+- The Figure 7 correction sweep uses the [original SiT-XL/2 correction checkpoint](https://huggingface.co/sunovivid/correction-training-sit/blob/dcede8da62c47f04ec5226a084c083f16d9263ee/original/model.safetensors). Its SHA-256 begins with `8a290d50`.
+- The [FID Lottery comparison](COVERAGE.md#weight-sensitivity-in-the-guided-sit-plot) uses separate SiT checkpoints. The repository includes saved measurements for those figures. The weights are excluded from this release.
+- Appendix E includes the supplied examples and digitized curves. We have no verified checkpoint IDs for those runs.
