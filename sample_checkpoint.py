@@ -83,7 +83,8 @@ def main():
         parser.error(f"Choose a step from {STEPS[args.model]}")
     if not 0 <= args.label < 1000:
         parser.error("Choose an ImageNet class from 0 to 999.")
-    path = args.weights or hf_hub_download("konpat/je-deficit", f"{args.model}/{args.step}/ema.safetensors")
+    path = args.weights or hf_hub_download("konpat/je-deficit", f"{args.model}/{args.step}/ema.safetensors",
+                                           revision="d462aca926d7723a5627f09fcc8a74341f486e59")
     device = "cuda" if torch.cuda.is_available() else "cpu"
     model = load_generator(args.model, path).to(device)
     image = sample(model, args.model, args.label, args.seed, device)

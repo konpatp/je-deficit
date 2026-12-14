@@ -1,6 +1,6 @@
 # The Jacobian Energy Deficit in Generative Modeling
 
-[Project page](https://jedeficit.konpat.me) · [Paper (PDF)](paper.pdf?raw=1) · [JE estimator](lipdiff/je.py)
+[Project page](https://jedeficit.konpat.me) · [Paper (PDF)](paper.pdf?raw=1) · [JE estimator](lipdiff/je.py) · [Checkpoints](https://huggingface.co/konpat/je-deficit)
 
 Jacobian energy (JE) measures how much a generator stretches small changes in its input. We call the gap between the JE the task demands and the JE the network supplies the **JE deficit**.
 
@@ -79,6 +79,8 @@ python make_figures.py noise-heuristics-guided-100k
 Larger models, longer training and stronger guidance generally increase the JE the generator supplies. The generated images also move closer to the training set.
 
 ![Paper figure: JE across model size, training and guidance](docs/size_guidance_by_intervention_stacked.png)
+
+To generate images at each training stage, see [Figure 7 checkpoints](CHECKPOINTS.md).
 
 For SiT-B/2, the plot separates longer training from extra sampling steps.
 
