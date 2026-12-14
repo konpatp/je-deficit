@@ -1,4 +1,6 @@
-# The Jacobian energy deficit
+# The Jacobian Energy Deficit in Generative Modeling
+
+**[Read the paper and appendix (PDF, 43 pages)](paper.pdf?raw=1)** · Preprint · December 14, 2026
 
 Recompute the paper’s numerical results and redraw its figures from saved measurements. The checks run on CPU without ImageNet or model downloads.
 
