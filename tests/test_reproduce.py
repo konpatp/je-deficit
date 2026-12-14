@@ -13,7 +13,6 @@ def test_every_registered_number_reproduces():
 
 
 def test_a_figure_rebuilds_to_the_paper_asset():
-    figures = json.loads((ROOT/'figures.json').read_text())['figures']
     key = 'path-stretch-geometry'   # small, and byte-identical to the paper
     assert make_figures.main([key]) == 0
 
