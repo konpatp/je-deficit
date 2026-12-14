@@ -101,8 +101,9 @@
   "full_evaluation_preservation": "Actual initial noises, output probe signs, lossless images, endpoint latents and VJP vectors are retained in the private research experiment. The portable figure package contains all per-input/per-probe scalar measurements needed for its statistics and rendering.",
   "files": {
     "baseline-retained-points.json": {
-      "sha256": "f99a6f67533a7d92baaa402a0875c226cae5bf19e37c465a00614f331d8cebab",
-      "bytes": 3813
+      "sha256": "788a665f07b6b3d1ed3fc116dd7142e1fe73f8da6a40f03b867d083aa7e4b334",
+      "bytes": 5468,
+      "original_sha256": "f99a6f67533a7d92baaa402a0875c226cae5bf19e37c465a00614f331d8cebab"
     },
     "sit-summary.json": {
       "sha256": "b6274c5b22a169765a58cb1a335d47bd89380b9b59db3377575b9fce6c993a33",
@@ -111,10 +112,11 @@
     "sit-k0-4-10k-raw.npz": {
       "sha256": "8734e1c8fad9f1b700de6116d600dd6ae3175406a757853bbd4f91d70815ba97",
       "bytes": 3990707
-    },
-    "sit-k0-4-10k-raw.csv.gz": {
-      "sha256": "c5b3c2e9a438a2f041d95d3599005c48b9a9120710b164ec42dd02be9131845a",
-      "bytes": 5404625
     }
+  },
+  "optional_csv": {
+    "name": "sit-k0-4-10k-raw.csv.gz",
+    "sha256": "c5b3c2e9a438a2f041d95d3599005c48b9a9120710b164ec42dd02be9131845a",
+    "bytes": 5404625
   }
 }

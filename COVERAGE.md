@@ -23,3 +23,7 @@ The blind background counts, bucket FIDs and diagnostic bounds come from saved j
 - [Pixel path stretch](measure/path_stretch_on_pixels/README.md) includes the recorded WordNet replay at 25 conditions and the retained learned hierarchies.
 
 Fresh measurements require external checkpoints, training images or cached features. Only the items in the two indexes have automated comparison targets.
+
+## Regenerating the SiT measurements table
+
+The [two sweeps](figure_sources/README-size-guidance.md) include all 800,000 output-probe energies. The optional CSV exports are generated from the NPZ archives. Their hashes let you check the exports without storing a second copy of the same observations.

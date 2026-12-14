@@ -26,21 +26,25 @@
       "sha256": "e12c28c9cc71272d3b510f1fc7e9eb80eef87fce554fd19debd7d65367b58c01",
       "bytes": 3866205
     },
-    "sit-xl-cfg-10k-raw.csv.gz": {
-      "sha256": "4b9ad0122a5df108457cab023baa6e473773f79504bf41e08c8a884ff04e85f8",
-      "bytes": 4923690
-    },
     "sit-xl-cfg-summary.json": {
-      "sha256": "77ef1d10b0800cbe967ae4e0046e9881be056308c998ab305c152de1d38551f6",
-      "bytes": 2719
+      "sha256": "09a3002145c80fa3cae17b296341b37ca1aa1165afe2949cbb1a933e296ee033",
+      "bytes": 2634,
+      "original_sha256": "77ef1d10b0800cbe967ae4e0046e9881be056308c998ab305c152de1d38551f6"
     },
     "sit-xl-cfg-protocol.json": {
-      "sha256": "9d214f7b05dfeacabbfce92c292f2d752a95ad282abe120b4dc2a87e0155091a",
-      "bytes": 6230
+      "sha256": "ebe5a2b82ff148776ce3d475c399b08a1c1c032e416ebd7c1d40ce3361e7eda4",
+      "bytes": 5883,
+      "original_sha256": "9d214f7b05dfeacabbfce92c292f2d752a95ad282abe120b4dc2a87e0155091a"
     },
     "sit-xl-cfg-recovery-validation.json": {
-      "sha256": "643411c834f84e253f909001378da981c8be4666a48d646cf45ea45e805e93e1",
-      "bytes": 1116
+      "sha256": "92365291727745e2a54679396000a3d9119f7e6c0fed0b122372d6a6beb346de",
+      "bytes": 731,
+      "original_sha256": "643411c834f84e253f909001378da981c8be4666a48d646cf45ea45e805e93e1"
     }
+  },
+  "optional_csv": {
+    "name": "sit-xl-cfg-10k-raw.csv.gz",
+    "sha256": "4b9ad0122a5df108457cab023baa6e473773f79504bf41e08c8a884ff04e85f8",
+    "bytes": 4923690
   }
 }

@@ -23,3 +23,10 @@ def test_unknown_ids_cannot_pass_without_a_check():
     for runner in (reproduce, make_figures):
         with pytest.raises(ValueError, match='[Uu]nknown'):
             runner.main(['typo'])
+
+
+def test_pixel_comparison_distinguishes_unrelated_drawings():
+    figures = json.loads((ROOT/'figures.json').read_text())['figures']
+    def render(key):
+        return make_figures.render(ROOT/'reference/paper'/figures[key]['paper_asset'])
+    assert render('decoder-generator-geometry') != render('path-stretch-geometry')

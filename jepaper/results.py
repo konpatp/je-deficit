@@ -76,8 +76,8 @@ def model_size_vs_training():
     """Sec. 4 text (Fig. 7): SiT-B/2 after 500K updates vs SiT-S/2 after 2M updates.
 
     Both: Euler 50 steps, unguided, 10,000 class-balanced samples, JE = 8 Rademacher probes / 4096 latent dims."""
-    b = next(r for r in _load('sit-training.json')['rows'] if r['model'] == 'SiT-B/2' and r['checkpoint_step'] == 500000)
-    s = next(r for r in _load('sit-jorge.json')['rows'] if r['model'] == 'SiT-S/2' and r['steps'] == 50 and r['cfg'] == 1.0)
+    b = next(r for r in _load('../figure_sources/data/sit-training.json')['rows'] if r['model'] == 'SiT-B/2' and r['checkpoint_step'] == 500000)
+    s = next(r for r in _load('../figure_sources/data/sit-jorge.json')['rows'] if r['model'] == 'SiT-S/2' and r['steps'] == 50 and r['cfg'] == 1.0)
     assert b['steps'] == 50 and b['cfg'] == 1.0 and b['samples'] == s['samples'] == 10000
     return dict(b500k_je_median=b['je_median'], s2m_je_median=s['je_median'],
                 b500k_higher_je=float(b['je_median'] > s['je_median']), b500k_fid10k=b['fid_10k'], s2m_fid10k=s['fid_10k'])
