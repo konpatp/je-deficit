@@ -9,6 +9,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 from scipy.stats import spearmanr
+from tools import paper_fonts
 
 ROOT = Path(__file__).resolve().parents[1]
 # The standalone paper builders import sibling modules by name.
@@ -57,8 +58,10 @@ def labels(key, choice, spec):
         for row in data:
             row['path_stretch'] = stretch[row['conditions']]
     fig, axes = panels('SiT-S · ' + LABELS[choice], len(data[0])-1)
+    color = {'wordnet': '#0969da', 'random': '#fb8f44', 'ibot': '#238636',
+             'mae': '#bd345c', 'dinov2': '#7c3aed'}[choice]
     for ax, metric in zip(axes, list(data[0])[1:]):
-        ax.plot([str(r['conditions']) for r in data], [r[metric] for r in data], 'o-')
+        ax.plot([str(r['conditions']) for r in data], [r[metric] for r in data], 'o-', color=color)
         ax.set(xlabel='Number of conditions', ylabel={'median_je':'Median JE', 'fid50k':'FID-50k',
                                                      'path_stretch':'Path stretch'}[metric])
     return fig, data
@@ -80,7 +83,9 @@ def scores(key, choice, spec):
     fig, (ax,) = panels(title + ' · ' + names[choice])
     y = np.array([r['dreamsim_nn'] for r in data])
     bounds = np.array([[r['low'], r['high']] for r in data])
-    ax.errorbar(range(1, 6), y, yerr=np.abs(bounds.T-y), fmt='o-', capsize=4)
+    color = {'je': '#0969da', 'weight': '#eb6834', 'likelihood': '#cf222e',
+             'stability': '#d19a14', 'delta': '#1a7f37', 'lipschitz': '#8250df'}[choice]
+    ax.errorbar(range(1, 6), y, yerr=np.abs(bounds.T-y), fmt='o-', capsize=4, color=color)
     direction = 'most likely to least likely' if choice == 'likelihood' else 'low to high'
     ax.set(xticks=range(1, 6), xlabel=f'Within-class fifth ({direction})', ylabel='Nearest-image distance')
     return fig, data
@@ -131,10 +136,10 @@ def stretch(key, choice, spec):
     fig, axes = panels(SIT[choice]+' · 20 autoencoders', len(pairs))
     for ax, (a, b, xlabel, ylabel) in zip(axes, pairs):
         x, y = np.array([(r[a], r[b]) for r in data]).T
-        ax.scatter(x, y)
+        ax.scatter(x, y, color='#be3536' if key == 'path-stretch-fid' else '#0969da')
         if a != 'fid':
             grid = np.geomspace(x.min(), x.max(), 100)
-            ax.plot(grid, np.exp(np.polyval(np.polyfit(np.log(x), np.log(y), 1), np.log(grid))), '--')
+            ax.plot(grid, np.exp(np.polyval(np.polyfit(np.log(x), np.log(y), 1), np.log(grid))), '--', color='#657481')
         ax.set(xlabel=xlabel, ylabel=ylabel, yscale='log')
         ax.yaxis.set_major_locator(plt.LogLocator(subs=(1, 2, 3, 5, 7)))
         ax.yaxis.set_major_formatter('{x:g}')
@@ -214,13 +219,17 @@ def export(key, choice, spec, directory):
     _, choices, draw = OPTIONS[key]
     if choice not in choices:
         raise ValueError(f'Choose one of {", ".join(choices)}')
-    fig, rows = draw(key, choice, spec)
-    if not rows:
-        raise ValueError(f'No measurements for {choice}')
-    directory.mkdir(parents=True, exist_ok=True)
-    pdf = directory/f'{choice}.pdf'
-    fig.savefig(pdf)
-    plt.close(fig)
+    with plt.rc_context():
+        paper_fonts.setup('cmu')
+        plt.rcParams['axes.prop_cycle'] = plt.cycler(color=[
+            '#0969da', '#eb6834', '#238636', '#8250df', '#cf222e', '#57606a'])
+        fig, rows = draw(key, choice, spec)
+        if not rows:
+            raise ValueError(f'No measurements for {choice}')
+        directory.mkdir(parents=True, exist_ok=True)
+        pdf = directory/f'{choice}.pdf'
+        fig.savefig(pdf)
+        plt.close(fig)
     path = pdf.with_suffix('.csv')
     with path.open('w', newline='') as stream:
         writer = csv.DictWriter(stream, fieldnames=rows[0])

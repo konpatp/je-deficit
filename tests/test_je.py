@@ -1,5 +1,7 @@
 """The JE entry point: every mode estimates ||J||_F^2 (and tr(J Sigma J^T) when whitened) against an exact Jacobian."""
-import torch
+import pytest
+
+torch = pytest.importorskip("torch", reason="Install PyTorch to run the JE estimator tests", exc_type=ModuleNotFoundError)
 
 from lipdiff.je import je, jacobian_energy
 
@@ -13,7 +15,6 @@ def test_paper_energy_uses_output_dimension_and_keeps_samples_separate():
 
 
 def test_explicit_output_probes_preserve_pairing_and_backward_energy():
-    import pytest
     a = torch.tensor([[1., 2.], [3., -1.]], dtype=torch.float64)
     z = torch.ones(3, 2, dtype=a.dtype)
     u = torch.tensor([[1., 1.], [1., -1.]], dtype=a.dtype)[:, None].expand(-1, 3, -1)
