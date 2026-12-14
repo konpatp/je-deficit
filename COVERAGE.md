@@ -1,17 +1,17 @@
 # Reproduction coverage
 
-
 For the plain-background grids, install Ghostscript (`gs`). For PDF pixel comparisons, install Poppler (`pdftoppm`). The single-model plots need only the Python dependencies. Use PyTorch 2.7.1 for estimator tests.
+
 [The numerical index](registry.json) gives each paper location, result ID, function, precision and printed target. [The figure index](figures.json) gives the LaTeX label, builder, input files and reference hash. The code checks the displayed precision of numbers and compares figure files byte for byte, falling back to identical pixels at 300 dpi. Figures drawn before the paper's 2026-12-12 type standard are drawn at their original sizes and then re-lettered by [the same step the paper used](tools/lettering.py) (`"lettering": true` in the index); the comparison follows it.
 
-## What remains outside the automated checks
+## What the checks establish
 
-The numerical registry covers 301 comparisons across 32 groups. Figure checks currently cover 42 files including two separate lettering overlays. These figures are still outside the figure index.
+The numerical registry covers 301 comparisons across 32 groups. The 43 figure recipes produce 45 PDF assets including two text overlays. The two remaining images are supplied PNGs. The full figure command checks their hashes separately.
 
-- Main paper — headline examples, noise ranking tree and conditioning illustration.
-- Appendix E — formation examples. We can redraw the lock-in curves. The available decile values were transcribed from an image. Raw per-noise lock-in times and the original formation runs are missing.
-
-The numerical checks include many results from these figures, such as the Drifting flip correlations and Shortcut gains.
+- `headline` assembles the six guided iMF-XL/2 examples from the saved starting and final images. It does not repeat the search.
+- `noise-toy` uses the recorded tree maps and Euler-20 inversion scores on matching noises. Colors show each score’s percentile on the noise plane.
+- `conditioning-surfaces` redraws an illustration from the author's original projection. The original 3D model is unavailable.
+- Appendix E uses [spoon and carrot images](data/formation) supplied with the manuscript. The lock-in curves use decile values transcribed from an image. The original formation runs and per-noise lock-in times are unavailable.
 
 ## Saved measurements
 

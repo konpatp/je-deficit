@@ -1,0 +1,113 @@
+{
+  "source": "Guided iMF-XL/2, guidance 8, 8 proposals, step size 0.025, 1000 steps.",
+  "layout": "grid",
+  "rows_cols": [
+    2,
+    3
+  ],
+  "name": "",
+  "rows": [
+    {
+      "noise": 31,
+      "cls": 207,
+      "step": 1000,
+      "start": {
+        "file": "images/207-0031-start.webp",
+        "je": 306.555
+      },
+      "low": {
+        "file": "images/207-0031-low.webp",
+        "je": 1.142
+      },
+      "high": {
+        "file": "images/207-0031-high.webp",
+        "je": 6399.756
+      }
+    },
+    {
+      "noise": 20,
+      "cls": 90,
+      "step": 1000,
+      "start": {
+        "file": "images/90-0020-start.webp",
+        "je": 7.021
+      },
+      "low": {
+        "file": "images/90-0020-low.webp",
+        "je": 1.198
+      },
+      "high": {
+        "file": "images/90-0020-high.webp",
+        "je": 1240.176
+      }
+    },
+    {
+      "noise": 18,
+      "cls": 417,
+      "step": 1000,
+      "start": {
+        "file": "images/417-0018-start.webp",
+        "je": 464.736
+      },
+      "low": {
+        "file": "images/417-0018-low.webp",
+        "je": 1.358
+      },
+      "high": {
+        "file": "images/417-0018-high.webp",
+        "je": 3311.694
+      }
+    },
+    {
+      "noise": 0,
+      "cls": 555,
+      "step": 1000,
+      "start": {
+        "file": "images/555-0000-start.webp",
+        "je": 45.607
+      },
+      "low": {
+        "file": "images/555-0000-low.webp",
+        "je": 2.513
+      },
+      "high": {
+        "file": "images/555-0000-high.webp",
+        "je": 12455.127
+      }
+    },
+    {
+      "noise": 4,
+      "cls": 388,
+      "step": 1000,
+      "start": {
+        "file": "images/388-0004-start.webp",
+        "je": 3.137
+      },
+      "low": {
+        "file": "images/388-0004-low.webp",
+        "je": 1.121
+      },
+      "high": {
+        "file": "images/388-0004-high.webp",
+        "je": 26472.656
+      }
+    },
+    {
+      "noise": 5,
+      "cls": 931,
+      "step": 1000,
+      "start": {
+        "file": "images/931-0005-start.webp",
+        "je": 56.805
+      },
+      "low": {
+        "file": "images/931-0005-low.webp",
+        "je": 2.095
+      },
+      "high": {
+        "file": "images/931-0005-high.webp",
+        "je": 35011.963
+      }
+    }
+  ]
+}

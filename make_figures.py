@@ -96,7 +96,8 @@ def main(argv):
     parser.add_argument('--model', help='Draw one noise-selection model. Use "list" for model IDs.')
     args = parser.parse_args(argv)
     keys = args.keys
-    figures = json.loads((HERE/'figures.json').read_text())['figures']
+    registry = json.loads((HERE/'figures.json').read_text())
+    figures = registry['figures']
     if not figures or set(keys) - figures.keys():
         raise ValueError(f'Empty registry or unknown figure IDs: {sorted(set(keys) - figures.keys())}')
     if args.model:
@@ -106,6 +107,11 @@ def main(argv):
         return subprocess.call([sys.executable, str(HERE/figure['source']),
                                 '--data', str(HERE/figure['input']), '--output', str(OUT/keys[0]),
                                 '--model', args.model])
+    if not keys:
+        for name, digest in registry['supplied_artwork'].items():
+            if hashlib.sha256((HERE/name).read_bytes()).hexdigest() != digest:
+                raise ValueError(f'{name}: supplied artwork changed')
+            print(f'{name}  supplied PNG verified by hash only')
     differs = 0
     for key in keys or figures:
         try:
