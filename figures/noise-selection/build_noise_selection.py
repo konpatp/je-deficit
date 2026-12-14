@@ -1,5 +1,5 @@
 """Redraw within-class JE deciles and JE histograms for unguided models."""
-import argparse, csv, sys
+import argparse, csv, json, sys
 from collections import defaultdict
 from pathlib import Path
 import numpy as np
@@ -19,12 +19,7 @@ SIT_DIM = 4 * 32 * 32
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--data", type=Path, required=True)
 parser.add_argument("--output", type=Path, required=True)
-models = {
-    "imf-xl": "iMF-XL/2", "imf-b": "iMF-B/2",
-    "sit-b-25": "25 steps, CFG 1", "sit-b-50": "50 steps, CFG 1",
-    "biggan": "BigGAN-deep (pixel JE)", "gat-xl": "GAT-XL/2",
-    "drifting-b": "Drifting-B", "drifting-l": "Drifting-L",
-}
+models = json.loads((ROOT / "figures.json").read_text())["figures"]["noise-selection-families"]["models"]
 parser.add_argument("--model", choices=[*models, "list"])
 args = parser.parse_args()
 if args.model == "list":

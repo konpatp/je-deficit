@@ -51,14 +51,15 @@ def predict_grid(x, y, xt):
     return y.mean()+slope[:, None]*zt[None, :]
 
 
-def calibrate(rows, target, cutoff=None):
+def calibrate(rows, target, cutoff=None, *, loo_only=False):
     rr = cohort(rows, target, cutoff)
     y = np.log([r[target] for r in rr])
     answer = dict(tags=[r['tag'] for r in rr], observed=np.exp(y).tolist(), metrics={})
     for metric in ['ifid', 'stretch']:
         x = np.log([r[metric] for r in rr])
         records = {}
-        for folds, repeats in [(len(rr), 1), (3, 100)]:
+        splits = [(len(rr), 1)] if loo_only else [(len(rr), 1), (3, 100)]
+        for folds, repeats in splits:
             rng = np.random.default_rng(1927+folds)
             predictions = []
             for _ in range(repeats):

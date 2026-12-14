@@ -676,10 +676,21 @@
     "data/noise-selection/je_per_image.npz",
     "data/noise-selection/sit_dreamsim_mean_deciles.csv",
     "data/noise-selection/sit_jorge.csv",
-    "tools/paper_fonts.py"
+    "tools/paper_fonts.py",
+    "figures.json"
    ],
    "paper_asset": "figures/noise_selection_arxiv.pdf",
-   "paper_sha256": "b1b9520692eca081e7a75a58aaf1129423e076ff66ab05dc9efee77656449eed"
+   "paper_sha256": "b1b9520692eca081e7a75a58aaf1129423e076ff66ab05dc9efee77656449eed",
+   "models": {
+    "imf-xl": "iMF-XL/2",
+    "imf-b": "iMF-B/2",
+    "sit-b-25": "25 steps, CFG 1",
+    "sit-b-50": "50 steps, CFG 1",
+    "biggan": "BigGAN-deep (pixel JE)",
+    "gat-xl": "GAT-XL/2",
+    "drifting-b": "Drifting-B",
+    "drifting-l": "Drifting-L"
+   }
   },
   "noise-heuristics-guided-100k": {
    "source": "figures/noise-heuristics/build_noise_heuristics_options.py",

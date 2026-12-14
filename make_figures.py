@@ -95,20 +95,46 @@ def render(pdf):
 def main(argv):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('keys', nargs='*', metavar='KEY')
-    parser.add_argument('--model', help='Draw one noise-selection model. Use "list" for model IDs.')
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--list', action='store_true', help='Show figures and their available selections')
+    for flag in ('model', 'labels', 'score'):
+        group.add_argument('--'+flag, help=f'Plot one {flag} choice and save its measurements')
     args = parser.parse_args(argv)
     keys = args.keys
     registry = json.loads((HERE/'figures.json').read_text())
     figures = registry['figures']
     if not figures or set(keys) - figures.keys():
         raise ValueError(f'Empty registry or unknown figure IDs: {sorted(set(keys) - figures.keys())}')
-    if args.model:
-        if keys != ['noise-selection-families']:
-            parser.error('--model requires the single key noise-selection-families')
-        figure = figures[keys[0]]
-        return subprocess.call([sys.executable, str(HERE/figure['source']),
-                                '--data', str(HERE/figure['input']), '--output', str(OUT/keys[0]),
-                                '--model', args.model])
+    if args.list or args.model or args.labels or args.score:
+        from figure_sources.series import OPTIONS, export
+        if args.list:
+            for key in keys or figures:
+                print(f'python make_figures.py {key}')
+                if 'models' in figures[key]:
+                    print('    --model ' + ', '.join(figures[key]['models']))
+                elif key in OPTIONS:
+                    flag, choices, _ = OPTIONS[key]
+                    print(f'    --{flag} ' + ', '.join(choices))
+            return 0
+        if len(keys) != 1:
+            parser.error('Choose one figure. Use --list to see the available commands.')
+        key = keys[0]
+        if key == 'noise-selection-families' and args.model:
+            figure = figures[key]
+            return subprocess.call([sys.executable, str(HERE/figure['source']),
+                                    '--data', str(HERE/figure['input']), '--output', str(OUT/key),
+                                    '--model', args.model])
+        if key not in OPTIONS:
+            parser.error(f'{key} is a standalone figure. Run it without a selector.')
+        flag, choices, _ = OPTIONS[key]
+        choice = getattr(args, flag)
+        if choice == 'list':
+            print(', '.join(choices))
+            return 0
+        if choice not in choices:
+            parser.error(f'{key} takes --{flag} with one of {", ".join(choices)}')
+        export(key, choice, figures[key], OUT/key)
+        return 0
     if not keys:
         for name, digest in registry['supplied_artwork'].items():
             if hashlib.sha256((HERE/name).read_bytes()).hexdigest() != digest:

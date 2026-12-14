@@ -69,3 +69,45 @@ def test_guided_weight_groups_match_saved_plot():
     means = distances.reshape(1000, 5, 20).mean(axis=(0, 2), dtype=float)
     buckets = json.loads((data/'options_k5.json').read_text())['buckets']['weight_sensitivity']
     np.testing.assert_allclose(means, [row['nn'][0] for row in buckets], rtol=0, atol=1e-7)
+
+
+def test_readme_selections(tmp_path, monkeypatch):
+    """Run each documented single-series command, including both SiT sizes."""
+    import csv
+    import re
+    from scipy.stats import spearmanr
+    monkeypatch.setattr(make_figures, 'OUT', tmp_path)
+    examples = re.findall(r'^python make_figures.py (\S+ --\S+ \S+)$', (ROOT/'README.md').read_text(), re.M)
+    assert len(examples) == 5
+    for cmd in examples + ['path-stretch-fid --model sit-xl']:
+        key, flag, choice = cmd.split()
+        if key == 'noise-selection-families':  # checked against all source rows above
+            continue
+        assert make_figures.main([key, flag, choice]) == 0
+        assert (tmp_path/key/f'{choice}.pdf').read_bytes().startswith(b'%PDF')
+        with (tmp_path/key/f'{choice}.csv').open() as stream:
+            rows = list(csv.DictReader(stream))
+        if key == 'conditioning-endpoint':
+            assert [round(float(r['fid50k']), 1) for r in (rows[0], rows[-1])] == [96.3, 66.3]
+        elif key == 'noise-heuristics-guided-100k':
+            assert len(rows) == 5
+            assert round(float(rows[-1]['dreamsim_nn']) - float(rows[0]['dreamsim_nn']), 3) == .017
+        elif key == 'size-guidance':
+            assert {r['series'] for r in rows} == {'train', 'steps'}
+        elif key == 'path-stretch-fid':
+            assert len(rows) == 20
+            rho = spearmanr([float(r['fid']) for r in rows], [float(r['stretch_prediction']) for r in rows])
+            assert round(rho.statistic, 2) == {'sit-b': .81, 'sit-xl': .79}[choice]
+
+
+def test_figure_index_and_invalid_selections(capsys):
+    import pytest
+    assert make_figures.main(['--list']) == 0
+    commands = capsys.readouterr().out.splitlines()
+    registry = json.loads((ROOT/'figures.json').read_text())['figures']
+    assert [s.split()[-1] for s in commands if s.startswith('python ')] == list(registry)
+    for args in [['size-guidance','--model','unknown'], ['headline','--model','sit-b'],
+                 ['path-stretch-fid','size-guidance','--model','sit-b']]:
+        with pytest.raises(SystemExit) as exc:
+            make_figures.main(args)
+        assert exc.value.code == 2
