@@ -19,7 +19,19 @@ SIT_DIM = 4 * 32 * 32
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--data", type=Path, required=True)
 parser.add_argument("--output", type=Path, required=True)
+models = {
+    "imf-xl": "iMF-XL/2", "imf-b": "iMF-B/2",
+    "sit-b-25": "25 steps, CFG 1", "sit-b-50": "50 steps, CFG 1",
+    "biggan": "BigGAN-deep (pixel JE)", "gat-xl": "GAT-XL/2",
+    "drifting-b": "Drifting-B", "drifting-l": "Drifting-L",
+}
+parser.add_argument("--model", choices=[*models, "list"])
 args = parser.parse_args()
+if args.model == "list":
+    for slug, name in models.items():
+        print(slug, "SiT-B/2" if slug.startswith("sit-") else "", name)
+    sys.exit(0)
+selected = models.get(args.model)
 DATA = args.data.parent
 OUTPUT = args.output
 OUTPUT.mkdir(parents=True, exist_ok=True)
@@ -31,15 +43,17 @@ key = lambda n: n.replace(" ", "_").replace(",", "").replace("/", "-").replace("
 STYLE = {"iMF-B/2": ("iMF", "#d8c4ff"), "iMF-B/2, ω 8": ("iMF", "#a371f7"), "iMF-XL/2": ("iMF", "#b392f0"), "iMF-XL/2, ω 8": ("iMF", "#4c2889"),
          "BigGAN-deep (pixel JE)": ("GAN", "#fb8f44"), "BigGAN-deep, ψ 0.4": ("GAN", "#bc4c00"), "GAT-XL/2": ("GAN", "#cf222e"), "GAT-XL/2, ψ 0.3": ("GAN", "#82071e"), "GAT-S/2 (ours, 20 ep)": ("GAN", "#ff8182"),
          "Drifting-B": ("Drifting", "#57ab5a"), "Drifting-L": ("Drifting", "#1a7f37")}
-MODELS = [m for m in STYLE if not m.startswith("GAT-S/2") and m in rows]
+MODELS = [m for m in STYLE if m in models.values() and (not selected or m == selected)]
 M = {m: dict(fam=STYLE[m][0], c=STYLE[m][1], ds=[float(r["dreamsim_nn"]) for r in rows[m]], precision=[float(r["precision"]) for r in rows[m]],
              fid=[float(r["fid10k"]) for r in rows[m]], je=JEZ[key(m)]) for m in MODELS}
 # Jorge's source contains exact histogram bins, not per-image energies. Keep
 # those bins intact; its alternative Frobenius-norm histogram is the same bank.
-sit_rows = list(csv.DictReader(open(DATA / "sit_jorge.csv")))
+sit_rows = [] if selected in STYLE else list(csv.DictReader(open(DATA / "sit_jorge.csv")))
 for bank, label, color in [("b50_cfg1", "50 steps, CFG 1", "#0969da"),
                             ("b50_cfg2", "50 steps, CFG 2", "#053b75"),
                             ("b25_cfg1", "25 steps, CFG 1", "#7eb5e9")]:
+    if label not in models.values() or (selected and label != selected):
+        continue
     source = [r for r in sit_rows if r["bank"] == bank]
     values = {}
     sit_ds = sorted((r for r in csv.DictReader(open(DATA / "sit_dreamsim_mean_deciles.csv")) if r["bank"] == bank), key=lambda r: int(r["decile"]))
@@ -61,8 +75,9 @@ for bank, label, color in [("b50_cfg1", "50 steps, CFG 1", "#0969da"),
     if sit_ds: values["ds"] = [float(r["dreamsim_nn_mean"]) for r in sit_ds]
     M[label] = dict(fam="SiT", c=color, **values, hist_edges=np.r_[left, right[-1]] / SIT_DIM,
                     hist_counts=counts, median=medians.pop() / SIT_DIM)
-M = {n: v for n, v in M.items() if not any(t in n for t in ("ω", "ψ", "CFG 2"))}
 FAMS = [("SiT", "Diffusion"), ("iMF", "One-step diffusion"), ("GAN", "GAN"), ("Drifting", "Drifting")]
+if selected:
+    FAMS = [(family, title) for family, title in FAMS if family == M[selected]["fam"]]
 ROWS = [("ds", "Dist. to NN ↓"),
         ("precision", "precision ↑"), ("fid", "FID-10k ↓"), ("je", "images")]
 DEC = [i for i, (k, _) in enumerate(ROWS) if k != "je"]; H = [i for i, (k, _) in enumerate(ROWS) if k == "je"][0]
@@ -126,8 +141,8 @@ for j, (fam, title) in enumerate(FAMS):
     pieces = []
     if fam == "SiT":
         pieces.append(TextArea("SiT-B/2 steps:", textprops={"fontsize": pf.size("legend")}))
-        names = ["50", "25"]
-    elif fam == "GAN":
+        names = [name.split()[0] for name in names]
+    elif fam == "GAN" and not selected:
         names = [name.replace(" (pixel JE)", "") for name in names]
     for handle, name in zip(handles, names):
         swatch = DrawingArea(7, pf.size("legend"), 0, 0)
@@ -153,7 +168,7 @@ for j, (fam, title) in enumerate(FAMS):
 for i, (_, lab) in enumerate(ROWS):
     ax[i, 0].set_ylabel(lab, rotation=0,
                          ha="right", va="center")
-    ax[i, 0].yaxis.set_label_coords(-.30, .5)
+    ax[i, 0].yaxis.set_label_coords(-.08 if selected else -.30, .5)
 for i in DEC:   # pad every decile panel (8% below, 7% above its data span): the lowest dot must not sit on the spine
     for j in range(len(FAMS)):
         ys = [y for ln in ax[i, j].get_lines() for y in ln.get_ydata()]
@@ -162,4 +177,15 @@ for i in DEC:   # pad every decile panel (8% below, 7% above its data span): the
 center = (ax[0, 0].get_position().x0 + ax[0, -1].get_position().x1)/2
 decile_label = fig.text(center, .86/HEIGHT, "JE decile within class (1 = lowest-JE noises)",
                         ha="center", va="center", fontsize=pf.size("label"))
-pf.save(fig, OUTPUT / "noise_selection_arxiv.pdf")
+if selected:
+    pdf = OUTPUT / f"{args.model}.pdf"
+    pf.save(fig, pdf)
+    table = pdf.with_suffix(".csv")
+    values = M[selected]
+    with table.open("w", newline="") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["decile", "dreamsim_nn", "precision", "fid10k"])
+        writer.writerows(zip(x, values["ds"], values["precision"], values["fid"], strict=True))
+    print(f"Saved {pdf} and {table}")
+else:
+    pf.save(fig, OUTPUT / "noise_selection_arxiv.pdf")

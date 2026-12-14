@@ -1,5 +1,6 @@
 # Reproduction coverage
 
+For PDF pixel comparisons, install Poppler (`pdftoppm`). The single-model plots need only the Python dependencies. Use PyTorch 2.7.1 for estimator tests.
 [The numerical index](registry.json) gives each paper location, result ID, function, precision and printed target. [The figure index](figures.json) gives the LaTeX label, builder, input files and reference hash. The code checks the displayed precision of numbers and compares figure files byte for byte, falling back to identical pixels at 300 dpi. Figures drawn before the paper's 2026-12-12 type standard are drawn at their original sizes and then re-lettered by [the same step the paper used](tools/lettering.py) (`"lettering": true` in the index); the comparison follows it.
 
 ## What remains outside the automated checks

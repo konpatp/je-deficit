@@ -5,6 +5,7 @@
 figures.json lists each figure's script, input and arguments, and the sha256 of the paper's asset.
 A build must match the published reference by hash or by rendered pixels.
 """
+import argparse
 import hashlib
 import json
 import os
@@ -74,10 +75,22 @@ def render(pdf):
     return pixels
 
 
-def main(keys):
+def main(argv):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('keys', nargs='*', metavar='KEY')
+    parser.add_argument('--model', help='Draw one noise-selection model. Use "list" for model IDs.')
+    args = parser.parse_args(argv)
+    keys = args.keys
     figures = json.loads((HERE/'figures.json').read_text())['figures']
     if not figures or set(keys) - figures.keys():
         raise ValueError(f'Empty registry or unknown figure IDs: {sorted(set(keys) - figures.keys())}')
+    if args.model:
+        if keys != ['noise-selection-families']:
+            parser.error('--model requires the single key noise-selection-families')
+        figure = figures[keys[0]]
+        return subprocess.call([sys.executable, str(HERE/figure['source']),
+                                '--data', str(HERE/figure['input']), '--output', str(OUT/keys[0]),
+                                '--model', args.model])
     differs = 0
     for key in keys or figures:
         try:
@@ -88,7 +101,7 @@ def main(keys):
             differs += 1
             continue
         differs += match is None
-        print(f"{key:36s} {match or 'DIFFERS'}")
+        print(f"{key:36s} {match or 'DIFFERS'}  {pdf}")
     print('every selected figure matches the paper' if not differs else f'{differs} figures differ from the paper')
     return 1 if differs else 0
 
