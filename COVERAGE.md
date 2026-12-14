@@ -30,6 +30,8 @@ The blind background counts, bucket FIDs and diagnostic bounds come from saved j
 
 ## Measurement checks
 
+`from lipdiff.je import je` gives the normalized estimate in the paper. Call `je(model, z)` on a batch of independent samples. For per-probe values, checkpointed sampler steps, forward-mode probes or intermediate tensors, see [the experiment API](lipdiff/estimators.py). Its `.energy` is the raw sum, before division by output dimension. The old imports of `jacobian_energy` and `jacobian_energy_taps` still work.
+
 - [JE](lipdiff/je.py) is tested against exact small Jacobians. [SiT-XL/2 replay](measure/je_spotcheck/retained/verdict.json) used 100 of 10,000 noises at CFG 1 and 4. The ranks matched. Median relative per-probe differences were about 0.00001 and 0.00006.
 - [Pixel path stretch](measure/path_stretch_on_pixels/README.md) includes the recorded WordNet replay at 25 conditions and the retained learned hierarchies.
 

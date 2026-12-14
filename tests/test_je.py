@@ -1,8 +1,15 @@
-# test-tier: maintenance
 """The JE entry point: every mode estimates ||J||_F^2 (and tr(J Sigma J^T) when whitened) against an exact Jacobian."""
 import torch
 
-from lipdiff.je import jacobian_energy
+from lipdiff.je import je, jacobian_energy
+
+
+def test_paper_energy_uses_output_dimension_and_keeps_samples_separate():
+    # Three inputs, two outputs. Only the first two diagonal entries contribute.
+    z = torch.tensor([[1., 2., 0.], [3., 4., 0.]])
+    with torch.no_grad():
+        energy = je(lambda x: x[:, :2].square(), z)
+    torch.testing.assert_close(energy, torch.tensor([10., 50.], dtype=torch.float64))
 
 
 def test_explicit_output_probes_preserve_pairing_and_backward_energy():

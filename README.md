@@ -2,7 +2,9 @@
 
 Recompute the paper’s numerical results and redraw its figures from saved measurements. The checks run on CPU without ImageNet or model downloads.
 
-## Quick start
+**[Read the JE estimator](lipdiff/je.py)** or run `python lipdiff/je.py` with PyTorch. The example doubles every coordinate, so each sample has energy 4.
+
+## Reproduce the paper
 
 Use Python 3.11 in a fresh environment. Install Poppler for PDF comparisons (`pdftoppm`).
 
