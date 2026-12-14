@@ -70,5 +70,5 @@ Choose `wordnet`, `random`, `ibot`, `dinov2` or `mae`. Count 1 selects the uncon
 
 - The Figure 3 search downloads [iMF-XL/2](https://huggingface.co/Lyy0725/iMF) automatically.
 - The Figure 7 correction sweep uses the [original SiT-XL/2 correction checkpoint](https://huggingface.co/sunovivid/correction-training-sit/blob/dcede8da62c47f04ec5226a084c083f16d9263ee/original/model.safetensors). Its SHA-256 begins with `8a290d50`.
-- The [FID Lottery comparison](COVERAGE.md#weight-sensitivity-in-the-guided-sit-plot) uses separate SiT checkpoints. The repository includes saved measurements for those figures. The weights are excluded from this release.
+- The [FID Lottery comparison](COVERAGE.md#weight-sensitivity-in-the-guided-sit-plot) uses separate SiT checkpoints. The repository includes saved measurements for those figures. **FID Lottery checkpoints will be available soon.** Nicolas Dufour will publish the SiT-S/2 and SiT-B/2 checkpoints separately. We’ll link to his release here.
 - Appendix E includes the supplied examples and digitized curves. We have no verified checkpoint IDs for those runs.
