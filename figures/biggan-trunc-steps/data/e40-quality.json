@@ -1,0 +1,27 @@
+{
+ "source": "artifacts/e40/quality-followups/biggan/analysis/result.json (schema lipdiff/e40-biggan-quality-factorial@1), source_commit 5b053c3e34b3038603557374217ff80bc24009aa",
+ "note": "Per-cell finite-bank quality on E40's 10,000 identities per cell (1,000 classes x ordinals 0-9); FID-10k against the common pinned stats, improved precision/recall k=3 against the common 10k real feature bank. result.json carries no confidence intervals for these cell values, so none are drawn.",
+ "cells": {
+  "A": {
+   "precision": 0.7516999840736389,
+   "recall": 0.49779999256134033,
+   "fid10k": 10.326876657575099,
+   "n": 10000,
+   "features_sha256": "11020143376745524644d682106910583682eed74497bdaea94672f519a1b5ab"
+  },
+  "C": {
+   "precision": 0.9388999938964844,
+   "recall": 0.045499999076128006,
+   "fid10k": 20.998540868097678,
+   "n": 10000,
+   "features_sha256": "552e70d8e11ff7a02c26935d86570bc017891dcea80903a7d1e7146f338fbd2d"
+  },
+  "D": {
+   "precision": 0.9454999566078186,
+   "recall": 0.08839999884366989,
+   "fid10k": 17.563470424469926,
+   "n": 10000,
+   "features_sha256": "3e5a1f1b0a51e3e160bb062230621fc1fd9d4fb2d96ad3a5b12608322dd0e8de"
+  }
+ }
+}

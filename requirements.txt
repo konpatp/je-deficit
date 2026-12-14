@@ -4,3 +4,4 @@ matplotlib==3.10.9
 Pillow==12.3.0
 fonttools==4.62.1
 pytest==8.4.2
+PyMuPDF==2.1

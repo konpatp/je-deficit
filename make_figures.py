@@ -33,16 +33,22 @@ def build(key, figure):
         command += figure.get('arguments', [])
         home = root/'.home'   # empty: nothing from this machine (TeX fonts, caches, credentials) can stand in
         home.mkdir()
-        env = dict(PATH=os.environ['PATH'], HOME=str(home), MPLCONFIGDIR=str(home/'mpl'), SOURCE_DATE_EPOCH='0')
-        # A previous output must never count as a successful rebuild.
-        fresh = root/'output'
-        command += ['--output', str(fresh)]
+        env = dict(PATH=os.environ['PATH'], HOME=str(home), MPLCONFIGDIR=str(home/'mpl'), SOURCE_DATE_EPOCH='0',
+                   **figure.get('env', {}))
+        # A previous output must never count as a successful rebuild: an --output directory starts empty, and a
+        # script that writes a fixed path ('writes') has no copy of that file among its declared inputs.
+        if 'writes' in figure:
+            pdf = root/figure['writes']
+        else:
+            command += ['--output', str(root/'output')]
+            pdf = root/'output'/(figure['generated_stem']+'.pdf')
         subprocess.run(command, cwd=root, env=env, check=True, stdout=subprocess.DEVNULL)
-        pdf = fresh/(figure['generated_stem']+'.pdf')
         if not pdf.is_file() or not pdf.stat().st_size:
             raise ValueError(f'{key}: missing or empty output')
+        if figure.get('lettering'):   # drawn before the 2026-12-12 type standard, then re-lettered as the paper was
+            subprocess.run([sys.executable, str(HERE/'tools/lettering.py'), str(pdf), figure['paper_asset']], check=True)
         output.mkdir(exist_ok=True, parents=True)
-        shutil.copyfile(pdf, output/pdf.name)
+        shutil.copyfile(pdf, output/(figure['generated_stem']+'.pdf'))
     pdf = output/(figure['generated_stem']+'.pdf')
     digest = hashlib.sha256(pdf.read_bytes()).hexdigest()
     reference = REFERENCE/'paper'/figure['paper_asset']

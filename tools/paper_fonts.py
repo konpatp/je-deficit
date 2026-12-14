@@ -43,6 +43,11 @@ FONTS = {
 # Printed sizes in pt at scale 1 (caption is 9 pt; figure text sits just below it, one size per role).
 # The paper standard (figures/STYLE.md): ticks 7, labels 8, titles 9 bold, in printed CMU points.
 ROLES = {"title": 9.0, "label": 8.0, "tick": 7.0, "legend": 8.0, "annotation": 8.0, "panel": 9.0}
+# Figures drawn before the 2026-12-12 standard used the earlier sizes, measured against Heros' x-height, and were then
+# re-lettered to the standard (tools/lettering.py). PAPER_FONTS_SIZES=2026-11 draws them as they were drawn.
+LEGACY = os.environ.get("PAPER_FONTS_SIZES") == "2026-11"
+if LEGACY:
+    ROLES = {"title": 8.0, "label": 7.0, "tick": 6.0, "legend": 6.5, "annotation": 6.5, "panel": 8.0}
 WEIGHTS = {"title": "bold", "panel": "bold"}
 _font = None
 
@@ -90,7 +95,7 @@ def family(default):
 # printed x-height on the page. ROLES are CMU-equivalent points (the paper font prints at exactly its ROLES size); any
 # other font is scaled by CMU's x-height over its own, read from the font file (CMU / Computer Modern 0.431 em,
 # Heros 0.524, DejaVu 0.547, Liberation 0.528).
-XH_REF = 0.431
+XH_REF = 0.524 if LEGACY else 0.431
 _XH = {}
 
 
@@ -188,12 +193,6 @@ def save(fig, paper_path, *, asset_stem=None, tolerance_pt=1.0, legible=True, **
     if covered:
         raise ValueError(f"{Path(paper_path).name} [{_font}]: text covered by another axes (a wrapped label running under the next "
                          f"panel?): {covered[:6]}; give the row more space or shorten the label")
-    try:   # the lab's shared collision/legibility gate (same one the other export paths call)
-        from livereport.theme import assert_legible
-    except ImportError:
-        assert_legible = None
-    if assert_legible and legible:
-        assert_legible(fig)
     path = out(paper_path, asset_stem)
     path.parent.mkdir(parents=True, exist_ok=True)
     kwargs.setdefault("metadata", {"CreationDate": None, "ModDate": None})

@@ -1,0 +1,16 @@
+{
+ "model": "drift-b",
+ "images": 10000,
+ "design": "100 classes (every 10th) x 10 noises x 10 codes",
+ "dreamsim_distance_codes_differ_noise_shared": 0.5595343112945557,
+ "dreamsim_distance_noise_differs_codes_shared": 0.06695576012134552,
+ "je_noise_median": 2.3868726398795843,
+ "je_code_median": 138.68857288360596,
+ "flip_calibration": {
+  "images": 1000,
+  "finite_mean": 2555.9776707458495,
+  "linear_mean": 90392.70831160736,
+  "finite_over_linear": 0.028276370057800728,
+  "spearman": 0.6989666128104132
+ }
+}

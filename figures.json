@@ -730,6 +730,197 @@
    ],
    "paper_asset": "figures/noise_heuristics_buckets_guided100k.pdf",
    "paper_sha256": "b01736256e1a767f22c4184ef57a595be539c8f685eb6ea703e1a8d44e6425d0"
+  },
+  "je-delta": {
+   "label": "fig:je-delta",
+   "source": "figures/je-delta/build_je_delta.py",
+   "writes": "figures/je-delta/je_delta.pdf",
+   "generated_stem": "je_delta",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "lettering": true,
+   "paper_asset": "figures/je-delta/je_delta.pdf",
+   "paper_sha256": "acb5a659ea0e1a4a975cc4f7031c86b8046663073d52c2c901ac9f511e3ac61d",
+   "files": [
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/je-delta/build_je_delta.py",
+    "tools/paper_fonts.py"
+   ]
+  },
+  "drift-codes": {
+   "label": "fig:drift-codes",
+   "source": "figures/drift-codes/build_drift_codes.py",
+   "writes": "figures/drift_codes.pdf",
+   "generated_stem": "drift_codes",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "lettering": true,
+   "paper_asset": "figures/drift_codes.pdf",
+   "paper_sha256": "cfe97baaee51b9555244aab6ddaaa57f3740259da7936fe54236af2db3ed6ec6",
+   "files": [
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/drift-codes/build_drift_codes.py",
+    "figures/drift-codes/data/buckets_by_joint_b.csv",
+    "figures/drift-codes/data/buckets_by_joint_l.csv",
+    "figures/drift-codes/data/buckets_by_noise_b.csv",
+    "figures/drift-codes/data/buckets_by_noise_l.csv",
+    "figures/drift-codes/data/je_parts_b.npz",
+    "figures/drift-codes/data/je_parts_l.npz",
+    "figures/drift-codes/data/sensitivity_b.json",
+    "figures/drift-codes/data/sensitivity_l.json",
+    "tools/paper_fonts.py"
+   ]
+  },
+  "biggan-trunc-steps": {
+   "label": "fig:biggan-trunc-steps",
+   "source": "figures/biggan-trunc-steps/build_biggan_trunc_steps.py",
+   "arguments": [
+    "--variant",
+    "lettered-paper-palette"
+   ],
+   "writes": "figures/biggan-trunc-steps/variants/biggan_trunc_steps_lettered-paper-palette.pdf",
+   "generated_stem": "biggan_trunc_steps_lettered-paper-palette",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "lettering": true,
+   "paper_asset": "figures/biggan-trunc-steps/variants/biggan_trunc_steps_lettered-paper-palette.pdf",
+   "paper_sha256": "3b1e36cec696a6f6ab5ae43a557644df2299d49deeb5703c61c596960f9b4c71",
+   "files": [
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/biggan-trunc-steps/build_biggan_trunc_steps.py",
+    "figures/biggan-trunc-steps/data/e40-precision.json",
+    "figures/biggan-trunc-steps/data/e40-quality.json",
+    "figures/biggan-trunc-steps/data/gallery/0258/normal-00.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/normal-01.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/normal-02.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/normal-03.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/trunc-defaultbn-00.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/trunc-defaultbn-01.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/trunc-defaultbn-02.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/trunc-defaultbn-03.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/trunc-official-00.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/trunc-official-01.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/trunc-official-02.webp",
+    "figures/biggan-trunc-steps/data/gallery/0258/trunc-official-03.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/normal-00.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/normal-01.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/normal-02.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/normal-03.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/trunc-defaultbn-00.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/trunc-defaultbn-01.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/trunc-defaultbn-02.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/trunc-defaultbn-03.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/trunc-official-00.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/trunc-official-01.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/trunc-official-02.webp",
+    "figures/biggan-trunc-steps/data/gallery/0967/trunc-official-03.webp",
+    "figures/biggan-trunc-steps/data/gallery/catalog.json",
+    "figures/biggan-trunc-steps/data/per_image.csv",
+    "tools/paper_fonts.py",
+    "tools/paper_style.py"
+   ]
+  },
+  "stretch-volume": {
+   "label": "fig:stretch-volume",
+   "source": "figures/je-vs-logdet/build_stretch_vs_volume.py",
+   "writes": "figures/stretch_vs_volume.pdf",
+   "generated_stem": "stretch_vs_volume",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "lettering": true,
+   "paper_asset": "figures/stretch_vs_volume.pdf",
+   "paper_sha256": "ebf0ac48740804f90424a6a6dcc63e9976a555b6ae30aa054c7194e976bee37b",
+   "files": [
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/je-vs-logdet/build_stretch_vs_volume.py",
+    "tools/paper_fonts.py"
+   ]
+  },
+  "hypothesis-levers": {
+   "label": "fig:hypothesis-levers",
+   "source": "figure_sources/lever_grid.py",
+   "arguments": [
+    "--paper"
+   ],
+   "generated_stem": "lever_grid",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "lettering": true,
+   "paper_asset": "figures/lever_grid_demand.pdf",
+   "paper_sha256": "a99b81961ade482b2dff5d51bf291a4d1542f95d57355544a1bcdd33997f78f2",
+   "files": [
+    "figure_sources/data/lever-grid-images/417-0003-high.webp",
+    "figure_sources/data/lever-grid-images/417-0003-low.webp",
+    "figure_sources/data/lever-grid-images/90-0023-high.webp",
+    "figure_sources/data/lever-grid-images/90-0023-low.webp",
+    "figure_sources/data/lever-grid-images/u-0209-high.webp",
+    "figure_sources/data/lever-grid-images/u-0209-low.webp",
+    "figure_sources/data/lever-grid-images/u-0217-high.webp",
+    "figure_sources/data/lever-grid-images/u-0217-low.webp",
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figure_sources/lever_grid.py",
+    "tools/paper_fonts.py"
+   ]
+  },
+  "lipschitz-paradox": {
+   "label": "fig:lipschitz-paradox",
+   "source": "figure_sources/hypothesis_flows.py",
+   "arguments": [
+    "--paper"
+   ],
+   "generated_stem": "hypothesis_flows",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "lettering": true,
+   "paper_asset": "figures/hypothesis_flows_final.pdf",
+   "paper_sha256": "859537349bdd49f6989d8511bd1580b4d348bdae58c48e5850b40bb21a08d1eb",
+   "files": [
+    "figure_sources/fonts/OFL-FAQ.txt",
+    "figure_sources/fonts/OFL.txt",
+    "figure_sources/fonts/README.txt",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figure_sources/hypothesis_flows.py",
+    "tools/paper_fonts.py"
+   ]
   }
  }
 }
