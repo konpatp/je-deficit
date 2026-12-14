@@ -1,8 +1,8 @@
 # The Jacobian Energy Deficit in Generative Modeling
 
-[Paper (PDF)](paper.pdf?raw=1) · [JE estimator](lipdiff/je.py)
+[Project page](https://jedeficit.konpat.me) · [Paper (PDF)](paper.pdf?raw=1) · [JE estimator](lipdiff/je.py)
 
-Two nearby inputs can produce very different images. Jacobian energy (JE) measures how much a generator stretches small changes in its input. Use it to score your own samples or reproduce the paper’s figures on CPU.
+Jacobian energy (JE) measures how much a generator stretches small changes in its input. We call the gap between the JE the task demands and the JE the network supplies the **JE deficit**.
 
 ## Setup
 
@@ -21,26 +21,26 @@ from lipdiff.je import je
 scores = je(generator, noise)
 ~~~
 
-## Generate the images in Figure 1
+## Generate the images in Figure 3
 
 Start from one noise vector. At each step, the search tries eight small changes and keeps the one with the lowest JE. A second search takes the highest instead. Both use the same generator and class.
 
-![Six examples of noise optimization from Figure 1](docs/headline.png)
+![Six examples of noise optimization from Figure 3](docs/headline.png)
 
 On a CUDA machine with PyTorch 2.7.1, run
 
 ~~~sh
-python -m pip install diffusers huggingface_hub safetensors
+python -m pip install diffusers==0.35.1 huggingface_hub==0.36.0 safetensors==0.7.0
 git clone https://github.com/Lyy-iiis/imeanflow.git
 git -C imeanflow checkout 04687983e821b3ad01f54f03dc44194a33c20c54
 python noise_search.py --label 207 --steps 1
 ~~~
 
-This downloads iMF-XL/2 and the decoder. Open `out/noise-search/207-0031/1/` for the starting image, both results and their JE scores. For the paper’s 1,000 steps, omit `--steps 1`. Omit both options to run all six examples. Small numerical differences can change which proposal wins and alter later images.
+This downloads iMF-XL/2 and the decoder. Open `out/noise-search/207-0031/1/` for the starting image, both results and their JE scores. For the paper’s 1,000 steps, omit `--steps 1`. Omit both options to run all six examples. At about 16 minutes per direction, the six pairs take roughly three hours on one GPU. Small numerical differences can change which proposal wins and alter later images.
 
 ## Reproduce the main results
 
-Each first command plots one selection and saves its values as a CSV. The second rebuilds the full figure and checks it against the paper. Both use saved measurements on CPU. Look in `out/figures/` under the figure name.
+The first command plots one example and saves its values as a CSV. The second rebuilds the paper figure and checks it. Both use saved measurements on CPU. Look in `out/figures/` under the figure name.
 
 ### Choosing a starting point
 
@@ -60,7 +60,7 @@ python make_figures.py noise-selection-families
 
 ### Four ways to rank 100,000 noise vectors
 
-For each score, the dots show how far the lowest and highest fifths lie from the nearest training image. On guided SiT-B/2, JE separates the groups about as well as likelihood and inversion stability. Weight sensitivity barely separates them.
+For each score, the dots show how far the lowest and highest fifths lie from the nearest training image. On guided SiT-B/2, likelihood and inversion stability separate the groups more than JE does. Weight sensitivity barely separates them.
 
 ![Paper figure: noise heuristics compared on guided generation](docs/cfg2_range_100k.png)
 
@@ -76,7 +76,7 @@ python make_figures.py noise-heuristics-guided-100k
 
 ### Changing the generator
 
-Across models, the trend reverses. Larger models, longer training and stronger guidance generally increase JE while bringing generated images closer to the training set.
+Larger models, longer training and stronger guidance generally increase the JE the generator supplies. The generated images also move closer to the training set.
 
 ![Paper figure: JE across model size, training and guidance](docs/size_guidance_by_intervention_stacked.png)
 
@@ -108,7 +108,7 @@ python make_figures.py path-stretch-fid
 
 ### Training with more specific labels
 
-We trained SiT-S with progressively finer labels. With WordNet labels, FID fell from 96.3 to 66.3 as we went from no labels to 1,000 classes. Random groupings gave little improvement.
+Do more specific labels reduce the JE the task demands? We trained SiT-S with progressively finer labels. With WordNet labels, FID fell from 96.3 to 66.3 as we went from no labels to 1,000 classes. Random groupings gave little improvement.
 
 ![Paper figure: endpoint JE across conditioning representations](docs/conditioning_endpoint_je_ibot_median.png)
 
@@ -146,4 +146,15 @@ python make_figures.py
 
 [COVERAGE.md](COVERAGE.md) lists the checks, setup details and remaining gaps.
 
-Konpat Preechakul · [MIT license](LICENSE)
+## Citation
+
+```bibtex
+@misc{preechakul2026jacobian,
+  title = {The Jacobian Energy Deficit in Generative Modeling},
+  author = {Konpat Preechakul and Jorge Diaz Chao and Donghoon Ahn and Runqian Wang
+            and Almut Sophia Koepke and Nicolas Dufour and Alexei A. Efros},
+  year = {2026}
+}
+```
+
+[MIT license](LICENSE)

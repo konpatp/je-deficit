@@ -1,4 +1,4 @@
-"""Generate the low- and high-JE images in Figure 1 with guided iMF-XL/2."""
+"""Generate the low- and high-JE images in Figure 3 with guided iMF-XL/2."""
 
 import argparse
 import hashlib
@@ -13,6 +13,8 @@ from torch.nn.attention import SDPBackend, sdpa_kernel
 
 
 def start(label, row):
+    if not 0 <= row < 100:
+        raise ValueError("Figure 3 uses noise rows 0 through 99.")
     seed = (100 * label + row) ^ 42
     return torch.randn((1, 4, 32, 32), generator=torch.Generator().manual_seed(seed))
 
