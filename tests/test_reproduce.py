@@ -45,3 +45,27 @@ def test_one_model_exports_only_its_own_deciles(tmp_path, monkeypatch):
     for row, original in zip(actual, expected):
         for field in ('decile', 'dreamsim_nn', 'precision', 'fid10k'):
             assert float(row[field]) == float(original[field])
+
+
+def test_poppler_is_needed_only_for_pixel_comparisons(tmp_path, monkeypatch):
+    import pytest
+    monkeypatch.setenv('PATH', '')
+    spec = json.loads((ROOT/'figures.json').read_text())['figures']['path-stretch-geometry']
+    reference = ROOT/'reference/paper'/spec['paper_asset']
+    assert make_figures.compare(reference, spec) == 'same bytes as the paper'
+    different = tmp_path/'different.pdf'
+    different.write_bytes(reference.read_bytes() + b'\n')
+    with pytest.raises(RuntimeError, match='Install Poppler'):
+        make_figures.compare(different, spec)
+
+
+def test_guided_weight_groups_match_saved_plot():
+    import numpy as np
+    data = ROOT/'data/guided100k'
+    with np.load(data/'scores.npz') as scores, np.load(data/'images.npz') as images:
+        order = np.argsort(337*np.arange(100000) % 1000, kind='stable')
+        weights = scores['weight_sensitivity'][order].reshape(1000, 100)
+        distances = np.take_along_axis(images['dreamsim_nn'], weights.argsort(axis=1), axis=1)
+    means = distances.reshape(1000, 5, 20).mean(axis=(0, 2), dtype=float)
+    buckets = json.loads((data/'options_k5.json').read_text())['buckets']['weight_sensitivity']
+    np.testing.assert_allclose(means, [row['nn'][0] for row in buckets], rtol=0, atol=1e-7)

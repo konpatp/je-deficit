@@ -80,6 +80,8 @@ def compare(pdf, spec):
 
 def render(pdf):
     """The PDF's pixels at 300 dpi (poppler's pdftoppm), as PNG bytes."""
+    if not shutil.which('pdftoppm'):
+        raise RuntimeError(f'{pdf.name} needs a pixel comparison. Install Poppler (pdftoppm) and retry.')
     with tempfile.TemporaryDirectory() as directory:
         stem = Path(directory)/'page'
         subprocess.run(['pdftoppm', '-r', '300', '-png', '-singlefile', str(pdf), str(stem)],
@@ -116,9 +118,8 @@ def main(argv):
     for key in keys or figures:
         try:
             pdf, match = build(key, figures[key])
-        except subprocess.CalledProcessError:
-            match = None
-            print(f"{key:36s} FAILED (an input is missing from its declared files?)")
+        except (RuntimeError, subprocess.CalledProcessError) as error:
+            print(f"{key:36s} FAILED  {error}", file=sys.stderr)
             differs += 1
             continue
         differs += match is None

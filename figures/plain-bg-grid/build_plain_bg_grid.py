@@ -2,6 +2,7 @@
 import argparse
 import io
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -73,6 +74,8 @@ if __name__ == "__main__":
     parser.add_argument("--data", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
+    if not shutil.which("gs"):
+        parser.error("Install Ghostscript (gs) to build the plain-background grids.")
     args.output.mkdir(parents=True, exist_ok=True)
     fig, _ = figure(args.data)
     pdf = args.output / "plain-grid.pdf"

@@ -28,6 +28,19 @@ The numerical registry covers 301 comparisons across 32 groups. The 43 figure re
 
 The blind background counts, bucket FIDs and diagnostic bounds come from saved judgments or summaries in the release. They cannot establish fresh model measurements. A figure match establishes the rendering from its declared inputs. It does not certify training, sampling or the accuracy of the original labels.
 
+## Weight sensitivity in the guided SiT plot
+
+Run `python make_figures.py noise-heuristics-guided-100k` to redraw the plot from saved group statistics. [scores.npz](data/guided100k/scores.npz) contains one `weight_sensitivity` per noise. No model download is needed for either file.
+
+To measure the score again, use the [FID Lottery](https://kyutai.org/fid-lottery/) SiT-B/2 checkpoints at 400,000 training steps. Generate the images being judged with seed 96531. For each of the same 100,000 noises and class labels, run the other 24 models with 20 Euler steps and guidance scale 2. Their training seeds are
+
+```
+3279 3479 3906 4166 11396 12281 13435 14593 18290 28658 29257 30496
+32099 36049 55303 66238 71483 73564 77398 78908 83811 88697 97081 97197
+```
+
+For each noise, take the population variance across models at each final latent coordinate and average over the 4,096 coordinates. Equivalently, sum the 276 squared distances between pairs of final latents and divide by `24**2 * 4096`. The paper compares the lowest and highest fifths within each class. The release includes the scores and group statistics. The original weights and pairwise distances are external.
+
 ## Measurement checks
 
 `from lipdiff.je import je` gives the normalized estimate in the paper. Call `je(model, z)` on a batch of independent samples. For per-probe values, checkpointed sampler steps, forward-mode probes or intermediate tensors, see [the experiment API](lipdiff/estimators.py). Its `.energy` is the raw sum, before division by output dimension. The old imports of `jacobian_energy` and `jacobian_energy_taps` still work.
