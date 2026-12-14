@@ -3,8 +3,8 @@
     python make_figures.py [KEY ...]
 
 figures.json lists each figure's script, input and arguments, and the sha256 of the paper's asset.
-Builds are byte-deterministic (SOURCE_DATE_EPOCH=0). A figure matches when its bytes equal the paper's asset or an open proposal's
-asset (figures.json). Exits nonzero when a figure matches neither."""
+A build must match the published reference by hash or by rendered pixels.
+"""
 import hashlib
 import json
 import os
@@ -16,7 +16,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE/'out/figures'
-REFERENCE = HERE/'reference'   # the paper's figure files, and each open proposal's, as checked
+REFERENCE = HERE/'reference'
 
 
 def build(key, figure):
@@ -30,23 +30,29 @@ def build(key, figure):
         command = [sys.executable, str(root/figure['source'])]
         if 'input' in figure:
             command += [figure['input_option'], figure['input']]
-        command += figure.get('arguments', []) + ['--output', str(output)]
+        command += figure.get('arguments', [])
         home = root/'.home'   # empty: nothing from this machine (TeX fonts, caches, credentials) can stand in
         home.mkdir()
         env = dict(PATH=os.environ['PATH'], HOME=str(home), MPLCONFIGDIR=str(home/'mpl'), SOURCE_DATE_EPOCH='0')
-        subprocess.run(command, cwd=root, env=env, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        # A previous output must never count as a successful rebuild.
+        fresh = root/'output'
+        command += ['--output', str(fresh)]
+        subprocess.run(command, cwd=root, env=env, check=True, stdout=subprocess.DEVNULL)
+        pdf = fresh/(figure['generated_stem']+'.pdf')
+        if not pdf.is_file() or not pdf.stat().st_size:
+            raise ValueError(f'{key}: missing or empty output')
+        output.mkdir(exist_ok=True, parents=True)
+        shutil.copyfile(pdf, output/pdf.name)
     pdf = output/(figure['generated_stem']+'.pdf')
     digest = hashlib.sha256(pdf.read_bytes()).hexdigest()
-    targets = [('the paper', figure['paper_sha256'], REFERENCE/'paper'/figure['paper_asset'])]
-    if 'proposal' in figure:
-        proposal = figure['proposal']
-        targets.append((f"proposal {proposal['id']}", proposal['sha256'], REFERENCE/proposal['id']/figure['paper_asset']))
-    for name, sha, _ in targets:
-        if digest == sha:
-            return pdf, f'same bytes as {name}'
-    for name, _, reference in targets:   # bytes also encode font file paths; the drawing is what must match
-        if reference.exists() and render(pdf) == render(reference):
-            return pdf, f'same pixels as {name} (300 dpi)'
+    reference = REFERENCE/'paper'/figure['paper_asset']
+    expected = figure['paper_sha256']
+    if hashlib.sha256(reference.read_bytes()).hexdigest() != expected:
+        raise ValueError(f'{key}: reference hash mismatch')
+    if digest == expected:
+        return pdf, 'same bytes as the paper'
+    if render(pdf) == render(reference):
+        return pdf, 'same pixels as the paper (300 dpi)'
     return pdf, None
 
 
@@ -64,6 +70,8 @@ def render(pdf):
 
 def main(keys):
     figures = json.loads((HERE/'figures.json').read_text())['figures']
+    if not figures or set(keys) - figures.keys():
+        raise ValueError(f'Empty registry or unknown figure IDs: {sorted(set(keys) - figures.keys())}')
     differs = 0
     for key in keys or figures:
         try:
@@ -75,7 +83,7 @@ def main(keys):
             continue
         differs += match is None
         print(f"{key:36s} {match or 'DIFFERS'}")
-    print('every figure matches the paper or its open proposal' if not differs else f'{differs} figures differ from the paper')
+    print('every selected figure matches the paper' if not differs else f'{differs} figures differ from the paper')
     return 1 if differs else 0
 
 

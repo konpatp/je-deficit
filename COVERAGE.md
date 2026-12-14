@@ -1,0 +1,25 @@
+# Reproduction coverage
+
+[The numerical index](registry.json) gives each paper location, result ID, function, precision and printed target. [The figure index](figures.json) gives the LaTeX label, builder, input files and reference hash. The code checks the displayed precision of numbers and compares figure files byte for byte, falling back to identical pixels at 300 dpi.
+
+## Saved measurements
+
+| Paper section | Inputs and calculation |
+|---|---|
+| Model scale and training | SiT checkpoint summaries for the 500k vs 2M comparison. |
+| Noise selection | Rows in the selection archives are ImageNet classes. Within each row we rank the same 100 noises per score. The guided SiT score bank uses noise ID order. We restore class order before pairing with distances and WebP sizes. The two-class example uses 1,000 noises per class. |
+| One-step iMF | Eight output probes supply JE for selection. The identity comparison pairs forward JE and deviation estimates on the same probes. The paired interval resamples 1,000 classes with replacement 10,000 times. |
+| Drifting | For each class, average CLIPScore over one axis of the 10 by 10 design, divide the variance of these means by total within-class variance, then average the fractions. The rank comparison uses 4,000 individual code swaps per model. |
+| Sampling steps | Shortcut uses 10,000 matched noises per model with deciles fixed at one step. The interval resamples whole classes. SiT and iMF use recorded decile means. FID gains use saved FIDs. |
+| D.1 | Cutoffs always use reproduced SiT-B FID. Held-out checks use the matched 20 and the original 13 models in [Xu et al., Table 1](https://arxiv.org/abs/2603.05630). The smaller cohort has 12 published SiT-B outcomes. Fixed references use 21 encoders below the cutoff of 60. CKA averages seven references and twelve blocks. |
+| D.2 | Twenty encoder rows supply decoder and generator measurements. The check computes partial Spearman from pairwise rank correlations independently of the plotting code’s residual regression. |
+| D.3–D.4 | Per-cut measurements for WordNet, permuted labels and three learned hierarchies. |
+
+The blind background counts, bucket FIDs and diagnostic bounds come from saved judgments or summaries in the release. They cannot establish fresh model measurements. A figure match establishes the rendering from its declared inputs. It does not certify training, sampling or the accuracy of the original labels.
+
+## Measurement checks
+
+- [JE](lipdiff/je.py) is tested against exact small Jacobians. [SiT-XL/2 replay](measure/je_spotcheck/retained/verdict.json) used 100 of 10,000 noises at CFG 1 and 4. The ranks matched. Median relative per-probe differences were about 0.00001 and 0.00006.
+- [Pixel path stretch](measure/path_stretch_on_pixels/README.md) includes the recorded WordNet replay at 25 conditions and the retained learned hierarchies.
+
+Fresh measurements require external checkpoints, training images or cached features. Only the items in the two indexes have automated comparison targets.

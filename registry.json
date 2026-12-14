@@ -130,6 +130,466 @@
     "dinov2_S_JE_spearman": 1.0,
     "dinov2_S_FID_spearman": 1.0
    }
+  },
+  {
+   "id": "d1-cutoffs",
+   "paper": "D.1 FID cutoff table",
+   "level": "redraw",
+   "compute": "encoder_cutoffs",
+   "decimals": 3,
+   "expected": {
+    "reproduced_b_50_n": 17.0,
+    "reproduced_b_50_ifid": 0.48,
+    "reproduced_b_50_stretch": 0.657,
+    "published_b_50_n": 16.0,
+    "published_b_50_ifid": 0.665,
+    "published_b_50_stretch": 0.756,
+    "reproduced_b_60_n": 21.0,
+    "reproduced_b_60_ifid": 0.668,
+    "reproduced_b_60_stretch": 0.775,
+    "published_b_60_n": 20.0,
+    "published_b_60_ifid": 0.765,
+    "published_b_60_stretch": 0.827,
+    "reproduced_b_70_n": 22.0,
+    "reproduced_b_70_ifid": 0.711,
+    "reproduced_b_70_stretch": 0.805,
+    "published_b_70_n": 21.0,
+    "published_b_70_ifid": 0.797,
+    "published_b_70_stretch": 0.851,
+    "reproduced_b_80_n": 22.0,
+    "reproduced_b_80_ifid": 0.711,
+    "reproduced_b_80_stretch": 0.805,
+    "published_b_80_n": 21.0,
+    "published_b_80_ifid": 0.797,
+    "published_b_80_stretch": 0.851,
+    "reproduced_xl_50_n": 17.0,
+    "reproduced_xl_50_ifid": 0.699,
+    "reproduced_xl_50_stretch": 0.782,
+    "published_xl_50_n": 16.0,
+    "published_xl_50_ifid": 0.744,
+    "published_xl_50_stretch": 0.788,
+    "reproduced_xl_60_n": 21.0,
+    "reproduced_xl_60_ifid": 0.805,
+    "reproduced_xl_60_stretch": 0.842,
+    "published_xl_60_n": 20.0,
+    "published_xl_60_ifid": 0.829,
+    "published_xl_60_stretch": 0.842,
+    "reproduced_xl_70_n": 22.0,
+    "reproduced_xl_70_ifid": 0.831,
+    "reproduced_xl_70_stretch": 0.862,
+    "published_xl_70_n": 21.0,
+    "published_xl_70_ifid": 0.852,
+    "published_xl_70_stretch": 0.864,
+    "reproduced_xl_80_n": 22.0,
+    "reproduced_xl_80_ifid": 0.831,
+    "reproduced_xl_80_stretch": 0.862,
+    "published_xl_80_n": 21.0,
+    "published_xl_80_ifid": 0.852,
+    "published_xl_80_stretch": 0.864
+   }
+  },
+  {
+   "id": "d1-directions",
+   "paper": "D.1 direction ablation and reproduced FID",
+   "level": "redraw",
+   "compute": "direction_ablation",
+   "decimals": 3,
+   "expected": {
+    "published_b": 0.859,
+    "published_xl": 0.842,
+    "reproduced_b": 0.88,
+    "reproduced_xl": 0.848,
+    "all_b": 0.202,
+    "all_xl": 0.233,
+    "within": 0.744
+   }
+  },
+  {
+   "id": "d2-fid-controls",
+   "paper": "D.2 raw and adjusted correlations",
+   "level": "redraw",
+   "compute": "decoder_sensitivity",
+   "decimals": 3,
+   "expected": {
+    "b_pixel_reproduced_b": -0.714,
+    "b_pixel_reproduced_b_adjusted": -0.739,
+    "b_pixel_published_b": -0.714,
+    "b_pixel_published_b_adjusted": -0.741,
+    "b_pixel_reproduced_xl": -0.714,
+    "b_pixel_reproduced_xl_adjusted": -0.74,
+    "b_pixel_published_xl": -0.714,
+    "b_pixel_published_xl_adjusted": -0.745,
+    "b_inception_reproduced_b": -0.716,
+    "b_inception_reproduced_b_adjusted": -0.717,
+    "b_inception_published_b": -0.716,
+    "b_inception_published_b_adjusted": -0.723,
+    "b_inception_reproduced_xl": -0.716,
+    "b_inception_reproduced_xl_adjusted": -0.721,
+    "b_inception_published_xl": -0.716,
+    "b_inception_published_xl_adjusted": -0.725,
+    "xl_pixel_reproduced_b": -0.705,
+    "xl_pixel_reproduced_b_adjusted": -0.735,
+    "xl_pixel_published_b": -0.705,
+    "xl_pixel_published_b_adjusted": -0.739,
+    "xl_pixel_reproduced_xl": -0.705,
+    "xl_pixel_reproduced_xl_adjusted": -0.737,
+    "xl_pixel_published_xl": -0.705,
+    "xl_pixel_published_xl_adjusted": -0.744,
+    "xl_inception_reproduced_b": -0.711,
+    "xl_inception_reproduced_b_adjusted": -0.715,
+    "xl_inception_published_b": -0.711,
+    "xl_inception_published_b_adjusted": -0.722,
+    "xl_inception_reproduced_xl": -0.711,
+    "xl_inception_reproduced_xl_adjusted": -0.72,
+    "xl_inception_published_xl": -0.711,
+    "xl_inception_published_xl_adjusted": -0.725,
+    "path_je_reproduced_b": -0.487,
+    "path_je_reproduced_b_adjusted": -0.495,
+    "path_je_published_b": -0.487,
+    "path_je_published_b_adjusted": -0.578,
+    "path_je_reproduced_xl": -0.487,
+    "path_je_reproduced_xl_adjusted": -0.511,
+    "path_je_published_xl": -0.487,
+    "path_je_published_xl_adjusted": -0.526,
+    "path_stretch_reproduced_b": -0.898,
+    "path_stretch_reproduced_b_adjusted": -0.781,
+    "path_stretch_published_b": -0.898,
+    "path_stretch_published_b_adjusted": -0.813,
+    "path_stretch_reproduced_xl": -0.898,
+    "path_stretch_reproduced_xl_adjusted": -0.765,
+    "path_stretch_published_xl": -0.898,
+    "path_stretch_published_xl_adjusted": -0.773
+   }
+  },
+  {
+   "id": "d2-sensitivity",
+   "paper": "D.2 latent rescaling, generated latents and FLUX exclusion",
+   "level": "redraw",
+   "compute": "decoder_sensitivity",
+   "decimals": 3,
+   "expected": {
+    "scaled_b_pixel": -0.55,
+    "scaled_b_pixel_adjusted": -0.6,
+    "scaled_b_inception": -0.55,
+    "scaled_b_inception_adjusted": -0.593,
+    "scaled_xl_pixel": -0.558,
+    "scaled_xl_pixel_adjusted": -0.614,
+    "scaled_xl_inception": -0.556,
+    "scaled_xl_inception_adjusted": -0.605,
+    "generated_pixel": -0.71,
+    "generated_pixel_adjusted": -0.739,
+    "generated_inception": -0.714,
+    "generated_inception_adjusted": -0.708,
+    "without_flux": -0.667,
+    "without_flux_adjusted": -0.645
+   }
+  },
+  {
+   "id": "d2-flux",
+   "paper": "D.2 FLUX-shift",
+   "level": "redraw",
+   "compute": "decoder_sensitivity",
+   "decimals": 2,
+   "expected": {
+    "flux_stretch": 1.7,
+    "flux_root_je": 3.07
+   }
+  },
+  {
+   "id": "imf-selection",
+   "paper": "B.1 best deciles and paired class bootstrap",
+   "level": "redraw",
+   "compute": "noise_selection",
+   "decimals": 3,
+   "expected": {
+    "all": 0.359,
+    "je_best10": 0.332,
+    "delta_best10": 0.333,
+    "lip_best10": 0.335,
+    "nll_best10": 0.34,
+    "best20": 0.337,
+    "worst20": 0.373,
+    "lip_gap": 0.003,
+    "lip_low": 0.002,
+    "lip_high": 0.004,
+    "nll_gap": 0.008,
+    "nll_low": 0.006,
+    "nll_high": 0.011,
+    "b1_gap": 0.004,
+    "xl8_gap": 0.003,
+    "gan_gap": 0.001
+   }
+  },
+  {
+   "id": "imf-fid",
+   "paper": "B.1 quintile FID-20K",
+   "level": "redraw",
+   "compute": "noise_selection",
+   "decimals": 1,
+   "expected": {
+    "je_first": 8.8,
+    "je_last": 15.4,
+    "nll_first": 9.3,
+    "nll_second": 9.4,
+    "nll_last": 21.8
+   }
+  },
+  {
+   "id": "imf-correlations",
+   "paper": "B.1 noise ranks and B.5 trace",
+   "level": "redraw",
+   "compute": "noise_selection",
+   "decimals": 2,
+   "expected": {
+    "je_within": 0.17,
+    "delta_within": 0.17,
+    "lip_within": 0.15,
+    "nll_within": 0.12,
+    "je_pooled": 0.25,
+    "nll_pooled": -0.05,
+    "b1_rank": 0.9,
+    "xl1_rank": 0.95,
+    "trace": 0.58
+   }
+  },
+  {
+   "id": "imf-delta",
+   "paper": "B.5 JE vs JE of the deviation from identity, paired forward probes",
+   "level": "redraw",
+   "compute": "noise_selection",
+   "decimals": 4,
+   "expected": {
+    "delta_rank": 0.9996
+   }
+  },
+  {
+   "id": "guided-selection",
+   "paper": "B.2 worst minus best quintile distance, ordered by increasing score",
+   "level": "redraw",
+   "compute": "noise_selection",
+   "decimals": 3,
+   "expected": {
+    "je_gap": 0.017,
+    "negative_log_density_gap": 0.024,
+    "inversion_instability_gap": -0.025
+   }
+  },
+  {
+   "id": "guided-classes",
+   "paper": "B.3 class fractions in percent and top-16 overlap",
+   "level": "redraw",
+   "compute": "noise_selection",
+   "decimals": 0,
+   "expected": {
+    "je_classes": 78,
+    "negative_log_density_classes": 72,
+    "overlap": 1,
+    "shared_percent": 75
+   }
+  },
+  {
+   "id": "guided-scores",
+   "paper": "B.3 two classes and WebP size against log likelihood",
+   "level": "redraw",
+   "compute": "noise_selection",
+   "decimals": 2,
+   "expected": {
+    "retriever": 0.13,
+    "lorikeet": -0.12,
+    "log_likelihood_webp": -0.58,
+    "inversion_instability_webp": -0.5,
+    "je_webp": -0.01,
+    "agreement": 0.88
+   }
+  },
+  {
+   "id": "plain-backgrounds",
+   "paper": "B.3 blind judgments over ten classes",
+   "level": "redraw",
+   "compute": "noise_selection",
+   "decimals": 0,
+   "expected": {
+    "sit_low_je": 44,
+    "sit_high_je": 30,
+    "sit_likely": 57,
+    "sit_unlikely": 3,
+    "imfxl_low_je": 40,
+    "imfxl_high_je": 24,
+    "imfxl_likely": 57,
+    "imfxl_unlikely": 5
+   }
+  },
+  {
+   "id": "drifting-variation",
+   "paper": "B.7 within-class CLIPScore variance percentages",
+   "level": "redraw",
+   "compute": "drifting",
+   "decimals": 0,
+   "expected": {
+    "b_code": 82,
+    "b_noise": 2,
+    "l_code": 81,
+    "l_noise": 2
+   }
+  },
+  {
+   "id": "drifting-flips",
+   "paper": "B.7 finite over linearized squared change",
+   "level": "redraw",
+   "compute": "drifting",
+   "decimals": 3,
+   "expected": {
+    "b_ratio": 0.028,
+    "l_ratio": 0.016
+   }
+  },
+  {
+   "id": "drifting-ranks",
+   "paper": "B.7 single-code flips and decile FID",
+   "level": "redraw",
+   "compute": "drifting",
+   "decimals": 2,
+   "expected": {
+    "b_rank": 0.7,
+    "l_rank": 0.66,
+    "first": 6.14,
+    "best": 4.32,
+    "last": 5.89
+   }
+  },
+  {
+   "id": "step-gains",
+   "paper": "C.3 DreamSim gains by JE decile",
+   "level": "redraw",
+   "compute": "sampling_steps",
+   "decimals": 4,
+   "expected": {
+    "iMF-XL/2_gap": 0.0171,
+    "Shortcut-XL_gap": 0.0103,
+    "SiT-B/2_gap": 0.0127,
+    "Shortcut-B_gap": 0.0005,
+    "Shortcut-B_mean": 0.0122,
+    "Shortcut-XL_mean": 0.0272,
+    "iMF-XL/2_mean": 0.0106
+   }
+  },
+  {
+   "id": "step-fid",
+   "paper": "C.3 Shortcut FID-50K gains",
+   "level": "redraw",
+   "compute": "sampling_steps",
+   "decimals": 1,
+   "expected": {
+    "Shortcut-B_fid": 13.8,
+    "Shortcut-XL_fid": 7.2
+   }
+  },
+  {
+   "id": "toy-correlations",
+   "paper": "D.1 within-target rank correlations",
+   "level": "redraw",
+   "compute": "toy",
+   "decimals": 3,
+   "expected": {
+    "w32x2_amplification": 0.952,
+    "w64x3_amplification": 0.905,
+    "w32x2_generation_error": 0.706,
+    "w64x3_generation_error": 0.706
+   }
+  },
+  {
+   "id": "toy-diagnostics",
+   "paper": "D.1 square radial twist diagnostics",
+   "level": "redraw",
+   "compute": "toy",
+   "decimals": 2,
+   "expected": {
+    "w32x2_low": 4.07,
+    "w32x2_high": 7.59,
+    "w64x3_low": 5.67,
+    "w64x3_high": 10.58
+   }
+  },
+  {
+   "id": "d1-original",
+   "paper": "D.1 original Xu et al. cohort",
+   "level": "redraw",
+   "compute": "original_cohort",
+   "decimals": 3,
+   "expected": {
+    "b_n": 12,
+    "xl_n": 13,
+    "b_ifid_spearman": 0.748,
+    "b_stretch_spearman": 0.685,
+    "b_ifid_log_rmse": 0.28,
+    "b_stretch_log_rmse": 0.414,
+    "xl_ifid_spearman": 0.852,
+    "xl_stretch_spearman": 0.769,
+    "xl_ifid_log_rmse": 0.329,
+    "xl_stretch_log_rmse": 0.396
+   }
+  },
+  {
+   "id": "d1-references",
+   "paper": "D.1 generator references and debiased CKA",
+   "level": "redraw",
+   "compute": "reference_geometries",
+   "decimals": 3,
+   "expected": {
+    "baseline": 0.775,
+    "mae/cls": 0.418,
+    "inception": 0.121,
+    "sdvae_encoder_0.0": -0.152,
+    "sdvae_trained_0.0": -0.139,
+    "sdvae_random_active_0.0": -0.3,
+    "sdvae_trained_0.8": -0.203,
+    "repae_encoder_0.0": 0.125,
+    "repae_trained_0.0": 0.01,
+    "repae_random_active_0.0": 0.294,
+    "repae_trained_0.8": 0.549,
+    "vavae_encoder_0.0": 0.706,
+    "vavae_trained_0.0": 0.384,
+    "vavae_random_active_0.0": 0.64,
+    "vavae_trained_0.8": 0.675,
+    "dmvae_encoder_0.0": 0.723,
+    "dmvae_trained_0.0": 0.712,
+    "dmvae_random_active_0.0": 0.766,
+    "dmvae_trained_0.8": 0.747,
+    "flux2vae_encoder_0.0": 0.253,
+    "flux2vae_trained_0.0": 0.24,
+    "flux2vae_random_active_0.0": 0.444,
+    "flux2vae_trained_0.8": 0.462,
+    "rae-shift_encoder_0.0": 0.736,
+    "rae-shift_trained_0.0": 0.701,
+    "rae-shift_random_active_0.0": 0.76,
+    "rae-shift_trained_0.8": 0.804,
+    "uae_encoder_0.0": 0.721,
+    "uae_trained_0.0": 0.721,
+    "uae_random_active_0.0": 0.768,
+    "uae_trained_0.8": 0.784
+   }
+  },
+  {
+   "id": "step-interval",
+   "paper": "C.3 Shortcut-B paired class bootstrap",
+   "level": "redraw",
+   "compute": "sampling_steps",
+   "decimals": 4,
+   "expected": {
+    "low": -0.0025,
+    "high": 0.0034
+   }
+  },
+  {
+   "id": "ibot-finest",
+   "paper": "D.4 final two iBOT cuts",
+   "level": "redraw",
+   "compute": "learned_path_stretch",
+   "decimals": 3,
+   "expected": {
+    "ibot_589": 1.009,
+    "ibot_1000": 1.014
+   }
   }
  ]
 }

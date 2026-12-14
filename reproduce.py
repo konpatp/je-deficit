@@ -12,7 +12,13 @@ from jepaper import results
 
 def main(selected):
     registry = json.loads((Path(__file__).parent/'registry.json').read_text())['results']
-    cache, failed = {}, 0
+    names = {entry['id'] for entry in registry}
+    if not names or len(names) != len(registry) or any(not r['expected'] for r in registry):
+        raise ValueError('Empty or duplicate result registration')
+    unknown = set(selected) - names
+    if unknown:
+        raise ValueError(f"Unknown result IDs: {sorted(unknown)}")
+    cache, failed, checked = {}, 0, 0
     for entry in registry:
         if selected and entry['id'] not in selected:
             continue
@@ -21,11 +27,12 @@ def main(selected):
             cache[name] = getattr(results, name)()
         got = cache[name]
         for key, want in entry['expected'].items():
+            checked += 1
             value = got[key]
             ok = round(value, entry['decimals']) == round(want, entry['decimals'])
             failed += not ok
             print(f"{'ok  ' if ok else 'FAIL'} {entry['id']:28s} {key:26s} paper {want:<8} reproduced {value:.6g}")
-    print('all reproduced' if not failed else f'{failed} values not reproduced')
+    print(f'{checked} values reproduced' if not failed else f'{failed} values not reproduced')
     return 1 if failed else 0
 
 
