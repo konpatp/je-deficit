@@ -14,12 +14,29 @@ python -m pip install -r requirements.txt
 
 ## Measure JE for your own generator
 
-Pass a batch of noise vectors to a PyTorch generator that processes each example independently. You get one JE score per vector.
+Install PyTorch to use the estimator. Pass a batch of noise vectors to a PyTorch generator that processes each example independently. You get one JE score per vector.
 
 ~~~python
 from lipdiff.je import je
 scores = je(generator, noise)
 ~~~
+
+## Generate the images in Figure 1
+
+Start from one noise vector. At each step, the search tries eight small changes and keeps the one with the lowest JE. A second search takes the highest instead. Both use the same generator and class.
+
+![Six examples of noise optimization from Figure 1](docs/headline.png)
+
+On a CUDA machine with PyTorch 2.7.1, run
+
+~~~sh
+python -m pip install diffusers huggingface_hub safetensors
+git clone https://github.com/Lyy-iiis/imeanflow.git
+git -C imeanflow checkout 04687983e821b3ad01f54f03dc44194a33c20c54
+python noise_search.py --label 207 --steps 1
+~~~
+
+This downloads iMF-XL/2 and the decoder. Open `out/noise-search/207-0031/1/` for the starting image, both results and their JE scores. For the paper’s 1,000 steps, omit `--steps 1`. Omit both options to run all six examples. Small numerical differences can change which proposal wins and alter later images.
 
 ## Reproduce the main results
 
