@@ -921,6 +921,252 @@
     "figure_sources/hypothesis_flows.py",
     "tools/paper_fonts.py"
    ]
+  },
+  "plain-grid-sit": {
+   "label": "fig:plain-grid",
+   "source": "figures/plain-bg-grid/build_plain_bg_grid.py",
+   "files": [
+    "figures/plain-bg-grid/build_plain_bg_grid.py",
+    "tools/paper_fonts.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/plain-bg-grid/data-sit-1000/classes.json",
+    "figures/plain-bg-grid/data-sit-1000/groups.json",
+    "figures/plain-bg-grid/data-sit-1000/images.zip",
+    "figures/plain-bg-grid/data-sit-1000/judgments_blind.json",
+    "figures/plain-bg-grid/data-sit-1000/selection.json"
+   ],
+   "generated_stem": "plain-grid",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "paper_asset": "figures/plain-bg-grid/plain_bg_grid_sit_1000_0.pdf",
+   "paper_sha256": "962c07f665f3366c4970d724b50dfe2fd847e08e21e91e5e4fbbd20c4c819baf",
+   "render_sha256": "82cbd64ade1d607b494ace3c0876354a2c86ba98daabb9db582834bb174e0550",
+   "input": "figures/plain-bg-grid/data-sit-1000",
+   "input_option": "--data"
+  },
+  "plain-grid-imfxl": {
+   "label": "fig:plain-grid-imfxl",
+   "source": "figures/plain-bg-grid/build_plain_bg_grid.py",
+   "files": [
+    "figures/plain-bg-grid/build_plain_bg_grid.py",
+    "tools/paper_fonts.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/plain-bg-grid/data-imfxl-1000/classes.json",
+    "figures/plain-bg-grid/data-imfxl-1000/groups.json",
+    "figures/plain-bg-grid/data-imfxl-1000/images.zip",
+    "figures/plain-bg-grid/data-imfxl-1000/judgments_blind.json",
+    "figures/plain-bg-grid/data-imfxl-1000/selection.json"
+   ],
+   "generated_stem": "plain-grid",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "paper_asset": "figures/plain-bg-grid/plain_bg_grid_imfxl_1000_0.pdf",
+   "paper_sha256": "c773478dff40268c66aaf8e38a3e121d57c322c79ada48c167b1f1c3bf461843",
+   "render_sha256": "531397144c15ae53b7507e9e8bd072e41ad4644492370fcedea8658b0f4f201e",
+   "input": "figures/plain-bg-grid/data-imfxl-1000",
+   "input_option": "--data"
+  },
+  "je-extremes": {
+   "label": "fig:app-extremes",
+   "source": "figures/je-extremes/build_je_extremes.py",
+   "files": [
+    "figures/je-extremes/build_je_extremes.py",
+    "tools/paper_fonts.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/je-extremes/images/0089-high-0.webp",
+    "figures/je-extremes/images/0089-high-1.webp",
+    "figures/je-extremes/images/0089-high-2.webp",
+    "figures/je-extremes/images/0089-high-3.webp",
+    "figures/je-extremes/images/0089-low-0.webp",
+    "figures/je-extremes/images/0089-low-1.webp",
+    "figures/je-extremes/images/0089-low-2.webp",
+    "figures/je-extremes/images/0089-low-3.webp",
+    "figures/je-extremes/images/0117-high-0.webp",
+    "figures/je-extremes/images/0117-high-1.webp",
+    "figures/je-extremes/images/0117-high-2.webp",
+    "figures/je-extremes/images/0117-high-3.webp",
+    "figures/je-extremes/images/0117-low-0.webp",
+    "figures/je-extremes/images/0117-low-1.webp",
+    "figures/je-extremes/images/0117-low-2.webp",
+    "figures/je-extremes/images/0117-low-3.webp",
+    "figures/je-extremes/images/0415-high-0.webp",
+    "figures/je-extremes/images/0415-high-1.webp",
+    "figures/je-extremes/images/0415-high-2.webp",
+    "figures/je-extremes/images/0415-high-3.webp",
+    "figures/je-extremes/images/0415-low-0.webp",
+    "figures/je-extremes/images/0415-low-1.webp",
+    "figures/je-extremes/images/0415-low-2.webp",
+    "figures/je-extremes/images/0415-low-3.webp",
+    "figures/je-extremes/images/0417-high-0.webp",
+    "figures/je-extremes/images/0417-high-1.webp",
+    "figures/je-extremes/images/0417-high-2.webp",
+    "figures/je-extremes/images/0417-high-3.webp",
+    "figures/je-extremes/images/0417-low-0.webp",
+    "figures/je-extremes/images/0417-low-1.webp",
+    "figures/je-extremes/images/0417-low-2.webp",
+    "figures/je-extremes/images/0417-low-3.webp",
+    "figures/je-extremes/images/0466-high-0.webp",
+    "figures/je-extremes/images/0466-high-1.webp",
+    "figures/je-extremes/images/0466-high-2.webp",
+    "figures/je-extremes/images/0466-high-3.webp",
+    "figures/je-extremes/images/0466-low-0.webp",
+    "figures/je-extremes/images/0466-low-1.webp",
+    "figures/je-extremes/images/0466-low-2.webp",
+    "figures/je-extremes/images/0466-low-3.webp",
+    "figures/je-extremes/images/0475-high-0.webp",
+    "figures/je-extremes/images/0475-high-1.webp",
+    "figures/je-extremes/images/0475-high-2.webp",
+    "figures/je-extremes/images/0475-high-3.webp",
+    "figures/je-extremes/images/0475-low-0.webp",
+    "figures/je-extremes/images/0475-low-1.webp",
+    "figures/je-extremes/images/0475-low-2.webp",
+    "figures/je-extremes/images/0475-low-3.webp",
+    "figures/je-extremes/images/0909-high-0.webp",
+    "figures/je-extremes/images/0909-high-1.webp",
+    "figures/je-extremes/images/0909-high-2.webp",
+    "figures/je-extremes/images/0909-high-3.webp",
+    "figures/je-extremes/images/0909-low-0.webp",
+    "figures/je-extremes/images/0909-low-1.webp",
+    "figures/je-extremes/images/0909-low-2.webp",
+    "figures/je-extremes/images/0909-low-3.webp",
+    "figures/je-extremes/images/0932-high-0.webp",
+    "figures/je-extremes/images/0932-high-1.webp",
+    "figures/je-extremes/images/0932-high-2.webp",
+    "figures/je-extremes/images/0932-high-3.webp",
+    "figures/je-extremes/images/0932-low-0.webp",
+    "figures/je-extremes/images/0932-low-1.webp",
+    "figures/je-extremes/images/0932-low-2.webp",
+    "figures/je-extremes/images/0932-low-3.webp",
+    "figures/je-extremes/images/0967-high-0.webp",
+    "figures/je-extremes/images/0967-high-1.webp",
+    "figures/je-extremes/images/0967-high-2.webp",
+    "figures/je-extremes/images/0967-high-3.webp",
+    "figures/je-extremes/images/0967-low-0.webp",
+    "figures/je-extremes/images/0967-low-1.webp",
+    "figures/je-extremes/images/0967-low-2.webp",
+    "figures/je-extremes/images/0967-low-3.webp",
+    "figures/je-extremes/picks.json"
+   ],
+   "generated_stem": "je_extremes",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "paper_asset": "figures/je_extremes.pdf",
+   "paper_sha256": "3146e4522ee13c73cc49a2d99d3e6e239e2f4a0780e14845a3e126ad6d8bc362",
+   "render_sha256": "72586c274780fc262e1636d625dae86d9b636dce3903008731383ee5f5e07e25",
+   "lettering": true,
+   "overlay": {
+    "paper_asset": "figures/je_extremes_type.pdf",
+    "paper_sha256": "209026b71e6dba1833de9056eae2097a628f2bd04b5430a150d6332850c31663"
+   }
+  },
+  "score-picks": {
+   "label": "fig:score-picks",
+   "source": "figure_sources/score_picks.py",
+   "files": [
+    "figure_sources/score_picks.py",
+    "tools/paper_fonts.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/score-picks/data-cfg2/images.zip",
+    "figures/score-picks/data-cfg2/selection.csv"
+   ],
+   "generated_stem": "score_picks_cfg2_onepage_3x2",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "paper_asset": "figures/score-picks/variants/score_picks_cfg2_onepage_3x2.pdf",
+   "paper_sha256": "eda683bf7080cf62c7d2e757f6e6c1257226aed45ea4d6015784127da56e5d06",
+   "render_sha256": "7949011672232f083fb604f8d48dc19bb1718eb8298f43a1949fda1dcf9c91bd",
+   "lettering": true,
+   "overlay": {
+    "paper_asset": "figures/score_picks_cfg2_onepage_3x2_type.pdf",
+    "paper_sha256": "29885d53921c5c7b3a67d59baaf1aabdf47cfca46c837eb765f3b071d2955f41"
+   }
+  },
+  "sampling-step-gain": {
+   "label": "fig:app-steps",
+   "source": "figures/sampling-step-dreamsim-gain/build.py",
+   "files": [
+    "figures/sampling-step-dreamsim-gain/build.py",
+    "tools/paper_fonts.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/sampling-step-dreamsim-gain/gain_by_decile.csv"
+   ],
+   "generated_stem": "sampling_step_dreamsim_gain",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "paper_asset": "figures/sampling-step-dreamsim-gain/sampling_step_dreamsim_gain.pdf",
+   "paper_sha256": "2442a1598de5d51eec5d745aaa63d0eb1a83fd94310ca01ae3acf76286743a8a",
+   "lettering": true,
+   "writes": "figures/sampling-step-dreamsim-gain/sampling_step_dreamsim_gain.pdf"
+  },
+  "lockin-deciles": {
+   "label": "fig:models",
+   "source": "figures/steps_minit2i/build_models_je_decile_grid.py",
+   "files": [
+    "figures/steps_minit2i/build_models_je_decile_grid.py",
+    "tools/paper_fonts.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "figures/steps_minit2i/data/models_je_decile_values.json"
+   ],
+   "generated_stem": "lockin_je_deciles",
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   },
+   "paper_asset": "figures/steps_minit2i/lockin_je_deciles.pdf",
+   "paper_sha256": "7a8a0b94ad17541496efd0854673adc990ee684753bc3c435b62b382ee9b0819",
+   "lettering": true,
+   "writes": "figures/steps_minit2i/lockin_je_deciles.pdf"
+  },
+  "imfxl-score-buckets": {
+   "source": "figures/noise-heuristics/build_noise_heuristics_options.py",
+   "label": "fig:imfxl-score-buckets",
+   "generated_stem": "imfxl_score_buckets",
+   "arguments": [
+    "D",
+    "--data",
+    "data/imfxl-buckets/options_k5.json",
+    "--name",
+    "imfxl_score_buckets"
+   ],
+   "files": [
+    "figures/noise-heuristics/build_noise_heuristics_options.py",
+    "figure_sources/fonts/cmunbi.otf",
+    "figure_sources/fonts/cmunbx.otf",
+    "figure_sources/fonts/cmunrm.otf",
+    "figure_sources/fonts/cmunti.otf",
+    "data/imfxl-buckets/options_k5.json",
+    "data/imfxl-buckets/scores.npz",
+    "data/imfxl-buckets/panels.json",
+    "tools/paper_fonts.py"
+   ],
+   "paper_asset": "figures/imfxl_score_buckets.pdf",
+   "paper_sha256": "bfa96feede16519df971eb7b830164884e4505a845e7b818f4bed0379a454602",
+   "lettering": true,
+   "env": {
+    "PAPER_FONTS_SIZES": "2026-11"
+   }
   }
  }
 }

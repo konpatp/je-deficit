@@ -1,5 +1,5 @@
-"""Guided SiT-B/2, 100,000 noises in five within-class buckets."""
-import argparse, json, sys
+"""Guided SiT-B/2 or one-step iMF-XL/2, 100,000 noises in five within-class buckets."""
+import argparse, json, os, sys
 from pathlib import Path
 import numpy as np
 import matplotlib; matplotlib.use("Agg")
@@ -10,11 +10,16 @@ from matplotlib.path import Path as MPath
 from matplotlib.transforms import ScaledTranslation, blended_transform_factory
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[1] / "figure_sources"))
-import d1_paper_fonts as pf
-from leaderboard_type import standardize
-pf._OTF = HERE.parents[1] / 'figure_sources/fonts'
-pf.FONTS['cmu']['files'] = ['cmunrm.otf', 'cmunbx.otf']
+legacy = os.environ.get("PAPER_FONTS_SIZES") == "2026-11"
+if legacy:
+    sys.path.insert(0, str(HERE.parents[1] / "tools"))
+    import paper_fonts as pf
+else:
+    sys.path.insert(0, str(HERE.parents[1] / "figure_sources"))
+    import d1_paper_fonts as pf
+    from leaderboard_type import standardize
+    pf._OTF = HERE.parents[1] / 'figure_sources/fonts'
+    pf.FONTS['cmu']['files'] = ['cmunrm.otf', 'cmunbx.otf']
 
 
 def use(path):
@@ -158,5 +163,7 @@ if __name__ == "__main__":
     assert R["n"] == 100_000 and K == 5
     args.output.mkdir(parents=True, exist_ok=True)
     fig = option_c() if args.panel == "C" else option_d()
-    standardize(pf.save(fig, args.output / f"{args.name}.pdf"))
+    pdf = pf.save(fig, args.output / f"{args.name}.pdf")
+    if not legacy:
+        standardize(pdf)
     plt.close(fig)

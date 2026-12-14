@@ -1,0 +1,734 @@
+{
+ "source": "(iMF-XL/2, guidance w=8 on [0.42,0.62], one step), 11,112 noises per class; per class the 16 lowest and 16 highest latent JE (8 probes); picks hand-chosen by the writer (low: good and interesting; high: worst-looking), ranked",
+ "rows": [
+  {
+   "class": 89,
+   "name": "cockatoo",
+   "n_noises": 11112,
+   "low": [
+    {
+     "file": "images/0089-low-0.webp",
+     "je": 1.0778585405901708,
+     "rank_in_16": 6,
+     "identity": 18902998,
+     "seed": 18903036,
+     "dreamsim_nn": 0.12841796875,
+     "clipscore": 0.9210681319236755
+    },
+    {
+     "file": "images/0089-low-1.webp",
+     "je": 1.0159568501455993,
+     "rank_in_16": 2,
+     "identity": 1080891,
+     "seed": 1080849,
+     "dreamsim_nn": 0.14111328125,
+     "clipscore": 0.8957626819610596
+    },
+    {
+     "file": "images/0089-low-2.webp",
+     "je": 1.2811402924002238,
+     "rank_in_16": 14,
+     "identity": 1080482,
+     "seed": 1080456,
+     "dreamsim_nn": 0.11328125,
+     "clipscore": 0.8517028093338013
+    },
+    {
+     "file": "images/0089-low-3.webp",
+     "je": 1.0859333041725137,
+     "rank_in_16": 7,
+     "identity": 18906648,
+     "seed": 18906674,
+     "dreamsim_nn": 0.1083984375,
+     "clipscore": 0.8805214166641235
+    }
+   ],
+   "high": [
+    {
+     "file": "images/0089-high-2.webp",
+     "je": 152326.05255597178,
+     "rank_in_16": 12,
+     "identity": 18909201,
+     "seed": 18909243,
+     "dreamsim_nn": 0.32958984375,
+     "clipscore": 0.7234669923782349
+    },
+    {
+     "file": "images/0089-high-0.webp",
+     "je": 1136225.3562942147,
+     "rank_in_16": 0,
+     "identity": 18907668,
+     "seed": 18907710,
+     "dreamsim_nn": 0.40478515625,
+     "clipscore": 0.6921103596687317
+    },
+    {
+     "file": "images/0089-high-1.webp",
+     "je": 210788.78801398072,
+     "rank_in_16": 8,
+     "identity": 18904126,
+     "seed": 18904084,
+     "dreamsim_nn": 0.216796875,
+     "clipscore": 0.8117104768753052
+    },
+    {
+     "file": "images/0089-high-3.webp",
+     "je": 271154.9451545812,
+     "rank_in_16": 5,
+     "identity": 18904039,
+     "seed": 18904013,
+     "dreamsim_nn": 0.31298828125,
+     "clipscore": 0.7535897493362427
+    }
+   ]
+  },
+  {
+   "class": 117,
+   "name": "nautilus",
+   "n_noises": 11112,
+   "low": [
+    {
+     "file": "images/0117-low-0.webp",
+     "je": 1.4770464341045795,
+     "rank_in_16": 2,
+     "identity": 21709868,
+     "seed": 21709830,
+     "dreamsim_nn": 0.1083984375,
+     "clipscore": 0.894161581993103
+    },
+    {
+     "file": "images/0117-low-1.webp",
+     "je": 1.8151194606572432,
+     "rank_in_16": 5,
+     "identity": 21706484,
+     "seed": 21706462,
+     "dreamsim_nn": 0.11865234375,
+     "clipscore": 0.8988121151924133
+    },
+    {
+     "file": "images/0117-low-2.webp",
+     "je": 2.107162158063147,
+     "rank_in_16": 14,
+     "identity": 21704100,
+     "seed": 21704078,
+     "dreamsim_nn": 0.14697265625,
+     "clipscore": 0.8464336395263672
+    },
+    {
+     "file": "images/0117-low-3.webp",
+     "je": 1.6687784042094478,
+     "rank_in_16": 3,
+     "identity": 21708418,
+     "seed": 21708456,
+     "dreamsim_nn": 0.22705078125,
+     "clipscore": 0.8147492408752441
+    }
+   ],
+   "high": [
+    {
+     "file": "images/0117-high-0.webp",
+     "je": 296837.4197617173,
+     "rank_in_16": 1,
+     "identity": 21706138,
+     "seed": 21706160,
+     "dreamsim_nn": 0.3603515625,
+     "clipscore": 0.7644426822662354
+    },
+    {
+     "file": "images/0117-high-1.webp",
+     "je": 67875.0533890212,
+     "rank_in_16": 5,
+     "identity": 21710471,
+     "seed": 21710509,
+     "dreamsim_nn": 0.255859375,
+     "clipscore": 0.723738968372345
+    },
+    {
+     "file": "images/0117-high-2.webp",
+     "je": 45437.54494392336,
+     "rank_in_16": 7,
+     "identity": 21703085,
+     "seed": 21703047,
+     "dreamsim_nn": 0.25927734375,
+     "clipscore": 0.7498250007629395
+    },
+    {
+     "file": "images/0117-high-3.webp",
+     "je": 38285.356865826994,
+     "rank_in_16": 10,
+     "identity": 21707992,
+     "seed": 21708018,
+     "dreamsim_nn": 0.2646484375,
+     "clipscore": 0.8447979688644409
+    }
+   ]
+  },
+  {
+   "class": 415,
+   "name": "bakery",
+   "n_noises": 11112,
+   "low": [
+    {
+     "file": "images/0415-low-0.webp",
+     "je": 2.0614489430784175,
+     "rank_in_16": 3,
+     "identity": 51501188,
+     "seed": 51501230,
+     "dreamsim_nn": 0.19287109375,
+     "clipscore": 0.7241510152816772
+    },
+    {
+     "file": "images/0415-low-1.webp",
+     "je": 2.170912819737225,
+     "rank_in_16": 7,
+     "identity": 51507751,
+     "seed": 51507725,
+     "dreamsim_nn": 0.244140625,
+     "clipscore": 0.7477194666862488
+    },
+    {
+     "file": "images/0415-low-2.webp",
+     "je": 2.6503506879098495,
+     "rank_in_16": 14,
+     "identity": 51501263,
+     "seed": 51501285,
+     "dreamsim_nn": 0.37060546875,
+     "clipscore": 0.7707506418228149
+    },
+    {
+     "file": "images/0415-low-3.webp",
+     "je": 2.4823005798759965,
+     "rank_in_16": 11,
+     "identity": 1373920,
+     "seed": 1373898,
+     "dreamsim_nn": 0.36083984375,
+     "clipscore": 0.7643225789070129
+    }
+   ],
+   "high": [
+    {
+     "file": "images/0415-high-0.webp",
+     "je": 102158.28733903263,
+     "rank_in_16": 0,
+     "identity": 51504157,
+     "seed": 51504183,
+     "dreamsim_nn": 0.3916015625,
+     "clipscore": 0.5487518310546875
+    },
+    {
+     "file": "images/0415-high-1.webp",
+     "je": 8756.419982854277,
+     "rank_in_16": 11,
+     "identity": 51503214,
+     "seed": 51503172,
+     "dreamsim_nn": 0.48046875,
+     "clipscore": 0.6533260345458984
+    },
+    {
+     "file": "images/0415-high-2.webp",
+     "je": 18523.705924339825,
+     "rank_in_16": 6,
+     "identity": 51509971,
+     "seed": 51510009,
+     "dreamsim_nn": 0.3935546875,
+     "clipscore": 0.6499600410461426
+    },
+    {
+     "file": "images/0415-high-3.webp",
+     "je": 10316.647719370725,
+     "rank_in_16": 8,
+     "identity": 51503378,
+     "seed": 51503416,
+     "dreamsim_nn": 0.46435546875,
+     "clipscore": 0.7056342363357544
+    }
+   ]
+  },
+  {
+   "class": 417,
+   "name": "balloon",
+   "n_noises": 11112,
+   "low": [
+    {
+     "file": "images/0417-low-0.webp",
+     "je": 1.529642283146643,
+     "rank_in_16": 13,
+     "identity": 51705434,
+     "seed": 51705456,
+     "dreamsim_nn": 0.18994140625,
+     "clipscore": 0.7217042446136475
+    },
+    {
+     "file": "images/0417-low-1.webp",
+     "je": 1.4502119802500602,
+     "rank_in_16": 10,
+     "identity": 51707324,
+     "seed": 51707286,
+     "dreamsim_nn": 0.2265625,
+     "clipscore": 0.7652228474617004
+    },
+    {
+     "file": "images/0417-low-2.webp",
+     "je": 1.5370498886137653,
+     "rank_in_16": 14,
+     "identity": 51705435,
+     "seed": 51705457,
+     "dreamsim_nn": 0.26611328125,
+     "clipscore": 0.8194348812103271
+    },
+    {
+     "file": "images/0417-low-3.webp",
+     "je": 1.4269540638612312,
+     "rank_in_16": 9,
+     "identity": 51706377,
+     "seed": 51706403,
+     "dreamsim_nn": 0.23681640625,
+     "clipscore": 0.6934435367584229
+    }
+   ],
+   "high": [
+    {
+     "file": "images/0417-high-0.webp",
+     "je": 117199.07600408792,
+     "rank_in_16": 7,
+     "identity": 51706432,
+     "seed": 51706474,
+     "dreamsim_nn": 0.4609375,
+     "clipscore": 0.6983333826065063
+    },
+    {
+     "file": "images/0417-high-1.webp",
+     "je": 51223.49463404063,
+     "rank_in_16": 14,
+     "identity": 51709415,
+     "seed": 51709389,
+     "dreamsim_nn": 0.45361328125,
+     "clipscore": 0.643307089805603
+    },
+    {
+     "file": "images/0417-high-2.webp",
+     "je": 126361.15648293495,
+     "rank_in_16": 5,
+     "identity": 1375906,
+     "seed": 1375880,
+     "dreamsim_nn": 0.40625,
+     "clipscore": 0.7306823134422302
+    },
+    {
+     "file": "images/0417-high-3.webp",
+     "je": 44204.68393788324,
+     "rank_in_16": 15,
+     "identity": 51704467,
+     "seed": 51704505,
+     "dreamsim_nn": 0.38232421875,
+     "clipscore": 0.7722234725952148
+    }
+   ]
+  },
+  {
+   "class": 466,
+   "name": "bullet train",
+   "n_noises": 11112,
+   "low": [
+    {
+     "file": "images/0466-low-0.webp",
+     "je": 2.081990173111322,
+     "rank_in_16": 0,
+     "identity": 56607578,
+     "seed": 56607600,
+     "dreamsim_nn": 0.119140625,
+     "clipscore": 0.7717914581298828
+    },
+    {
+     "file": "images/0466-low-1.webp",
+     "je": 2.447306572645985,
+     "rank_in_16": 2,
+     "identity": 46642,
+     "seed": 46616,
+     "dreamsim_nn": 0.14453125,
+     "clipscore": 0.7575105428695679
+    },
+    {
+     "file": "images/0466-low-2.webp",
+     "je": 2.58388288237974,
+     "rank_in_16": 6,
+     "identity": 56603329,
+     "seed": 56603371,
+     "dreamsim_nn": 0.14013671875,
+     "clipscore": 0.7689983248710632
+    },
+    {
+     "file": "images/0466-low-3.webp",
+     "je": 2.565194511656287,
+     "rank_in_16": 5,
+     "identity": 56603696,
+     "seed": 56603674,
+     "dreamsim_nn": 0.09716796875,
+     "clipscore": 0.805903434753418
+    }
+   ],
+   "high": [
+    {
+     "file": "images/0466-high-0.webp",
+     "je": 47078.9081335403,
+     "rank_in_16": 3,
+     "identity": 56609586,
+     "seed": 56609560,
+     "dreamsim_nn": 0.45654296875,
+     "clipscore": 0.7093771696090698
+    },
+    {
+     "file": "images/0466-high-1.webp",
+     "je": 40596.426829288015,
+     "rank_in_16": 4,
+     "identity": 56610943,
+     "seed": 56610901,
+     "dreamsim_nn": 0.31982421875,
+     "clipscore": 0.8006830215454102
+    },
+    {
+     "file": "images/0466-high-2.webp",
+     "je": 35086.44139637146,
+     "rank_in_16": 5,
+     "identity": 1420071,
+     "seed": 1420045,
+     "dreamsim_nn": 0.18310546875,
+     "clipscore": 0.7145624756813049
+    },
+    {
+     "file": "images/0466-high-3.webp",
+     "je": 22088.379181042546,
+     "rank_in_16": 11,
+     "identity": 56601763,
+     "seed": 56601737,
+     "dreamsim_nn": 0.31396484375,
+     "clipscore": 0.7759696245193481
+    }
+   ]
+  },
+  {
+   "class": 475,
+   "name": "car mirror",
+   "n_noises": 11112,
+   "low": [
+    {
+     "file": "images/0475-low-0.webp",
+     "je": 2.299468175028906,
+     "rank_in_16": 5,
+     "identity": 57507184,
+     "seed": 57507162,
+     "dreamsim_nn": 0.228515625,
+     "clipscore": 0.8429482579231262
+    },
+    {
+     "file": "images/0475-low-1.webp",
+     "je": 2.7413558066584756,
+     "rank_in_16": 11,
+     "identity": 57502405,
+     "seed": 57502447,
+     "dreamsim_nn": 0.21630859375,
+     "clipscore": 0.8270222544670105
+    },
+    {
+     "file": "images/0475-low-2.webp",
+     "je": 2.848374456742718,
+     "rank_in_16": 15,
+     "identity": 57504871,
+     "seed": 57504845,
+     "dreamsim_nn": 0.2587890625,
+     "clipscore": 0.7902328968048096
+    },
+    {
+     "file": "images/0475-low-3.webp",
+     "je": 2.501018368051078,
+     "rank_in_16": 9,
+     "identity": 57502018,
+     "seed": 57502056,
+     "dreamsim_nn": 0.2607421875,
+     "clipscore": 0.7704071998596191
+    }
+   ],
+   "high": [
+    {
+     "file": "images/0475-high-0.webp",
+     "je": 106479.9472389454,
+     "rank_in_16": 3,
+     "identity": 57506773,
+     "seed": 57506815,
+     "dreamsim_nn": 0.34033203125,
+     "clipscore": 0.789201557636261
+    },
+    {
+     "file": "images/0475-high-1.webp",
+     "je": 89699.31772092823,
+     "rank_in_16": 4,
+     "identity": 57502897,
+     "seed": 57502875,
+     "dreamsim_nn": 0.42138671875,
+     "clipscore": 0.8234004974365234
+    },
+    {
+     "file": "images/0475-high-2.webp",
+     "je": 30202.627637387253,
+     "rank_in_16": 11,
+     "identity": 57509170,
+     "seed": 57509144,
+     "dreamsim_nn": 0.28173828125,
+     "clipscore": 0.7869527339935303
+    },
+    {
+     "file": "images/0475-high-3.webp",
+     "je": 34178.45531915524,
+     "rank_in_16": 9,
+     "identity": 57510921,
+     "seed": 57510947,
+     "dreamsim_nn": 0.4267578125,
+     "clipscore": 0.7684613466262817
+    }
+   ]
+  },
+  {
+   "class": 909,
+   "name": "wok",
+   "n_noises": 11112,
+   "low": [
+    {
+     "file": "images/0909-low-0.webp",
+     "je": 1.2215024648039616,
+     "rank_in_16": 3,
+     "identity": 1818879,
+     "seed": 1818837,
+     "dreamsim_nn": 0.2587890625,
+     "clipscore": 0.6732040047645569
+    },
+    {
+     "file": "images/0909-low-1.webp",
+     "je": 1.3111857519309211,
+     "rank_in_16": 7,
+     "identity": 100905105,
+     "seed": 100905147,
+     "dreamsim_nn": 0.2080078125,
+     "clipscore": 0.7202983498573303
+    },
+    {
+     "file": "images/0909-low-2.webp",
+     "je": 1.390542285695119,
+     "rank_in_16": 12,
+     "identity": 100908905,
+     "seed": 100908867,
+     "dreamsim_nn": 0.173828125,
+     "clipscore": 0.7343275547027588
+    },
+    {
+     "file": "images/0909-low-3.webp",
+     "je": 1.3615282828664164,
+     "rank_in_16": 9,
+     "identity": 100903267,
+     "seed": 100903241,
+     "dreamsim_nn": 0.23095703125,
+     "clipscore": 0.7272776961326599
+    }
+   ],
+   "high": [
+    {
+     "file": "images/0909-high-0.webp",
+     "je": 216547.27667369042,
+     "rank_in_16": 3,
+     "identity": 100910422,
+     "seed": 100910460,
+     "dreamsim_nn": 0.43505859375,
+     "clipscore": 0.6918395161628723
+    },
+    {
+     "file": "images/0909-high-1.webp",
+     "je": 858191.3349178471,
+     "rank_in_16": 0,
+     "identity": 1818296,
+     "seed": 1818258,
+     "dreamsim_nn": 0.4228515625,
+     "clipscore": 0.6552141308784485
+    },
+    {
+     "file": "images/0909-high-2.webp",
+     "je": 80984.98713707924,
+     "rank_in_16": 9,
+     "identity": 100910691,
+     "seed": 100910665,
+     "dreamsim_nn": 0.47509765625,
+     "clipscore": 0.6762986183166504
+    },
+    {
+     "file": "images/0909-high-3.webp",
+     "je": 183260.73142223153,
+     "rank_in_16": 5,
+     "identity": 100910878,
+     "seed": 100910900,
+     "dreamsim_nn": 0.29443359375,
+     "clipscore": 0.7056030035018921
+    }
+   ]
+  },
+  {
+   "class": 932,
+   "name": "pretzel",
+   "n_noises": 11112,
+   "low": [
+    {
+     "file": "images/0932-low-0.webp",
+     "je": 2.0519951294205043,
+     "rank_in_16": 2,
+     "identity": 103208890,
+     "seed": 103208848,
+     "dreamsim_nn": 0.1806640625,
+     "clipscore": 0.7011889815330505
+    },
+    {
+     "file": "images/0932-low-1.webp",
+     "je": 2.695621299910499,
+     "rank_in_16": 13,
+     "identity": 103206658,
+     "seed": 103206696,
+     "dreamsim_nn": 0.1962890625,
+     "clipscore": 0.8201913833618164
+    },
+    {
+     "file": "images/0932-low-2.webp",
+     "je": 2.5437554815630534,
+     "rank_in_16": 9,
+     "identity": 103207850,
+     "seed": 103207808,
+     "dreamsim_nn": 0.1640625,
+     "clipscore": 0.7551895380020142
+    },
+    {
+     "file": "images/0932-low-3.webp",
+     "je": 2.19540398876417,
+     "rank_in_16": 4,
+     "identity": 103210441,
+     "seed": 103210467,
+     "dreamsim_nn": 0.1953125,
+     "clipscore": 0.7541999220848083
+    }
+   ],
+   "high": [
+    {
+     "file": "images/0932-high-0.webp",
+     "je": 59387.211972870864,
+     "rank_in_16": 1,
+     "identity": 103204506,
+     "seed": 103204528,
+     "dreamsim_nn": 0.43798828125,
+     "clipscore": 0.6114468574523926
+    },
+    {
+     "file": "images/0932-high-1.webp",
+     "je": 22284.668372713262,
+     "rank_in_16": 10,
+     "identity": 103209107,
+     "seed": 103209145,
+     "dreamsim_nn": 0.4091796875,
+     "clipscore": 0.7406692504882812
+    },
+    {
+     "file": "images/0932-high-2.webp",
+     "je": 20976.105120241642,
+     "rank_in_16": 12,
+     "identity": 103203085,
+     "seed": 103203111,
+     "dreamsim_nn": 0.42236328125,
+     "clipscore": 0.7922860980033875
+    },
+    {
+     "file": "images/0932-high-3.webp",
+     "je": 31865.148076150566,
+     "rank_in_16": 6,
+     "identity": 103206627,
+     "seed": 103206601,
+     "dreamsim_nn": 0.46728515625,
+     "clipscore": 0.59003084897995
+    }
+   ]
+  },
+  {
+   "class": 967,
+   "name": "espresso",
+   "n_noises": 11112,
+   "low": [
+    {
+     "file": "images/0967-low-0.webp",
+     "je": 1.609237649019235,
+     "rank_in_16": 2,
+     "identity": 106705200,
+     "seed": 106705178,
+     "dreamsim_nn": 0.29638671875,
+     "clipscore": 0.7956440448760986
+    },
+    {
+     "file": "images/0967-low-1.webp",
+     "je": 1.6312705535733727,
+     "rank_in_16": 3,
+     "identity": 106705976,
+     "seed": 106705938,
+     "dreamsim_nn": 0.1533203125,
+     "clipscore": 0.8479151129722595
+    },
+    {
+     "file": "images/0967-low-2.webp",
+     "je": 1.9463359345173927,
+     "rank_in_16": 10,
+     "identity": 1870462,
+     "seed": 1870420,
+     "dreamsim_nn": 0.1669921875,
+     "clipscore": 0.8379140496253967
+    },
+    {
+     "file": "images/0967-low-3.webp",
+     "je": 2.020250061833906,
+     "rank_in_16": 13,
+     "identity": 106703890,
+     "seed": 106703928,
+     "dreamsim_nn": 0.20751953125,
+     "clipscore": 0.7675082087516785
+    }
+   ],
+   "high": [
+    {
+     "file": "images/0967-high-0.webp",
+     "je": 38574.18631101609,
+     "rank_in_16": 10,
+     "identity": 106710517,
+     "seed": 106710495,
+     "dreamsim_nn": 0.41748046875,
+     "clipscore": 0.6288424134254456
+    },
+    {
+     "file": "images/0967-high-1.webp",
+     "je": 55338.829347625375,
+     "rank_in_16": 5,
+     "identity": 106706680,
+     "seed": 106706642,
+     "dreamsim_nn": 0.375,
+     "clipscore": 0.720630407333374
+    },
+    {
+     "file": "images/0967-high-2.webp",
+     "je": 32130.956361070275,
+     "rank_in_16": 15,
+     "identity": 106706414,
+     "seed": 106706372,
+     "dreamsim_nn": 0.38671875,
+     "clipscore": 0.7401320338249207
+    },
+    {
+     "file": "images/0967-high-3.webp",
+     "je": 91792.92971941177,
+     "rank_in_16": 2,
+     "identity": 106710654,
+     "seed": 106710612,
+     "dreamsim_nn": 0.41162109375,
+     "clipscore": 0.6715497374534607
+    }
+   ]
+  }
+ ]
+}

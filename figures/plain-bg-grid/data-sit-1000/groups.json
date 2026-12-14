@@ -1,0 +1,26 @@
+{
+ "groups": [
+  [
+   "Lowest-JE\nnoises",
+   "#0969da"
+  ],
+  [
+   "Highest-JE\nnoises",
+   "#0969da"
+  ],
+  [
+   "Most likely\nimages",
+   "#cf222e"
+  ],
+  [
+   "Least likely\nimages",
+   "#cf222e"
+  ]
+ ],
+ "show": [
+  0,
+  1,
+  2,
+  3
+ ]
+}

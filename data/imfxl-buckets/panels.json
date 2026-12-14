@@ -1,0 +1,47 @@
+{
+ "scores": [
+  [
+   "je",
+   "Jacobian energy",
+   "#0969da"
+  ],
+  [
+   "je_delta",
+   "JE$_\\Delta$",
+   "#1a7f37"
+  ],
+  [
+   "sigma_max",
+   "Lipschitz constant",
+   "#8250df"
+  ],
+  [
+   "negative_log_density",
+   "Image likelihood",
+   "#cf222e"
+  ]
+ ],
+ "ends": {
+  "je": [
+   "lowest-JE noises",
+   "highest-JE noises"
+  ],
+  "je_delta": [
+   "lowest-JE$_\\Delta$ noises",
+   "highest-JE$_\\Delta$ noises"
+  ],
+  "sigma_max": [
+   "lowest-Lipschitz noises",
+   "highest-Lipschitz noises"
+  ],
+  "negative_log_density": [
+   "most likely images",
+   "least likely images"
+  ]
+ },
+ "flip": [],
+ "hist_clip": true,
+ "hist_labels": {
+  "negative_log_density": "−log p(x)"
+ }
+}

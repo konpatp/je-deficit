@@ -1,16 +1,15 @@
 # Reproduction coverage
 
-For PDF pixel comparisons, install Poppler (`pdftoppm`). The single-model plots need only the Python dependencies. Use PyTorch 2.7.1 for estimator tests.
+
+For the plain-background grids, install Ghostscript (`gs`). For PDF pixel comparisons, install Poppler (`pdftoppm`). The single-model plots need only the Python dependencies. Use PyTorch 2.7.1 for estimator tests.
 [The numerical index](registry.json) gives each paper location, result ID, function, precision and printed target. [The figure index](figures.json) gives the LaTeX label, builder, input files and reference hash. The code checks the displayed precision of numbers and compares figure files byte for byte, falling back to identical pixels at 300 dpi. Figures drawn before the paper's 2026-12-12 type standard are drawn at their original sizes and then re-lettered by [the same step the paper used](tools/lettering.py) (`"lettering": true` in the index); the comparison follows it.
 
 ## What remains outside the automated checks
 
-The numerical registry covers 301 comparisons across 32 groups. Figure checks currently cover 33 files. These figures are still outside the figure index.
+The numerical registry covers 301 comparisons across 32 groups. Figure checks currently cover 42 files including two separate lettering overlays. These figures are still outside the figure index.
 
 - Main paper — headline examples, noise ranking tree and conditioning illustration.
-- Appendix B — iMF buckets, selected images, both plain-background grids and JE extremes.
-- Appendix C — sampling-step gains.
-- Appendix E — lock-in curves and formation examples. The available decile values were transcribed from an image. Raw per-noise lock-in times and the original formation runs are missing.
+- Appendix E — formation examples. We can redraw the lock-in curves. The available decile values were transcribed from an image. Raw per-noise lock-in times and the original formation runs are missing.
 
 The numerical checks include many results from these figures, such as the Drifting flip correlations and Shortcut gains.
 

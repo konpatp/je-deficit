@@ -49,18 +49,33 @@ def build(key, figure):
         if figure.get('lettering'):   # drawn before the 2026-12-12 type standard, then re-lettered as the paper was
             subprocess.run([sys.executable, str(HERE/'tools/lettering.py'), str(pdf), figure['paper_asset']], check=True)
         output.mkdir(exist_ok=True, parents=True)
-        shutil.copyfile(pdf, output/(figure['generated_stem']+'.pdf'))
-    pdf = output/(figure['generated_stem']+'.pdf')
-    digest = hashlib.sha256(pdf.read_bytes()).hexdigest()
-    reference = REFERENCE/'paper'/figure['paper_asset']
-    expected = figure['paper_sha256']
-    if hashlib.sha256(reference.read_bytes()).hexdigest() != expected:
-        raise ValueError(f'{key}: reference hash mismatch')
-    if digest == expected:
-        return pdf, 'same bytes as the paper'
-    if render(pdf) == render(reference):
-        return pdf, 'same pixels as the paper (300 dpi)'
-    return pdf, None
+        files = [(pdf, figure)]
+        if 'overlay' in figure:
+            files.append((pdf.with_name(pdf.stem + '_type.pdf'), figure['overlay']))
+        matches = []
+        for source, spec in files:
+            shutil.copyfile(source, output/source.name)
+            matches.append(compare(source, spec))
+        if None in matches:
+            return output/pdf.name, None
+        return output/pdf.name, ' + '.join(matches)
+
+
+def compare(pdf, spec):
+    """Large grids use the reference render hash to avoid shipping duplicate images."""
+    expected = spec['paper_sha256']
+    pixels = spec.get('render_sha256')
+    if not pixels:
+        reference = REFERENCE/'paper'/spec['paper_asset']
+        if hashlib.sha256(reference.read_bytes()).hexdigest() != expected:
+            raise ValueError(f'{reference}: reference hash mismatch')
+    if hashlib.sha256(pdf.read_bytes()).hexdigest() == expected:
+        return 'same bytes as the paper'
+    if not pixels:
+        pixels = hashlib.sha256(render(reference)).hexdigest()
+    if hashlib.sha256(render(pdf)).hexdigest() == pixels:
+        return 'same pixels as the paper (300 dpi)'
+    return None
 
 
 def render(pdf):
