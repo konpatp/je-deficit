@@ -2,42 +2,42 @@
 
 [Paper (PDF)](paper.pdf?raw=1) · [JE estimator](lipdiff/je.py)
 
-Measure how much a generator stretches its input noise. Reproduce the main results below on CPU from saved measurements.
+Two nearby inputs can produce very different images. Jacobian energy (JE) measures how much a generator stretches small changes in its input. Use it to score your own samples or reproduce the paper’s figures on CPU.
 
 ## Setup
 
-From the repository root, install the Python 3.11 dependencies.
+Use Python 3.11. From the repository root, run
 
 ~~~sh
 python -m pip install -r requirements.txt
 ~~~
 
-## Measure JE of your own model
+## Measure JE for your own generator
 
-With PyTorch installed, pass a batch of noise samples to a generator that processes each sample independently. You get one Jacobian energy (JE) value per sample. Lower JE means less stretch.
+Pass a batch of noise vectors to a PyTorch generator that processes each example independently. You get one JE score per vector.
 
 ~~~python
 from lipdiff.je import je
 scores = je(generator, noise)
 ~~~
 
-## Reproduce the paper
+## Reproduce the main results
 
-Each full figure command redraws the figure from saved measurements, saves a PDF in `out/figures/` and checks it against the paper.
+The commands below use saved measurements. They write PDFs to `out/figures/` and check each full figure against the paper.
 
-### Which noises produce more typical images?
+### Choosing a starting point
 
-Within each class, we sort the starting noises by JE and split them into ten equal groups. Read the top row from left to right. In all four families, the lowest-JE group produces images closest to the training set.
+We ranked noise vectors by JE within each class and split them into ten groups. In all eight settings, the group with the lowest JE produced images closest to the training set on average.
 
 ![Paper figure: noise selection by JE across generator families](docs/noise_selection_arxiv.png)
 
-To see just iMF-XL/2, run
+To plot iMF-XL/2 alone, run
 
 ~~~sh
 python make_figures.py noise-selection-families --model imf-xl
 ~~~
 
-Open `out/figures/noise-selection-families/imf-xl.pdf` for the plot. The accompanying `imf-xl.csv` gives distance to the nearest training image, precision and FID for each group.
+Open `out/figures/noise-selection-families/imf-xl.pdf`. The CSV beside it lists nearest-image distance, precision and FID for each group.
 
 Replace `imf-xl` with `imf-b`, `sit-b-25`, `sit-b-50`, `biggan`, `gat-xl`, `drifting-b` or `drifting-l`. The SiT suffix gives the number of sampling steps.
 
@@ -47,9 +47,9 @@ For the full comparison, run
 python make_figures.py noise-selection-families
 ~~~
 
-### How does JE compare with other ways to select noise?
+### Four ways to rank 100,000 noise vectors
 
-We rank the same 100,000 noises four ways. Each pair of dots shows how close the bottom and top 20% come to the nearest training image. A wider gap means the score separates typical from atypical images more clearly.
+For each score, the dots show how far the lowest and highest fifths lie from the nearest training image. On guided SiT-B/2, JE separates the groups about as well as likelihood and inversion stability. Weight sensitivity barely separates them.
 
 ![Paper figure: noise heuristics compared on guided generation](docs/cfg2_range_100k.png)
 
@@ -57,9 +57,9 @@ We rank the same 100,000 noises four ways. Each pair of dots shows how close the
 python make_figures.py noise-heuristics-guided-100k
 ~~~
 
-### What changes when we improve a generator?
+### Changing the generator
 
-Each point represents a generator setting. Larger models, longer training and stronger guidance generally move the points to the right, toward higher JE.
+Across models, the trend reverses. Larger models, longer training and stronger guidance generally increase JE while bringing generated images closer to the training set.
 
 ![Paper figure: JE across model size, training and guidance](docs/size_guidance_by_intervention_stacked.png)
 
@@ -67,9 +67,9 @@ Each point represents a generator setting. Larger models, longer training and st
 python make_figures.py size-guidance
 ~~~
 
-### Can we predict which latent spaces are easier to generate in?
+### Choosing an autoencoder before training
 
-Each point represents one autoencoder. Lower path stretch tends to go with lower FID.
+Path stretch measures how much the decoded image changes between neighboring codes. We held out each of 20 autoencoders in turn and predicted its SiT-XL FID. The predicted and observed rankings had a Spearman correlation of 0.79 using path stretch and 0.76 using iFID.
 
 ![Paper figure: path stretch against FID for 20 generators](docs/path_stretch_single_leaderboard20.png)
 
@@ -77,9 +77,9 @@ Each point represents one autoencoder. Lower path stretch tends to go with lower
 python make_figures.py path-stretch-fid
 ~~~
 
-### What happens when labels get more specific?
+### Training with more specific labels
 
-We train the same model with increasingly specific class labels. JE and FID fall together for meaningful labels. Shuffling the labels largely removes the effect.
+We trained SiT-S with progressively finer labels. With WordNet labels, FID fell from 96.3 to 66.3 as we went from no labels to 1,000 classes. Random groupings gave little improvement.
 
 ![Paper figure: endpoint JE across conditioning representations](docs/conditioning_endpoint_je_ibot_median.png)
 
@@ -87,15 +87,15 @@ We train the same model with increasingly specific class labels. JE and FID fall
 python make_figures.py conditioning-endpoint
 ~~~
 
-## Run all checks
+## Check the numbers and figures
 
-Compare the numbers printed in the paper with the values computed from the saved data. The terminal shows each pair and reports any mismatch.
+Compare 301 values from the paper with the values computed from saved data.
 
 ~~~sh
 python reproduce.py
 ~~~
 
-Rebuild all registered figures in one run.
+Rebuild and compare all registered figures.
 
 ~~~sh
 python make_figures.py
