@@ -42,7 +42,7 @@
   },
   {
    "id": "d3-wordnet-path-stretch",
-   "paper": "App. D.3 text and Fig. 40",
+   "paper": "App. D.3 text and Fig. 37",
    "level": "redraw",
    "compute": "wordnet_path_stretch",
    "decimals": 1,
