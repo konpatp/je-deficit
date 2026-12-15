@@ -108,9 +108,9 @@ python make_figures.py path-stretch-fid --model sit-b
 python make_figures.py path-stretch-fid
 ~~~
 
-### Conditioning on more specific class labels
+### More specific class conditions
 
-We conditioned SiT-S/2 on progressively finer class labels. With WordNet labels, FID fell from 96.3 to 66.3 as we went from no labels to 1,000 classes. Shuffling the labels erased the improvement (FID 96.6).
+We used each image’s class label as the condition for SiT-S/2. With WordNet labels, FID fell from 96.3 to 66.3 as we went from no labels to 1,000 classes. Shuffling the labels erased the improvement (FID 96.6).
 
 ![Paper figure: endpoint JE across conditioning representations](docs/conditioning_endpoint_je_ibot_median.png)
 

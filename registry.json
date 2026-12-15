@@ -486,7 +486,7 @@
   },
   {
    "id": "toy-correlations",
-   "paper": "D.1 within-target rank correlations",
+   "paper": "D.1 rank correlations within each distribution",
    "level": "redraw",
    "compute": "toy",
    "decimals": 3,

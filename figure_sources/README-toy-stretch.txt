@@ -2,30 +2,30 @@ EIGHTEEN TWO-DIMENSIONAL DISTRIBUTIONS: REPRESENTATIONS, AMPLIFICATION, AND GENE
 
 These paper figures reuse completed measurements from the analytic-
 representation study. No new training or amplification measurement is needed.
-Three grid pages and a target-specific summary are provided as PNG/vector PDF
+Three grid pages and a distribution-specific summary are provided as PNG/vector PDF
 assets, with the complete compact rendering inputs bundled alongside them.
 
 COMPARISON
 
-For each fixed target, compare seven exact invertible encodings of the same
+For each fixed distribution, compare seven exact invertible encodings of the same
 data. Each encoding is centered and scalar-normalized to training-bank RMS
 radius sqrt(2); its decoder is its exact inverse. Thus there is no reconstruction
 error. The representations are identity, quadratic bends of strengths 0.5 and
 1.5, sine shear, radial twist, componentwise sinh, and anisotropic rescaling.
 An additional rotation control is present in the original study but is not
 one of the seven ranked encodings. The grid panels display the output
-target and all seven latent representations, with colors tracking paired points.
+distribution and all seven latent representations, with colors tracking paired points.
 
-The 18 targets span Gaussian/cluster laws, grids, nested clusters, ring/arcs,
+The 18 distributions span Gaussian/cluster laws, grids, nested clusters, ring/arcs,
 moons, spiral, square, checkerboard, cross, pinwheel, flower, ellipses, triangle,
-and two rings. These are smooth Gaussian-mixture target laws shaped like these
+and two rings. These are smooth Gaussian mixtures shaped like these
 objects, rather than ideal zero-thickness curves or uniform polygon densities.
-The six targets framed in purple were originally held out from discovery.
+The six distributions framed in purple were originally held out from discovery.
 The separate tree-conditioning study contributes no points to these figures.
 
 ONE FIXED PRETRAINING SCORE
 
-The x-axis is decoder/random/rms for every target and both generator sizes:
+The x-axis is decoder/random/rms for every distribution and both generator sizes:
   s(a,b) = sqrt(2) * sum_j ||D(z[j+1])-D(z[j])|| / ||b-a||,
   S = sqrt(mean_pairs s(a,b)^2).
 The z[j] are nine evenly spaced nodes along a straight latent segment from
@@ -34,11 +34,11 @@ latent sample from the same 4,096-point bank. Three independent stored path
 banks are averaged to produce S. Horizontal whiskers span these three banks.
 
 This is normalized path stretch with F=D: the decoder only, no learned output
-feature map. The targets' native coordinates define the output geometry.
+feature map. The distributions' native coordinates define the output geometry.
 It uses random-pair paths and an RMS summary, whereas the main ImageNet
 configuration uses nearest-neighbor paths and a median. The decoder-only
 variant was an existing specified baseline, chosen globally for this
-exploratory presentation. It was not selected separately for each target;
+exploratory presentation. It was not selected separately for each distribution;
 these figures are not a new independent validation of a selected best rule.
 
 MEASURED ERROR AMPLIFICATION (LEFT SCATTER)
@@ -66,7 +66,7 @@ actual sampled-generator quality outcome, not the amplification ratio.
 The saved final evaluation uses 32,768-point QMC samples and 128 projections.
 All source final sampler-refinement checks meet their recorded tolerance.
 
-Training uses 65,536 paired target samples, 10,000 updates, batch size 256,
+Training uses 65,536 paired samples, 10,000 updates, batch size 256,
 learning rate 0.001, and model seeds 11, 23, 37. Architectures are width 32 /
 two blocks and width 64 / three blocks. Data, model family, optimizer, update
 budget, and paired random training inputs are held fixed across encodings
@@ -77,18 +77,18 @@ READING THE FIGURES
 
 Every scatter ranks seven encodings of one fixed output distribution, with
 separate Spearman correlations for the smaller and larger architecture.
-It does not pool target difficulties. In the scatter plots, color denotes
+It does not pool differences in difficulty across distributions. In the scatter plots, color denotes
 encoding and marker shape denotes architecture. Vertical whiskers span the
 three model seeds; they are not confidence intervals. K is the ratio of mean
 errors, rather than the mean of the three seed ratios.
 
-Mean within-target Spearman over all 18 targets:
+Mean within-distribution Spearman over all 18 distributions:
                          smaller      larger
   amplification K          0.9524      0.9048
   final generation SW2     0.7063      0.7063
 
-All target-specific correlations are positive. Amplification is more
-consistently ranked overall; individual targets can have stronger generation
+All distribution-specific correlations are positive. Amplification is more
+consistently ranked overall; individual distributions can have stronger generation
 than amplification associations. These results support decoder sensitivity
 as a useful component of fixed-budget representation quality. Amplification
 and latent approximation accuracy are distinct factors: strong amplification
@@ -123,11 +123,11 @@ the top. measurements.json holds frozen displayed statistics and the original
 configuration. samples.npz holds paired visualization points (first 1,024 of
 the saved 2,048 are displayed). provenance.json records source SHA256 hashes.
 
-Grid pages each contain six targets. Each target and its seven representation
+Grid pages each contain six distributions. Each distribution and its seven representation
 clouds form a compact 2-by-4 block, read across the top row and then the bottom
 row; the two wider measured-error scatter plots sit beside that block. The
 dashed lines fit log(y) against log(x)
 separately for each architecture, using the seven displayed means; they are
 descriptive in-sample fits, not forecasts or an additional validated predictor.
 The summary's long/short vertical dashes mark mean/median Spearman correlations
-across targets, separately for the two architecture sizes.
+across distributions, separately for the two architecture sizes.
