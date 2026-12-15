@@ -1,4 +1,4 @@
-"""Generate one image with a SiT-S/2 conditioning model from Figures 12, 39 and 40."""
+"""Generate one image with a SiT-S/2 conditioning model from Figures 12, 36 and 37."""
 
 import argparse
 import sys

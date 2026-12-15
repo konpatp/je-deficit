@@ -1,4 +1,4 @@
-"""Portable toy figures from saved measurements; no model evaluation required."""
+"""Plot the two-dimensional flows from saved measurements."""
 from pathlib import Path
 import argparse
 import json

@@ -9,7 +9,7 @@ For the plain-background grids, install Ghostscript (`gs`). For PDF pixel compar
 The numerical registry covers 301 comparisons across 32 groups. The 43 figure recipes produce 45 PDF assets including two text overlays. The two remaining images are supplied PNGs. The full figure command checks their hashes separately.
 
 - `headline` assembles the six guided iMF-XL/2 examples from the saved starting and final images. To run the search from noise, follow the [Figure 3 instructions](README.md#generate-the-images-in-figure-3).
-- `noise-toy` uses the recorded tree maps and Euler-20 inversion scores on matching noises. Colors show each score’s percentile on the noise plane.
+- `noise-toy` uses the recorded maps for the tree-shaped distribution and Euler-20 inversion scores on matching noises. Colors show each score’s percentile on the noise plane.
 - `conditioning-surfaces` redraws an illustration from the author's original projection. The original 3D model is unavailable.
 - Appendix E uses [spoon and carrot images](data/formation) supplied with the manuscript. The lock-in curves use decile values transcribed from an image. The original formation runs and per-noise lock-in times are unavailable.
 

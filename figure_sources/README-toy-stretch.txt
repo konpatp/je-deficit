@@ -1,4 +1,4 @@
-EIGHTEEN TOY TARGETS: REPRESENTATIONS, AMPLIFICATION, AND GENERATION
+EIGHTEEN TWO-DIMENSIONAL DISTRIBUTIONS: REPRESENTATIONS, AMPLIFICATION, AND GENERATION
 
 These paper figures reuse completed measurements from the analytic-
 representation study. No new training or amplification measurement is needed.
@@ -94,7 +94,7 @@ as a useful component of fixed-budget representation quality. Amplification
 and latent approximation accuracy are distinct factors: strong amplification
 prediction does not require stretch to explain every source of generator
 error. The figures do not identify dimensionality as the cause of differences
-between toy and ImageNet results.
+between the two-dimensional distributions and ImageNet.
 
 NUMERICAL FLAG
 
@@ -107,7 +107,7 @@ or guaranteed bounds relative to the exact conditional mean.
 
 EDITABLE PAPER FIGURES
 
-From the repository root, draw all four toy figures (grids 2 and 3 are checked against the paper):
+From the repository root, draw the three distribution grids and the summary for Figure 28:
   python figure_sources/toy_stretch.py
 Or rebuild and check one registered figure:
   python make_figures.py toy-stretch-grid-1

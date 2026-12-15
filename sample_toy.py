@@ -1,4 +1,4 @@
-"""Sample the tree (Fig. 6a) or one of the representation experiments (Figs. 28–31)."""
+"""Sample two-dimensional flows for the tree-shaped distribution (Fig. 6a) or the 18 other distributions (Fig. 28)."""
 
 import argparse
 import json

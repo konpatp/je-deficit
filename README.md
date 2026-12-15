@@ -60,11 +60,11 @@ python make_figures.py noise-selection-families
 
 ### Four ways to rank 100,000 noise vectors
 
-For each score, the dots show how far the lowest and highest fifths lie from the nearest training image. On guided SiT-B/2, likelihood and inversion stability separate the groups more than JE does. Weight sensitivity barely separates them.
+For each measure, the dots show how far the lowest and highest fifths lie from the nearest training image. On guided SiT-B/2, likelihood and inversion stability separate the groups more than JE does. Weight sensitivity barely separates them.
 
 ![Paper figure: noise heuristics compared on guided generation](docs/cfg2_range_100k.png)
 
-Use `je`, `weight`, `likelihood` or `stability` to plot the five groups for one score.
+Use `je`, `weight`, `likelihood` or `stability` to plot the five groups for one measure.
 
 ~~~sh
 python make_figures.py noise-heuristics-guided-100k --score je
@@ -94,9 +94,9 @@ python make_figures.py size-guidance
 
 ### Choosing an autoencoder before training
 
-Path stretch measures how much the decoded image changes between neighboring codes. We held out each of 20 autoencoders in turn and predicted its SiT-XL FID. The predicted and observed rankings had a Spearman correlation of 0.79 using path stretch and 0.76 using iFID.
+Path stretch measures how much the decoded image changes between neighboring latents. We held out each of 20 autoencoders in turn and predicted its SiT-XL FID. The predicted and observed rankings had a Spearman correlation of 0.79 using path stretch and 0.76 using iFID.
 
-![Paper figure: path stretch against FID for 20 generators](docs/path_stretch_single_leaderboard20.png)
+![Paper figure: path stretch against FID for 20 autoencoders](docs/path_stretch_single_leaderboard20.png)
 
 Choose `sit-b` or `sit-xl`. Each CSV includes all 20 autoencoders and their held-out predictions.
 
@@ -108,9 +108,9 @@ python make_figures.py path-stretch-fid --model sit-b
 python make_figures.py path-stretch-fid
 ~~~
 
-### Training with more specific labels
+### Conditioning on more specific class labels
 
-Do more specific labels reduce the JE the task demands? We trained SiT-S with progressively finer labels. With WordNet labels, FID fell from 96.3 to 66.3 as we went from no labels to 1,000 classes. Random groupings gave little improvement.
+We conditioned SiT-S/2 on progressively finer class labels. With WordNet labels, FID fell from 96.3 to 66.3 as we went from no labels to 1,000 classes. Shuffling the labels erased the improvement (FID 96.6).
 
 ![Paper figure: endpoint JE across conditioning representations](docs/conditioning_endpoint_je_ibot_median.png)
 

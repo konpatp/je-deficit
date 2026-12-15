@@ -39,7 +39,7 @@ Each command saves a 256 × 256 PNG in `out/`. Change the step to compare traini
 
 The [manifest](https://huggingface.co/konpat/je-deficit/blob/d462aca926d7723a5627f09fcc8a74341f486e59/release_manifest.json) records the source and export hashes. The study uses EMA throughout. Raw generator weights are available for all four iMF checkpoints and for both GAT sizes at 20000, 40000 and 50000 steps.
 
-## Two-dimensional flows in Figures 6a and 28–31
+## Two-dimensional flows in Figures 6a and 28
 
 Install PyTorch, NumPy, safetensors and huggingface_hub. Each command downloads one set of EMA weights and saves 1,024 points in a CSV under `out/`.
 
@@ -48,9 +48,9 @@ python sample_toy.py tree --seed 0
 python sample_toy.py spiral --arch w64x3 --representation radial-twist --seed 23
 ~~~
 
-For the tree, choose a training seed from 0 to 4. For the other 18 targets, choose `w32x2` or `w64x3`, a training seed of 11, 23 or 37, and one of seven representations. The [manifest](https://huggingface.co/konpat/je-deficit/blob/afa1d2552aa0cf86b21a35894ef4e3323473a14f/toy/manifest.json) lists every target, representation and solver schedule. The samples use fresh Gaussian noise. To redraw the measured figures, use `python make_figures.py noise-toy` or `python make_figures.py toy-stretch-summary`.
+For the tree-shaped distribution, choose a training seed from 0 to 4. For the other 18 distributions, choose `w32x2` or `w64x3`, a training seed of 11, 23 or 37, and one of seven representations. The [manifest](https://huggingface.co/konpat/je-deficit/blob/afa1d2552aa0cf86b21a35894ef4e3323473a14f/toy/manifest.json) lists every target, representation and solver schedule. The samples use fresh Gaussian noise. To redraw the measured figures, use `python make_figures.py noise-toy` or `python make_figures.py toy-stretch-summary`.
 
-## Conditioning in Figures 12, 39 and 40
+## Conditioning in Figures 12, 36 and 37
 
 The 26 SiT-S/2 checkpoints share one unconditional model. For each of five label families, you can choose 25, 115, 252, 589 or 1,000 groups. Use the same seed to see how the images change. Group IDs are specific to each family and group count.
 

@@ -24,7 +24,7 @@ COLUMN_IN, TEXT_IN = 237.13594 / 72.27, 496.85625 / 72.27
 THREE_QUARTERS_IN = 0.75 * TEXT_IN   # a figure* at width=0.75\textwidth (Figure 6 split option)
 TWO_THIRDS_IN = 0.66 * TEXT_IN   # a figure* at width=0.66\textwidth with its caption beside it (Figure 6)   # CVPR \columnwidth, \textwidth
 ROW_HEIGHT_IN = 0.275 * TEXT_IN   # the shared noise-heuristics row (main.tex, \\NoiseHeuristicsRowHeight): both panels print at this height
-NOISE_ROW_TOY_IN, NOISE_ROW_BARS_IN = 3.52, 2.83   # printed widths of panel (a) (noise toy) and (b) (score comparison) at ROW_HEIGHT_IN: drawn at exactly this size, so every role font prints at scale 1
+NOISE_ROW_TOY_IN, NOISE_ROW_BARS_IN = 3.52, 2.83   # printed widths of panel (a) (tree-shaped distribution) and (b) (score comparison) at ROW_HEIGHT_IN: drawn at exactly this size, so every role font prints at scale 1
 PRINTED_WIDTHS = (COLUMN_IN, TEXT_IN, TWO_THIRDS_IN, THREE_QUARTERS_IN, NOISE_ROW_TOY_IN, NOISE_ROW_BARS_IN)
 DEFAULT = "cmu"   # 
 _OTF = Path.home() / ".TinyTeX/texmf-dist/fonts/opentype/public"
