@@ -4,6 +4,10 @@
 
 Jacobian energy (JE) measures how much a generator stretches small changes in its input. We call the gap between the JE the task demands and the JE the network supplies the **JE deficit**.
 
+## Model weights
+
+The SiT-S/2, B/2, L/2 and XL/2 models in our SiT measurements are the public [FID Lottery checkpoints](https://huggingface.co/nicolas-dufour/fid-lottery/tree/2803ed34a946d7aa64e0d029262e09b00c058164) of Dufour, Efros and Pérez ([arXiv:2606.20536](https://arxiv.org/abs/2606.20536); MIT license). We pin revision `2803ed34`. [data/fid-lottery-weights.json](data/fid-lottery-weights.json) records each file's size and SHA-256, and [CHECKPOINTS.md](CHECKPOINTS.md#fid-lottery-sit-models) maps each run name in our data to its file. Our own iMF and GAT snapshots are at [konpat/je-deficit](https://huggingface.co/konpat/je-deficit).
+
 ## Setup
 
 Use Python 3.11. From the repository root, run

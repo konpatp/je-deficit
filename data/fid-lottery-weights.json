@@ -1,0 +1,173 @@
+{
+ "repository": "nicolas-dufour/fid-lottery",
+ "revision": "2803ed34a946d7aa64e0d029262e09b00c058164",
+ "url": "https://huggingface.co/nicolas-dufour/fid-lottery/tree/2803ed34a946d7aa64e0d029262e09b00c058164",
+ "citation": "Dufour, Efros and Pérez, The FID Lottery: Quantifying Hidden Randomness in Generative-Model Evaluation, arXiv:2606.20536, 2026",
+ "license": "MIT",
+ "files": {
+  "sit_b_2/step_1000000/seed_3279.safetensors": {
+   "bytes": 521227168,
+   "sha256": "6768bfec4c35d9298d9299b1790ccbdd3c15d28e6f9b7d28aa6d520abaee218c"
+  },
+  "sit_b_2/step_1500000/seed_3279.safetensors": {
+   "bytes": 521227168,
+   "sha256": "7a5ba8de7548991e8796643b6ab4f1cc7a65fde266a7b2c765ea23ea500e67c1"
+  },
+  "sit_b_2/step_2000000/seed_3279.safetensors": {
+   "bytes": 521227168,
+   "sha256": "d8c1e2d486b2d0fcd4e01690d9de7b87e1bc7286817d66abf01d75d560552bec"
+  },
+  "sit_b_2/step_400000/seed_11396.safetensors": {
+   "bytes": 521227168,
+   "sha256": "175c5fca4add1d2e89e8af65f25d1ef0d86542731dfdad3a75c33e0487e31208"
+  },
+  "sit_b_2/step_400000/seed_12281.safetensors": {
+   "bytes": 521227168,
+   "sha256": "df23ab730d2931a44adb19dd9d7b78180197d9662901735afe8c1c5c7de83402"
+  },
+  "sit_b_2/step_400000/seed_13435.safetensors": {
+   "bytes": 521227168,
+   "sha256": "089a0d87f2b3c6736ef41313a52baac446245ccdaa45a47d0e0fa5750f9af381"
+  },
+  "sit_b_2/step_400000/seed_14593.safetensors": {
+   "bytes": 521227168,
+   "sha256": "d917343266a7b78e84b4f6b52ab34034883da7890b33263fd21e0ae9c3af367e"
+  },
+  "sit_b_2/step_400000/seed_18290.safetensors": {
+   "bytes": 521227168,
+   "sha256": "007e3e0afa47f3a0dcd2d95840e22660bfdaa8475bb9f6a65992ab2b3071dc42"
+  },
+  "sit_b_2/step_400000/seed_28658.safetensors": {
+   "bytes": 521227168,
+   "sha256": "1544e67caae82ee4e3d9c22ea4ca09e02d2448a2cb9e0e0234995def2f6f6e76"
+  },
+  "sit_b_2/step_400000/seed_29257.safetensors": {
+   "bytes": 521227168,
+   "sha256": "120532c1ae2c9bfcf6fb54db42d5927909b49eea0d830e7f1c00c35f769caa55"
+  },
+  "sit_b_2/step_400000/seed_30496.safetensors": {
+   "bytes": 521227168,
+   "sha256": "c368549fcbae82ae60e5a8d59b2a689cdecf435e742975174a6d4e26168b1e4e"
+  },
+  "sit_b_2/step_400000/seed_32099.safetensors": {
+   "bytes": 521227168,
+   "sha256": "42d7bad0118330c0250828fc3e49dd0f48aeaf40357351d934f2d35f4615ece5"
+  },
+  "sit_b_2/step_400000/seed_3279.safetensors": {
+   "bytes": 521227160,
+   "sha256": "d9f0fd2823a004e7c3c25068c12fd810e5ab96c386ac2d33cf5a0fec33867aad"
+  },
+  "sit_b_2/step_400000/seed_3479.safetensors": {
+   "bytes": 521227160,
+   "sha256": "1179c9ef9d9713c9643104845599ff67d8961c0f8c563bb9c83634956a8f4900"
+  },
+  "sit_b_2/step_400000/seed_36049.safetensors": {
+   "bytes": 521227168,
+   "sha256": "6597e10ddcb3850d0257284a148960e02096b829584d8b11f2337d9b0fa5f1d9"
+  },
+  "sit_b_2/step_400000/seed_3906.safetensors": {
+   "bytes": 521227160,
+   "sha256": "738799401a56d53679550fa795c3409aa64798ad48bbddc995932599f284cfde"
+  },
+  "sit_b_2/step_400000/seed_4166.safetensors": {
+   "bytes": 521227160,
+   "sha256": "bd56573ff79c772ecab9ba8284b8026d4a9c1cf4eaa20b5a7fe34d5cd7b67d98"
+  },
+  "sit_b_2/step_400000/seed_55303.safetensors": {
+   "bytes": 521227168,
+   "sha256": "70fc1484bea3b477c5bd5c305fbb819402e3733f050943794ee7e6579fe01cf1"
+  },
+  "sit_b_2/step_400000/seed_66238.safetensors": {
+   "bytes": 521227168,
+   "sha256": "c18eb5d286d50c2ec37bc930573c84a16bbae04d42338332d06d6c87b021c46b"
+  },
+  "sit_b_2/step_400000/seed_71483.safetensors": {
+   "bytes": 521227168,
+   "sha256": "3dcd89c43a45137b3bb27ade23ec225a101eeb391c399f0f616bec4e568c7e81"
+  },
+  "sit_b_2/step_400000/seed_73564.safetensors": {
+   "bytes": 521227168,
+   "sha256": "dc16c5ad25ee4bb231c2c0ee68ed3111d04a7e86059e69fccade264217c95fa8"
+  },
+  "sit_b_2/step_400000/seed_77398.safetensors": {
+   "bytes": 521227168,
+   "sha256": "99bd15a52195a8804bb55347a0dc9ca2f727db75bcdd2c4a34cbfbfc17f13d24"
+  },
+  "sit_b_2/step_400000/seed_78908.safetensors": {
+   "bytes": 521227168,
+   "sha256": "f4a7ffbaf564631f644b5ec64462d19a374006972bffe84d5b138b3e3acfba86"
+  },
+  "sit_b_2/step_400000/seed_83811.safetensors": {
+   "bytes": 521227168,
+   "sha256": "47dcf60aff6ff0c45b0f65b24613e78264ce1150f9cc9646dd298f2c27734d8b"
+  },
+  "sit_b_2/step_400000/seed_88697.safetensors": {
+   "bytes": 521227168,
+   "sha256": "b5bcb96ef5d83b8e1bfcfc1291a06784bd7de0265119fd27c979078ecdbf6686"
+  },
+  "sit_b_2/step_400000/seed_96531.safetensors": {
+   "bytes": 521227168,
+   "sha256": "c17289739040eeceec8078e4548285ba4abcfd09506ca8e165051c228f3c7905"
+  },
+  "sit_b_2/step_400000/seed_97081.safetensors": {
+   "bytes": 521227168,
+   "sha256": "e3b1cae705158eefe31ce0f4e7c4e6879f1ff3f90ce9ba9ae1339d1e85f01e01"
+  },
+  "sit_b_2/step_400000/seed_97197.safetensors": {
+   "bytes": 521227168,
+   "sha256": "e2d32398b1bec416c11ae483b341b9236bb1aaf557f9ff39366544f7ae1ce878"
+  },
+  "sit_b_2/step_500000/seed_3279.safetensors": {
+   "bytes": 521227160,
+   "sha256": "efa020fe3d046fcc0c329e1707f9419136a8a966ae2df4fd3dd2d6cc3cd9203d"
+  },
+  "sit_l_2/step_1000000/seed_3279.safetensors": {
+   "bytes": 1831322744,
+   "sha256": "2a0e5666a2db622dd915786e46a6effc0ebf52b2ce91207ff2e5b7cb68370f20"
+  },
+  "sit_l_2/step_1500000/seed_3279.safetensors": {
+   "bytes": 1831322744,
+   "sha256": "b0a4b8c04e6bc3a8bf9671b3a173a0885e721768f415fd848491430d49718738"
+  },
+  "sit_l_2/step_2000000/seed_3279.safetensors": {
+   "bytes": 1831322744,
+   "sha256": "64af1c2a08332afb9b45d349fa4e51d5587de34d46c2c2ebe7651a6938800fcf"
+  },
+  "sit_l_2/step_500000/seed_3279.safetensors": {
+   "bytes": 1831322736,
+   "sha256": "160e99bc819c2951cdc6d9e1cd3f85c921360dc0bdecf261ce60c4f54417f3e4"
+  },
+  "sit_s_2/step_1000000/seed_3279.safetensors": {
+   "bytes": 131448568,
+   "sha256": "e96d517bbb1d2d77974a5eff54deb0e4b71bffffd0c06e4c751d9b220f1258de"
+  },
+  "sit_s_2/step_1500000/seed_3279.safetensors": {
+   "bytes": 131448568,
+   "sha256": "ebd72795741ce0908fc87ed32cd5ad79e13af1611ef23e79f377a544dfaa89ae"
+  },
+  "sit_s_2/step_2000000/seed_3279.safetensors": {
+   "bytes": 131448568,
+   "sha256": "2b83e443b2c45f264d58cdf6019cf423461afa2efe39c61b53d8c721ac17c302"
+  },
+  "sit_s_2/step_500000/seed_3279.safetensors": {
+   "bytes": 131448568,
+   "sha256": "bd8570fccea66a1d98fcd613d2c6700bcfffcfc63276fce31cdaf03b7cf97798"
+  },
+  "sit_xl_2/step_1000000/seed_3279.safetensors": {
+   "bytes": 2699294920,
+   "sha256": "efc3085bca38c46c4c455938864bfd39d989c9fc0dc6dcab33104c73f1b67a36"
+  },
+  "sit_xl_2/step_1500000/seed_3279.safetensors": {
+   "bytes": 2699294920,
+   "sha256": "e866e249fdbb3ac8ff0ef450bd3816d6a6f0eb06a3fb30cfd673dc94487f8db5"
+  },
+  "sit_xl_2/step_2000000/seed_3279.safetensors": {
+   "bytes": 2699294920,
+   "sha256": "963bcd0483a402ee70faf597c0906c2b551cbea78b7ab783faa10515f4564ccd"
+  },
+  "sit_xl_2/step_500000/seed_3279.safetensors": {
+   "bytes": 2699294920,
+   "sha256": "d25a0bf9a0b74ef384c76a77234692aa8390fde89f34e52efbc437e761e8270a"
+  }
+ }
+}

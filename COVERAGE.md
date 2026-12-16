@@ -32,7 +32,7 @@ The blind background counts, bucket FIDs and diagnostic bounds come from saved j
 
 Run `python make_figures.py noise-heuristics-guided-100k` to redraw the plot from saved group statistics. [scores.npz](data/guided100k/scores.npz) contains one `weight_sensitivity` per noise. No model download is needed for either file.
 
-The [FID Lottery](https://kyutai.org/fid-lottery/) checkpoints will be available soon in a separate release. To measure the score again, use the SiT-B/2 checkpoints at 400,000 training steps. Generate the images being judged with seed 96531. For each of the same 100,000 noises and class labels, run the other 24 models with 20 Euler steps and guidance scale 2. Their training seeds are
+The [FID Lottery](https://kyutai.org/fid-lottery/) checkpoints are public on [Hugging Face](https://huggingface.co/nicolas-dufour/fid-lottery/tree/2803ed34a946d7aa64e0d029262e09b00c058164) (revision `2803ed34`; files and hashes in [CHECKPOINTS.md](CHECKPOINTS.md#fid-lottery-sit-models)). To measure the score again, use the SiT-B/2 checkpoints at 400,000 training steps. Generate the images being judged with seed 96531. For each of the same 100,000 noises and class labels, run the other 24 models with 20 Euler steps and guidance scale 2. Their training seeds are
 
 ```
 3279 3479 3906 4166 11396 12281 13435 14593 18290 28658 29257 30496
