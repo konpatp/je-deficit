@@ -128,7 +128,7 @@ python make_figures.py conditioning-endpoint --labels wordnet
 python make_figures.py conditioning-endpoint
 ~~~
 
-The [FID Lottery checkpoints](CHECKPOINTS.md#other-weights) will be available soon. You can already redraw the figures from the saved measurements.
+The [FID Lottery checkpoints](CHECKPOINTS.md#fid-lottery-sit-models) are public. You can also redraw the figures from the saved measurements.
 
 ## Find any figure
 
