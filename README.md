@@ -160,8 +160,11 @@ python make_figures.py
 @misc{preechakul2026jacobian,
   title = {The Jacobian Energy Deficit in Generative Modeling},
   author = {Konpat Preechakul and Jorge Diaz Chao and Donghoon Ahn and Runqian Wang
-            and Almut Sophia Koepke and Nicolas Dufour and Alexei A. Efros},
-  year = {2026}
+            and A. Sophia Koepke and Nicolas Dufour and Alexei A. Efros},
+  year = {2026},
+  eprint = {2612.27729},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV}
 }
 ```
 
