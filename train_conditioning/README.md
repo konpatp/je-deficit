@@ -31,7 +31,7 @@ In `train.py`:
 - the learning rate warms up over 1,000 steps;
 - activations use bfloat16; weights, gradients and optimizer states stay in float32;
 - a checkpoint can be resumed;
-- sampling during training is gone.
+- the script no longer samples images during training.
 
 ## Run it
 
@@ -50,7 +50,7 @@ torchrun --nproc_per_node=1 train.py --latents-dir latents --labels-dir je-defic
     --family wordnet --groups 1000
 ```
 
-The latents take 84 GB. Keep them on a local disk or in memory: training reads about 2,400 images a second. We tested this code on one GPU only.
+The latents take 84 GB. Keep them on a local disk or in memory: training reads about 2,400 images a second. We tested this code on one GPU only. One model takes about 12 hours on an A100.
 
 | Models | Command |
 |---|---|
