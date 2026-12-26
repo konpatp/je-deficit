@@ -64,7 +64,7 @@ python sample_conditioning.py wordnet 25 --condition 3
 python sample_conditioning.py ibot 25 --condition 3
 ~~~
 
-Choose `wordnet`, `random`, `ibot`, `dinov2` or `mae`. Count 1 selects the unconditional model. The script runs the paper’s 20 Euler steps and saves a PNG in `out/`. The [label maps](https://huggingface.co/konpat/je-deficit/tree/main/conditioning/labels) give the assignments used for training. To plot the measured results, run `python make_figures.py conditioning-endpoint --labels wordnet`.
+Choose `wordnet`, `random`, `ibot`, `dinov2` or `mae`. Count 1 selects the unconditional model. The script runs the paper’s 20 Euler steps and saves a PNG in `out/`. The [label maps](https://huggingface.co/konpat/je-deficit/tree/main/conditioning/labels) give the assignments used for training. To plot the measured results, run `python make_figures.py conditioning-endpoint --labels wordnet`. To train these models yourself, see the [training code](train_conditioning/README.md).
 
 ## Other weights
 
