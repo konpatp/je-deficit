@@ -4,18 +4,19 @@ This code trains the 26 SiT-S/2 models of the conditioning study (Figures 12, 36
 
 ## How close it gets to the paper
 
-We trained 3 of the 26 models from scratch with this code and scored each with the paper's FID-50K code. All three scores are about 1 point worse than the paper's. The pattern is the same: real classes lower FID, and shuffled classes do not.
+We trained 4 of the 26 models from scratch with this code and scored each with the paper's FID-50K code. All four scores are about 1 point worse than the paper's. The pattern is the same: real classes and image clusters lower FID, and shuffled classes do not.
 
 | Training labels | Paper's FID-50K | This code |
 |---|---|---|
 | 1,000 classes | 66.34 | 67.38 |
+| 25 clusters of iBOT features | 84.47 | 85.58 |
 | None | 96.28 | 97.29 |
 | 1,000 classes, shuffled between images | 96.59 | 97.39 |
 
 - Each row is one training run, so we do not know how much the score varies between runs.
-- We do not know what causes the 1-point gap. One known difference is the order of the images. Like official SiT, this code shows every image once per epoch. The paper's runs drew each batch at random with repeats. Our three runs were interrupted and resumed several times, and each resume starts a new epoch.
-- The three runs used the paper's cached latents. We checked `cache_latents.py` against them on 16 images, not on all of ImageNet.
-- We have not trained the other 23 models with this code, including every model that uses image clusters.
+- We do not know what causes the 1-point gap. One known difference is the order of the images. Like official SiT, this code shows every image once per epoch. The paper's runs drew each batch at random with repeats. Our four runs were interrupted and resumed several times, and each resume starts a new epoch.
+- The four runs used the paper's cached latents. We checked `cache_latents.py` against them on 16 images, not on all of ImageNet.
+- We have not trained the other 22 models with this code. Only one of our four runs uses image clusters.
 
 ## What we changed
 
